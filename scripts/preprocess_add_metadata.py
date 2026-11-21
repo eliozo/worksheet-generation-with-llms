@@ -64,8 +64,7 @@ def main(argv=None):
     # Load environment variables (e.g. OPENAI_API_KEY)
     load_dotenv()
     client = EliozoClient(os.getenv("WEAVIATE_URL", "NA"), os.getenv("WEAVIATE_API_KEY", "NA"),
-                          os.getenv("OPENAI_API_KEY", "NA"), os.getenv("FUSEKI_URL", "NA"),
-                          os.getenv("FUSEKI_USER", "NA"), os.getenv("FUSEKI_PASSWORD", "NA"))
+                          os.getenv("OPENAI_API_KEY", "NA"))
     client.set_command("add-metadata")
 
     md_files = find_content_files(args.base_dir)

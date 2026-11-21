@@ -11,7 +11,7 @@ from scripts.eliozo_client import EliozoClient
 import requests
 
 def main():
-    client = EliozoClient('NA', 'NA', 'NA', 'NA', 'NA', 'NA')
+    client = EliozoClient('NA', 'NA', 'NA')
 
     temp_dir = os.path.join(current_dir, 'temp')
     reference_file = os.path.join(current_dir, 'problemdata.json')

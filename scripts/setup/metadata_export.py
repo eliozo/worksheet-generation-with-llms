@@ -38,15 +38,15 @@ CONCEPT_WORKBOOK = (
 #  output Turtle file relative to this directory)
 SOURCES = [
     (METADATA_WORKBOOK.format(gid=2064489418), "topics",     "resources/skos-topics.ttl"),
-    (METADATA_WORKBOOK.format(gid=295466032),  "methods",    "resources/skos-methods.ttl"),
-    (METADATA_WORKBOOK.format(gid=203131352),  "domains",    "resources/skos-domains.ttl"),
-    # Question types v2 and response formats come from the local questionTypes2.csv
-    (os.path.join(current_dir, "resources", "questionTypes2.csv"), "questionTypes", "resources/skos-questions.ttl"),
+    (METADATA_WORKBOOK.format(gid=295466032), "methods",    "resources/skos-methods.ttl"),
+    (METADATA_WORKBOOK.format(gid=203131352), "domains",    "resources/skos-domains.ttl"),
+    (METADATA_WORKBOOK.format(gid=870728913), "questionTypes", "resources/skos-questions.ttl"),
+    (METADATA_WORKBOOK.format(gid=1260512407), "responseTypes", "resources/skos-responses.ttl"),
     (METADATA_WORKBOOK.format(gid=1895950034), "olympiads",  "resources/list-olympiads.ttl"),
     (METADATA_WORKBOOK.format(gid=1391589989), "sources",    "resources/list-sources.ttl"),
-    (CONCEPT_WORKBOOK.format(gid=133948398),   "concepts",   "resources/list-concepts.ttl"),
+    (CONCEPT_WORKBOOK.format(gid=133948398),  "concepts",   "resources/list-concepts.ttl"),
     (METADATA_WORKBOOK.format(gid=1619668403), "problemsru", "resources/list-problemsru.ttl"),
-    (VIDEO_WORKBOOK.format(gid=0),             "videos",     "resources/list-videos.ttl"),
+    (VIDEO_WORKBOOK.format(gid=0), "videos", "resources/list-videos.ttl"),
 ]
 
 # Published METADATA_WORKBOOK tabs that have no exporter yet, kept here so the
@@ -58,7 +58,7 @@ SOURCES = [
 
 
 def main():
-    client = EliozoClient('NA', 'NA', 'NA', 'NA', 'NA', 'NA')
+    client = EliozoClient('NA', 'NA', 'NA')
 
     resources_dir = os.path.join(current_dir, 'resources')
     os.makedirs(resources_dir, exist_ok=True)

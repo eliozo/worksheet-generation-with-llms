@@ -17,10 +17,7 @@ def client():
     weaviate_url = os.getenv('WEAVIATE_URL', 'NA')
     weaviate_api_key = os.getenv('WEAVIATE_API_KEY', 'NA') 
     openai_api_key = os.getenv('OPENAI_API_KEY', 'NA')
-    fuseki_url = os.getenv('FUSEKI_URL', 'NA')
-    fuseki_user = os.getenv('FUSEKI_USER', 'NA')
-    fuseki_password = os.getenv('FUSEKI_PASSWORD', 'NA')
-    return EliozoClient(weaviate_url, weaviate_api_key, openai_api_key, fuseki_url, fuseki_user, fuseki_password)
+    return EliozoClient(weaviate_url, weaviate_api_key, openai_api_key)
 
 
 def test_add_metadata(client):

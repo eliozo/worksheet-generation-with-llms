@@ -18,7 +18,7 @@ script_dir = os.path.dirname(os.path.abspath(__file__))
 parent_dir = os.path.abspath(os.path.join(script_dir, '..'))
 sys.path.insert(0, parent_dir)
 
-from scripts.fuseki_utils import FusekiUtils
+from scripts.oxigraph_utils import OxigraphUtils, PUBLIC_STORE
 from scripts.weaviate_utils import WeaviateUtils
 from scripts.word_utils import WordUtils
 from scripts.openai_utils import OpenaiUtils
@@ -93,17 +93,13 @@ class EliozoClient:
     weaviate_url = "NA"
     weaviate_api_key = "NA"
     openai_api_key = "NA"
-    fuseki_url = "NA"
-    fuseki_user = "NA"
-    fuseki_password = "NA"
+    rdf_store = PUBLIC_STORE
 
-    def __init__(self, weaviate_url, weaviate_api_key, openai_api_key, fuseki_url, fuseki_user, fuseki_password):
+    def __init__(self, weaviate_url, weaviate_api_key, openai_api_key, rdf_store=PUBLIC_STORE):
         self.weaviate_url = weaviate_url
         self.weaviate_api_key = weaviate_api_key
         self.openai_api_key = openai_api_key
-        self.fuseki_url = fuseki_url
-        self.fuseki_user = fuseki_user
-        self.fuseki_password = fuseki_password
+        self.rdf_store = rdf_store
         print("Client created")
 
     def set_reference(self, reference):
@@ -297,29 +293,41 @@ class EliozoClient:
         elif property in ['problemsru']:
             exporter = CsvToProblemsru(url)
             exporter.export_to_turtle(output)
-        elif property in ['questionTypes']:
-            # questionTypes2.csv (a local file or a CSV URL): question types and response formats
-            exporter = CsvToQuestionTypes(url)
+        elif property in ['questionTypes', 'responseTypes']:
+            # Question types (L1, L2 hierarchy) or response formats (flat, L1 only);
+            # a local CSV file or a published CSV URL
+            exporter = CsvToQuestionTypes(url, property)
             exporter.export_to_turtle(output)
+        else:
+            print(f"Unknown metadata property '{property}'", file=sys.stderr)
+            return (1, {'property':property, 'output':None})
         return (0, {'property':property, 'output':output})
     
-    def drop_rdf(self, dataset):
-        print(f"FUSEKI_URL is {self.fuseki_url}")
-        rdfUtilities = FusekiUtils(self.fuseki_url, self.fuseki_user, self.fuseki_password)
-        rdfUtilities.drop_all(dataset)
-        return (0, {'status':'Success'})
-    
-    def create_rdf_dataset(self, dataset):
-        print(f"FUSEKI_URL is {self.fuseki_url}")
-        rdfUtilities = FusekiUtils(self.fuseki_url, self.fuseki_user, self.fuseki_password)
-        rdfUtilities.create_dataset(dataset)
-        return (0, {'status':'Success'})
+    # RDF store maintenance (Oxigraph). Stop the Flask app first:
+    # Oxigraph holds an exclusive lock on the store directory.
+    def drop_rdf(self, store):
+        oxigraph = OxigraphUtils(store)
+        try:
+            dropped = oxigraph.drop_store()
+        except ValueError as exc:
+            print(f"Error: {exc}", file=sys.stderr)
+            return (1, {'store': store, 'path': oxigraph.store_path, 'status': 'Refused'})
+        return (0, {'store': store, 'path': oxigraph.store_path,
+                    'status': 'Dropped' if dropped else 'Not found'})
 
-    def ingest_rdf(self, dataset, turtle):
-        rdfUtilities = FusekiUtils(self.fuseki_url, self.fuseki_user, self.fuseki_password)
-        rdfUtilities.ingest_data(dataset, turtle)
-        return (0, turtle)
-    
+    def create_rdf_dataset(self, store):
+        oxigraph = OxigraphUtils(store)
+        created = oxigraph.create_store()
+        return (0, {'store': store, 'path': oxigraph.store_path,
+                    'status': 'Created' if created else 'Exists'})
+
+    def ingest_rdf(self, store, sources):
+        oxigraph = OxigraphUtils(store)
+        (loaded, failed) = oxigraph.ingest(sources)
+        retvalue = 0 if loaded and not failed else 1
+        return (retvalue, {'store': store, 'path': oxigraph.store_path,
+                           'loaded': loaded, 'failed': failed})
+
     def drop_vectors(self, cluster):
         print(f'Dropping all collections from Weaviate cluster {cluster}')
         with WeaviateUtils(self.weaviate_url, 
@@ -357,7 +365,7 @@ class EliozoClient:
         print(f'get_classifiers: Getting classifier data from OpenAI function agent')
         with open(self.reference, 'r', encoding='utf-8') as f:
             task_data = json.load(f)
-        agentUtils = OpenaiFunctionAgent(self.openai_api_key, self.fuseki_url, self.fuseki_user, self.fuseki_password, self.weaviate_url, self.weaviate_api_key, task_data)
+        agentUtils = OpenaiFunctionAgent(self.openai_api_key, self.rdf_store, self.weaviate_url, self.weaviate_api_key, task_data)
         (retvalue, new_task_data) = agentUtils.ask_to_find_topics(task_data)
         return (retvalue, new_task_data)
 
@@ -392,16 +400,17 @@ class EliozoClient:
         return (retcode, task_data)
     
     def get_problems_rdf(self, output): 
-        print(f'Getting problems from Fuseki to output {output}')
+        print(f"Getting problems from Oxigraph store '{self.rdf_store}' to output {output}")
         lists_to_initialize = ["domain", "subdomain", "questionType", "grade", "topic", "method"]
         initialized_lists = {key: [] for key in lists_to_initialize}
         with open(self.reference, 'r', encoding='utf-8') as f:
             task_data = json.load(f)
             for key in lists_to_initialize:
                 initialized_lists[key] = task_data.get('task', {}).get(key, [])
-        rdfUtilities = FusekiUtils(self.fuseki_url, self.fuseki_user, self.fuseki_password)
-        theQuery = rdfUtilities.build_filtering_query(initialized_lists)
-        (retvalue, data) = rdfUtilities.execute_query("abc", theQuery)
+        oxigraph = OxigraphUtils(self.rdf_store)
+        theQuery = oxigraph.build_filtering_query(initialized_lists)
+        data = oxigraph.execute_query(theQuery)
+        retvalue = 0
 
         with open(output, 'w', encoding ='utf8') as output_file:
             json.dump(data, output_file, indent=4, ensure_ascii=False)
@@ -437,7 +446,7 @@ class EliozoClient:
         provider = self.validate_openai_provider(provider)
         print("BBBBBBBBBBBB")
         print(json.dumps(task_data))
-        agentUtils = OpenaiFunctionAgent(self.openai_api_key, self.fuseki_url, self.fuseki_user, self.fuseki_password, self.weaviate_url, self.weaviate_api_key, task_data, provider)
+        agentUtils = OpenaiFunctionAgent(self.openai_api_key, self.rdf_store, self.weaviate_url, self.weaviate_api_key, task_data, provider)
         (retvalue, new_task_data) = agentUtils.get_problems_for_query(task_data, worksheet)
         return (retvalue, new_task_data)
 
@@ -535,7 +544,7 @@ class EliozoClient:
     
     
 
-def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER, FUSEKI_PASSWORD):
+def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY):
     parser = argparse.ArgumentParser(prog='eliozo_client.py', description='Manage Eliozo metadata and run generative LLMs. User Guide is in https://docs.google.com/document/d/12gHg2EbUH6pjKOIes43WG2uw9jjTIHn8Rs9KzB8APiU/edit?usp=sharing')
     subparsers = parser.add_subparsers(dest='command', help='Commands')
 
@@ -545,9 +554,9 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
         'md-to-turtle': 'Convert a markdown file to RDF Turtle',
         'md-repository-to-turtle': 'Convert all problems to RDF Turtle',
         'metadata-to-turtle': 'Download ELIOZO classifiers from Google docs to Turtle',
-        'drop-rdf': 'Drop all RDF data from a SPARQL database (Fuseki etc.)',
-        'create-rdf-dataset': 'Create RDF dataset (Fuseki etc.)',
-        'ingest-rdf': 'Import RDF data to a SPARQL database (Fuseki etc.)',
+        'drop-rdf': 'Delete an Oxigraph RDF store (e.g. the "public" store)',
+        'create-rdf-dataset': 'Create an empty Oxigraph RDF store',
+        'ingest-rdf': 'Load Turtle files (or whole directories of .ttl files) into an Oxigraph store',
         'drop-vectors': 'Delete all data from a vector database (Weaviate etc.)', 
         'create-schema-vectors': 'Create schemas for collections (Weaviate etc.)',
         'ingest-vectors': 'Import RDF data to a vector database (Weaviate etc.)',
@@ -556,7 +565,7 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
         'create-task': 'Create a JSON reference for a worksheet generation task',
         'set-topic': 'Deselect a topic or reset its level in the reference file', 
         'set-style': 'Redefine a style guideline in the reference file',
-        'get-problems-rdf': 'Get problems with SPARQL queries',
+        'get-problems-rdf': 'Get problems with SPARQL queries (public Oxigraph store)',
         'get-problems-vectors': 'Get problems with Weaviate/GraphQL queries',
         'get-problems': 'Get problems from LLM using RAG augmentation (rdf+vectors)',
         'drop-problem': 'Drop a problem from the current worksheet',
@@ -570,6 +579,9 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
     }
             
     HELP_REFERENCE = 'JSON file accumulating cmd status (defaults to task.json)'
+    HELP_STORE = ('Oxigraph store: "public" = the store served by the Flask app '
+                  '(OXIGRAPH_DB_PATH, default qualification-project/eliozoapp/data/oxigraph_db); '
+                  'any other value is a path to a store directory')
 
     arg_h = {
         'add-metadata': {
@@ -598,24 +610,24 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
 
         'metadata-to-turtle': {
             'url': 'Link to a Google Docs file',
-            'property': 'topics, methods, domains, questions, questionTypes, concepts, olympiads, sources, videos',
+            'property': 'topics, methods, domains, questions, questionTypes, responseTypes, concepts, olympiads, sources, videos, problemsru',
             'turtle': 'Path to save RDF (Turtle format)',
             '--reference': HELP_REFERENCE 
         },
 
         'drop-rdf': {
-            'dataset': 'Dataset to drop such as "abc"',
+            'store': HELP_STORE,
             '--reference': HELP_REFERENCE
         },
 
         'create-rdf-dataset': {
-            'dataset': 'Dataset to create such as "abc"',
+            'store': HELP_STORE,
             '--reference': HELP_REFERENCE
         },
 
         'ingest-rdf': {
-            'dataset': 'Targeted dataset',
-            'turtle': 'RDF file to ingest (Turtle format)',
+            'store': HELP_STORE + ' (created if missing)',
+            'turtle': 'Turtle files and/or directories; a directory loads all its *.ttl files (not recursive)',
             '--reference': HELP_REFERENCE
         },
 
@@ -759,17 +771,17 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
     metadata_to_turtle_parser.add_argument('output', type=str, help=arg_h['metadata-to-turtle']['turtle'])
     metadata_to_turtle_parser.add_argument('--reference', type=str, default=None, help=arg_h['metadata-to-turtle']['--reference'])
 
-    drop_rdf_parser = subparsers.add_parser('drop-rdf', help=cmd_h['drop-rdf'])
-    drop_rdf_parser.add_argument('dataset', type=str, help=arg_h['drop-rdf']['dataset'])
+    drop_rdf_parser = subparsers.add_parser('drop-rdf', help=cmd_h['drop-rdf'], description=cmd_h['drop-rdf'])
+    drop_rdf_parser.add_argument('store', type=str, help=arg_h['drop-rdf']['store'])
     drop_rdf_parser.add_argument('--reference', type=str, default=None, help=arg_h['drop-rdf']['--reference'])
 
-    create_rdf_dataset_parser = subparsers.add_parser('create-rdf-dataset', help=cmd_h['create-rdf-dataset'])
-    create_rdf_dataset_parser.add_argument('dataset', type=str, help=arg_h['create-rdf-dataset']['dataset'])
+    create_rdf_dataset_parser = subparsers.add_parser('create-rdf-dataset', help=cmd_h['create-rdf-dataset'], description=cmd_h['create-rdf-dataset'])
+    create_rdf_dataset_parser.add_argument('store', type=str, help=arg_h['create-rdf-dataset']['store'])
     create_rdf_dataset_parser.add_argument('--reference', type=str, default=None, help=arg_h['create-rdf-dataset']['--reference'])
 
-    ingest_rdf_parser = subparsers.add_parser('ingest-rdf', help=cmd_h['ingest-rdf'])
-    ingest_rdf_parser.add_argument('dataset', type=str, help=arg_h['ingest-rdf']['dataset'])
-    ingest_rdf_parser.add_argument('turtle', type=str, help=arg_h['ingest-rdf']['turtle'])
+    ingest_rdf_parser = subparsers.add_parser('ingest-rdf', help=cmd_h['ingest-rdf'], description=cmd_h['ingest-rdf'])
+    ingest_rdf_parser.add_argument('store', type=str, help=arg_h['ingest-rdf']['store'])
+    ingest_rdf_parser.add_argument('turtle', type=str, nargs='+', help=arg_h['ingest-rdf']['turtle'])
     ingest_rdf_parser.add_argument('--reference', type=str, default=None, help=arg_h['ingest-rdf']['--reference'])
 
     drop_vectors_parser = subparsers.add_parser('drop-vectors', help=cmd_h['drop-vectors'])
@@ -867,7 +879,7 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
         parser.print_help()
         sys.exit(1)
 
-    eliozo_client = EliozoClient(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER, FUSEKI_PASSWORD)
+    eliozo_client = EliozoClient(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY)
     eliozo_client.set_command(args.command)
     (retvalue, data) = (-1, None)
 
@@ -942,13 +954,13 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
         (retvalue, data) = eliozo_client.metadata_to_turtle(args.url, args.property, args.output)
 
     elif args.command == 'drop-rdf':
-        (retvalue, data) = eliozo_client.drop_rdf(args.dataset)
+        (retvalue, data) = eliozo_client.drop_rdf(args.store)
 
     elif args.command == 'create-rdf-dataset': 
-        (retvalue, data) = eliozo_client.create_rdf_dataset(args.dataset)
+        (retvalue, data) = eliozo_client.create_rdf_dataset(args.store)
 
     elif args.command == 'ingest-rdf': 
-        (retvalue, data) = eliozo_client.ingest_rdf(args.dataset, args.turtle)
+        (retvalue, data) = eliozo_client.ingest_rdf(args.store, args.turtle)
     
     elif args.command == 'drop-vectors':
         (retvalue, data) = eliozo_client.drop_vectors(args.cluster)
@@ -1051,11 +1063,10 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY, FUSEKI_URL, FUSEKI_USER
 
 if __name__ == "__main__":
     load_dotenv()
-    # Create your local .env file under $ProjectRoot/scripts with WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY
+    # Create your local .env file under $ProjectRoot/scripts with WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY.
+    # Optional: OXIGRAPH_DB_PATH (location of the "public" Oxigraph store) and
+    # ELIOZOAPP_ROOT (qualification-project/eliozoapp, if not checked out next to this repo).
     weaviate_url = os.getenv('WEAVIATE_URL', 'NA')
-    weaviate_api_key = os.getenv('WEAVIATE_API_KEY', 'NA') 
+    weaviate_api_key = os.getenv('WEAVIATE_API_KEY', 'NA')
     openai_api_key = os.getenv('OPENAI_API_KEY', 'NA')
-    fuseki_url = os.getenv('FUSEKI_URL', 'NA')
-    fuseki_user = os.getenv('FUSEKI_USER', 'NA')
-    fuseki_password = os.getenv('FUSEKI_PASSWORD', 'NA')
-    main(weaviate_url, weaviate_api_key, openai_api_key, fuseki_url, fuseki_user, fuseki_password)
+    main(weaviate_url, weaviate_api_key, openai_api_key)

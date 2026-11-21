@@ -3,6 +3,8 @@ requests>=2.31.0
 python-dotenv>=1.0.0
 urllib3>=2.0.0
 rdflib>=7.0.0
+# Oxigraph store access (drop-rdf / create-rdf-dataset / ingest-rdf); same pin as qualification-project
+pyoxigraph==0.5.11
 weaviate-client>=4.6.0
 pandas>=2.0.0
 pypandoc>=1.13
