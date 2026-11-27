@@ -1,11 +1,16 @@
 // deploy_eliozo -- deploys the Eliozo Flask web application (and, by default,
 // the prog-validate MCP service that ships inside the same eliozoapp/ tree).
 //
-// Two services live in this deployment tree and share one git repo, one
+// Three services live in this deployment tree and share one git repo, one
 // virtualenv and some data sources:
 //
-//   Nginx --/------> Gunicorn (WSGI)  Flask       unit: eliozo-gunicorn
-//        \--/mcp---> uvicorn  (ASGI)  asgi:app    unit: prog-validate
+//   Nginx --/--------> Gunicorn (WSGI)  Flask            unit: eliozo-gunicorn
+//        \--/mcp-----> uvicorn  (ASGI)  asgi:app         unit: prog-validate
+//        \--/sparql--> Gunicorn (WSGI)  sparql_endpoint  unit: eliozo-sparql
+//
+// The SPARQL endpoint (eliozo-setup REQUEST022) is restarted after the rsync
+// so it runs the new code. That step is skipped while the unit does not exist
+// yet (before eliozo-setup/scripts/setup-sparql-endpoint.sh has been run).
 //
 // The 'Deploy' stage below rsyncs ALL of eliozoapp/ with --delete, which
 // includes eliozoapp/mcp/. It therefore cannot leave the MCP service alone:
@@ -123,6 +128,11 @@ pipeline {
                         --chown=eliozo:www-data \\
                         '${env.WORKSPACE}/eliozoapp/' '${env.DEPLOY_TARGET}/'
                     sudo -n systemctl restart eliozo-gunicorn
+                    if systemctl cat eliozo-sparql.service > /dev/null 2>&1; then
+                        sudo -n systemctl restart eliozo-sparql
+                    else
+                        echo 'eliozo-sparql is not installed yet -- skipping its restart.'
+                    fi
                     sudo -n systemctl reload nginx
                     """
                 }
@@ -157,6 +167,14 @@ pipeline {
                 BODY=$(curl -fsS https://eliozo.dudajevagatve.lv/health)
                 echo "${BODY}" | head -c 300
                 echo
+                if systemctl cat eliozo-sparql.service > /dev/null 2>&1; then
+                    echo "-- SPARQL endpoint --"
+                    sleep 3
+                    curl -fsS https://eliozo.dudajevagatve.lv/sparql/health | head -c 400
+                    echo
+                    curl -fsS -H 'Accept: application/sparql-results+json' --data-urlencode 'query=ASK {}' https://eliozo.dudajevagatve.lv/sparql
+                    echo
+                fi
                 '''
                 script {
                     if (params.DEPLOY_MCP) {

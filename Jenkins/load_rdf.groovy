@@ -82,5 +82,44 @@ pipeline {
                 }
             }
         }
+
+        // The SPARQL endpoint (eliozo-sparql, eliozo-setup REQUEST022) reopens
+        // the rebuilt store by itself a few seconds after loading has finished
+        // -- no restart needed (each health request also triggers that check).
+        // This stage only confirms it: it waits until /sparql/health reports
+        // the new triple count twice in a row (Gunicorn has 2 workers; each
+        // reopens on its own). It marks the build UNSTABLE rather than failing
+        // it, because the store itself was loaded fine.
+        stage('Check SPARQL endpoint') {
+            steps {
+                script {
+                    def expected = sh(returnStdout: true, script:
+                        "${env.PYTHON_PATH} -c \"import os, pyoxigraph; print(len(pyoxigraph.Store.read_only(os.environ['OXIGRAPH_DB_PATH'])))\"").trim()
+                    echo "Triples in the new store: ${expected}"
+                    def status = sh(returnStatus: true, script: """
+                        set -u
+                        URL=https://eliozo.dudajevagatve.lv/sparql/health
+                        CODE=\$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "\$URL" || true)
+                        if [ "\$CODE" = "404" ] || [ "\$CODE" = "000" ]; then
+                            echo "No SPARQL endpoint at \$URL (HTTP \$CODE) -- skipping."
+                            exit 0
+                        fi
+                        OK=0
+                        for i in \$(seq 1 30); do
+                            GOT=\$(curl -s --max-time 20 "\$URL" | sed -n 's/.*"triples": *\\([0-9]*\\).*/\\1/p')
+                            echo "attempt \$i: endpoint reports \$GOT triples"
+                            if [ "\$GOT" = "${expected}" ]; then OK=\$((OK + 1)); else OK=0; fi
+                            [ "\$OK" -ge 2 ] && exit 0
+                            sleep 5
+                        done
+                        exit 1
+                    """)
+                    if (status != 0) {
+                        unstable('The SPARQL endpoint still serves the old data. On the server: ' +
+                                 'sudo systemctl restart eliozo-sparql')
+                    }
+                }
+            }
+        }
     }
 }
