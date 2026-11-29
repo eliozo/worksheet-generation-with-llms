@@ -192,9 +192,11 @@ domain:
       parasti ir NT.
     * Kombinatoriskā ģeometrija (figūras uz rūtiņu lapas, punktu, taišņu un nogriežņu
       izvietojumi bez leņķu, garumu un laukumu aprēķiniem). Ja rūtiņu laukums ir tikai
-      vieta, kur kaut ko izvieto, krāso vai pārvieto vai simetriski attēlo - Comb. Ja 
-      būtiska ir forma (figūru sagriež, saliek, pārklāj vai izgriež no tās citas figūras; 
-      velk taisnes vai lauztu līniju; jautā par punktiem uz vienas taisnes), tad Geom.
+      vieta, kur kaut ko novieto, krāso vai simetriski attēlo - Comb. Ja būtiska ir forma 
+      (figūru saliek no vairākām daļām vai izgriež no tās citas figūras, velk pa rūtiņu 
+      līnijām lauztu līniju vai figūru robežas), vienlaikus meklējot piemēru no lielas 
+      kopas - Geom,Comb. Ja uzdevumā parādās attālumi, punktu un taišņu izvietojumi, 
+      topoloģiskas attiecības - Geom.
     * Loģikas uzdevumi (patiesie un meļi, kurš ko teica, minējumi ar kļūdām, secinājumi no
       vairākiem izteikumiem) - Comb.
     * Spēles, stratēģijas, algoritmi, svēršanas un procesi ar gājieniem - Comb. Otru nozari
@@ -207,7 +209,7 @@ domain:
 
     Viena vai divas nozares:
 
-    * Parasti (aptuveni 9 uzdevumos no 10) atbilde ir tieši viena nozare. Ja šaubies starp
+    * Parasti (aptuveni 4/5 no uzdevumiem) atbilde ir viena nozare. Ja šaubies starp
       vienu un divām, izvēlies to vienu, kuras jēdzienos uzdots jautājums.
     * Divas nozares norādi tikai tad, ja pašā formulējumā būtiski nosacījumi vai jautājums
       ir no divām nozarēm un bez jebkuras no tām tas vairs nebūtu tas pats uzdevums.
