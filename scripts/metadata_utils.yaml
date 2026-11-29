@@ -102,56 +102,136 @@ questionType:
     ("netiešie apakšpunkti"); tad pirmais ir tips, kas nosaka atrisinājuma kopējo uzbūvi.
 
 domain:
+  # The four olympiad branches (Alg, Comb, Geom, NT) with this prompt, version 2.
+  # The prompt uses only {title} (for the grade) and {problem_text}: the solution is
+  # deliberately not passed, because the domain is a property of the problem statement.
+  # The answer is a list with one label or (rarely) two; the first label is the primary
+  # domain (it is the one that becomes {domain} in the later prompts).
+  judgement_source: domains/prompt-v1
   system: |
-    You are a helpful assistant. Respond only with a valid JSON
-    object like: {"domain": ["Alg"]}. Do not explain anything.
+    Atbildi tikai ar derīgu JSON objektu, piemēram:
+    {"domain": ["Geom"]} vai {"domain": ["Comb", "NT"]}. Neko nepaskaidro.
+  # system_explain (optional; used only if metadata_utils.py is told to send it instead of
+  # "system"): the same task, but the model first writes a short justification. It is meant
+  # for reviewing disagreements with hand labels and for models without built-in reasoning.
+  # The parser must read only the "domain" key.
+  # system_explain: |
+  #   Atbildi tikai ar derīgu JSON objektu, kurā ir divas atslēgas šādā secībā, piemēram:
+  #   {"pamatojums": "Objekti: ...; būtiskie nosacījumi: ...; jautājums: ...; tātad ...",
+  #   "domain": ["Comb", "NT"]}. Pamatojums ir 1-3 teikumi par uzdevuma formulējumu (nevis
+  #   par atrisinājumu); ja norādi divas nozares, pamato arī otro.
   prompt: |
-    Atrodi matemātikas uzdevuma nozari (domain).
-    Ir 4 galvenās nozares:
-    * Algebra - darbības ar skaitļiem (it īpaši, ja nav
-      uzsvērts, ka skaitļi ir veseli un nav jāaplūko dalāmības
-      attiecība un atlikumi).
-      Arī teksta uzdevumi, kam veido algebrisku modeli.
-    * Kombinatorika - uzdevumi par objektu skaitīšanu un izlasēm
-      galīgās kopās. Arī algoritmu veidošana un vairums
-      spēļu stratēģiju, ja spēles objekti tieši neattiecas uz citu nozari.
-    * Ģeometrija - uzdevumi par plaknes un telpas figūrām,
-      leņķiem, attālumiem, laukumiem, tilpumiem.
-      Arī figūru konfigurācijas un kombinatoriskā ģeometrija ar
-      rūtiņām, krāsojumiem, simetriju utml.
-    * Skaitļu teorija - uzdevumi par veseliem skaitļiem.
-      Arī uzdevumi par pierakstu decimālajā un citās skaitīšanas
-      sistēmās un ciparu rēbusi. Veselu skaitļu spēles.
+    Nosaki, kurai matemātikas olimpiāžu nozarei (domain) pieder uzdevums.
 
-    Retos gadījumos var būt uzdevums vairākās nozarēs vienlaikus
-    (piemēram, kvadrātvienādojuma saknes kļūst par nogriežņu
-    garumiem). Šādos gadījumos jāatgriež
-    saraksts, piemēram: {"domain": ["Alg", "Geom"]},
-    sākot ar svarīgāko nozari.
+    Nozari izmanto, lai olimpiādes uzdevumu komplekts būtu līdzsvarots (lai visi uzdevumi
+    nebūtu par vienu un to pašu). Tāpēc nozare ir uzdevuma formulējuma īpašība: to nosaka
+    objekti, par kuriem ir uzdevums, tiem uzliktie nosacījumi un jautājums (kas jāatrod vai
+    jāpierāda). Nozare nav atkarīga no atrisinājuma: vienu uzdevumu bieži var atrisināt ar
+    dažādu nozaru paņēmieniem, tāpēc uzdevumu nerisini un nespried pēc metodes, ar kuru to
+    varētu risināt. Ģeometrijas uzdevums, ko ērti atrisināt ar vienādojumu, paliek
+    ģeometrijas uzdevums; uzdevums par ciparu summām, ko pierāda ar Dirihlē principu, paliek
+    skaitļu teorijas uzdevums.
 
-    Uzdevuma teksts:
+    Četras nozares (objekti un tas, ko par tiem jautā):
 
-    ```
+    * Alg (algebra) - skaitļi kā lielumi un izteiksmes ar tiem: vienādojumi un to sistēmas,
+      nevienādības, izteiksmju pārveidojumi un vērtības, funkcijas un grafiki, polinomi,
+      skaitļu virknes un progresijas, vidējie lielumi; teksta uzdevumi, kuros lielumus
+      (ātrumu, darbu, cenu, vecumu, daļas, procentus) saista vienādojumi vai aritmētiskas
+      darbības. Skaitļi ir reāli vai racionāli, vai arī nav būtiski, ka tie ir veseli.
+    * Comb (kombinatorika) - galīgas objektu kopas, izkārtojumi un procesi: cik ir objektu
+      vai veidu; vai eksistē izkārtojums, izvēle vai sadalījums; lielākais vai mazākais
+      skaits; kas noteikti izpildās jebkurā izkārtojumā; grafi (pilsētas un ceļi, paziņas,
+      turnīri); tabulas un rūtiņu laukumi kā vieta, kur objektus izvieto, krāso vai
+      pārvieto; procesi ar atļautām darbībām ("vai var iegūt ...?"); spēles un stratēģijas;
+      algoritmi un svēršanas; uzdevumi par patiesiem un aplamiem izteikumiem.
+    * Geom (ģeometrija) - plaknes un telpas figūras un to savstarpējais novietojums: punkti,
+      taisnes, nogriežņi, leņķi, trijstūri, daudzstūri, riņķa līnijas, garumi, laukumi,
+      tilpumi, figūru vienādība, līdzība un simetrija; arī figūru sagriešana, salikšana,
+      pārklāšana un zīmēšana (tai skaitā uz rūtiņu lapas), ja būtiska ir figūru forma.
+    * NT (skaitļu teorija) - veseli skaitļi un īpašības, kas piemīt tieši veseliem
+      skaitļiem: dalāmība, atlikumi, pāra un nepāra skaitļi, pirmskaitļi, dalītāji, lielākais
+      kopīgais dalītājs, skaitļa pieraksts un cipari (ciparu summa, pēdējais cipars, ciparu
+      rēbusi), pilni kvadrāti un pakāpes, vienādojumi veselos vai naturālos skaitļos.
+
+    Kā noteikt nozari:
+
+    1. Atrodi uzdevuma objektus, būtiskos nosacījumus un jautājumu. Sižets (konfektes, rūķi,
+       pilsētas, monētas) nav objekts - skaties, kāda matemātiska struktūra ir aiz tā.
+    2. Izvēlies nozari, kuras jēdzienos formulēti būtiskie nosacījumi un jautājums. Ar
+       atsevišķu vārdu nepietiek: "naturāls skaitlis" vēl nenozīmē skaitļu teoriju, "tabula"
+       vai "kvadrāts" - ģeometriju, "cik" - kombinatoriku.
+    3. Ja objekti ir no vienas nozares, bet nosacījumi vai jautājums - no citas, lieto šīs
+       pārbaudes:
+       * Alg vai NT? Iedomājies, ka skaitļi drīkstētu būt arī daļskaitļi. Ja uzdevums tad
+         zaudē jēgu vai kļūst triviāls (jo tieši prasība būt veselam skaitlim, dalāmība vai
+         cipari to padara par uzdevumu), tas ir NT. Ja uzdevums pēc būtības nemainās
+         (skaitļus nosaka vienādojumi, darbības, salīdzināšana), tas ir Alg - arī tad, ja
+         visi skaitļi uzdevumā ir veseli.
+       * Comb vai Alg/NT? Ja jautā par izkārtojumu, izvēli, skaitu vai procesu un skaitļi ir
+         tikai tas, ko izkārto, izvēlas vai pārveido, tas ir Comb. Ja jautā par pašu skaitļu
+         vērtībām vai īpašībām, tas ir Alg vai NT.
+       * Comb vai Geom? Ja rūtiņu laukumu vai punktus varētu aizstāt ar tabulu vai grafu,
+         neko nezaudējot (svarīgas ir tikai rindas, kolonnas un tas, kas atrodas blakus), tas
+         ir Comb. Ja būtiska ir forma, taisnes, attālumi, leņķi, laukumi vai figūru
+         vienādība, tas ir Geom.
+       * Geom vai Alg? Ja jāatrod vai jāpierāda kaut kas par figūru (garums, leņķis, laukums,
+         novietojums), tas ir Geom - arī tad, ja dotie lielumi ir skaitļi vai burti un
+         aprēķinam vajag vienādojumu.
+
+    Robežgadījumi. Dažas robežas ir atkarīgas no klases. Klase ir uzdevuma identifikatorā
+    aiz gada: "LV.AMO.2024.7.5" ir 7. klases uzdevums. Ja klase nav nolasāma, rīkojies kā
+    ar 9.-12. klases uzdevumu.
+
+    * Aritmētikas uzdevumi 4.-8. klasē. Darbības ar dotiem skaitļiem,
+      izteiksmju sastādīšana, konkrētu skaitļu atrašana, kurus nosaka dotas vienādības (arī
+      maģiskie kvadrāti un līdzīgi skaitļu režģi), teksta uzdevumi ar vienkāršu vienādojumu
+      vai lineāru sakarību - Alg. Skaitļa meklēšana pēc tā cipariem, dalāmības vai
+      atlikumiem, ciparu rēbusi, jautājums, vai summu var samaksāt ar dotajām monētām, - NT.
+      Objektu vai veidu skaitīšana - Comb. No 9. klases veselu skaitļu aritmētika 
+      parasti ir NT.
+    * Kombinatoriskā ģeometrija (figūras uz rūtiņu lapas, punktu, taišņu un nogriežņu
+      izvietojumi bez leņķu, garumu un laukumu aprēķiniem). Ja rūtiņu laukums ir tikai
+      vieta, kur kaut ko izvieto, krāso vai pārvieto vai simetriski attēlo - Comb. Ja 
+      būtiska ir forma (figūru sagriež, saliek, pārklāj vai izgriež no tās citas figūras; 
+      velk taisnes vai lauztu līniju; jautā par punktiem uz vienas taisnes), tad Geom.
+    * Loģikas uzdevumi (patiesie un meļi, kurš ko teica, minējumi ar kļūdām, secinājumi no
+      vairākiem izteikumiem) - Comb.
+    * Spēles, stratēģijas, algoritmi, svēršanas un procesi ar gājieniem - Comb. Otru nozari
+      pievieno tikai tad, ja gājieni vai uzvaras nosacījums formulēti citas nozares
+      jēdzienos (skat. tālāk).
+    * Racionāli un iracionāli skaitļi. Ja jāpierāda vai jānoskaidro, vai skaitlis, kas dots
+      ar saknēm vai citu izteiksmi, ir racionāls vai iracionāls, - Alg. Ja pats formulējums
+      ir par veseliem skaitļiem (vienādojumam nav atrisinājuma naturālos skaitļos, skaitlis
+      nav pilns kvadrāts) - NT.
+
+    Viena vai divas nozares:
+
+    * Parasti (aptuveni 9 uzdevumos no 10) atbilde ir tieši viena nozare. Ja šaubies starp
+      vienu un divām, izvēlies to vienu, kuras jēdzienos uzdots jautājums.
+    * Divas nozares norādi tikai tad, ja pašā formulējumā būtiski nosacījumi vai jautājums
+      ir no divām nozarēm un bez jebkuras no tām tas vairs nebūtu tas pats uzdevums.
+      Piemēri: taisnes koordinātu plaknē dotas ar vienādojumiem, un jāatrod to veidotā
+      trijstūra laukums - ["Geom", "Alg"]; jāpierāda nevienādība skaitļiem, kas ir trijstūra
+      malu garumi, - ["Alg", "Geom"]; jāsaskaita skaitļi ar noteiktu ciparu izkārtojumu,
+      kuri dalās ar 15, - ["Comb", "NT"]; spēle, kurā gājienu nosaka pirmskaitļi vai
+      dalāmība, - ["Comb", "NT"]; spēle, kurā spēlētāji izvēlas vienādojuma koeficientus, -
+      ["Comb", "Alg"]; cik paralelogramu veido plaknē novilktas taisnes - ["Comb", "Geom"].
+    * Otru nozari nepievieno tāpēc, ka atrisinājumā noderētu citas nozares metode, ka
+      formulējumā ir atsevišķs citas nozares vārds vai ka sižets atgādina citu nozari.
+    * Pirmā sarakstā ir nozare, kuras jēdzienos uzdots jautājums (kas jāatrod vai
+      jāpierāda); otrā - nozare, no kuras nāk objekti vai papildu nosacījumi.
+    * Vairāk par divām nozarēm nenorādi nekad, un saraksts nedrīkst būt tukšs.
+
+    Uzdevumam ar apakšpunktiem (A), (B), ... nosaki vienu kopīgu atbildi. Ja formulējumā ir
+    atsauce uz attēlu, kuru neredzi, spried pēc teksta.
+
+    Atbildi ar JSON objektu, kurā ir atslēga "domain" - saraksts ar vienu vai divām vērtībām
+    no "Alg", "Comb", "Geom", "NT", piemēram, {"domain": ["Alg"]}.
+
+    Uzdevums "{title}":
+
     {problem_text}
-    ```
-
-    Nozares apzīmē šādi:
-    'Alg' (algebra);
-    'Comb' (kombinatorika);
-    'Geom' (ģeometrija);
-    'NT' (skaitļu teorija).
-
-    Biežākais atbildes formāts:
-    {
-        "domain": ["Alg"]
-    }
-
-    Rets atbildes formāts, ja uzdevums būtiski pieder 2 nozarēm:
-    {
-        "domain": ["Alg", "Comb"]
-    }
-
-    Atbildē neiekļauj paskaidrojumus, komentārus vai citus laukus.
 
 subdomain:
   system: |
@@ -214,15 +294,15 @@ hasSolutionStructure:
     * 'eliozo:ProveOrDisproveExists' (Uzdevumi, kur jāpierāda vai jāapgāž eksistence.
       Jautājumu piemēri: "Vai var...?", "Vai iespējams...?", "Vai eksistē...?"
       vai arī "Pierādiet, ka eksistē...".
-      Atrisinājumā vai nu 'Jā' (un piemērs) vai 'Nē' (vispārīgs pierādījums, kāpēc neeksistē).
+      Atrisinājumā vai nu 'Jā' (un piemērs) vai 'Nē' (vispārīgs pierādījums, kāpēc neeksistē).)
     * 'eliozo:ProveOrDisproveForAll' (Uzdevumi, kur jāpierāda vai jāapgāž vispārīgs apgalvojums.
       Jautājumu piemēri: "Vai visiem...?", "Vai noteikti...?"
       vai arī "Pierādiet, ka visiem...", "Pamatojiet, ka...".
       Atrisinājumā vai nu 'Jā' (vispārīgs pierādījums) vai 'Nē' (pretpiemērs)).
-    * 'eliozo:ConstructOrDescribe' (Uzdevumi, kur jāatrod konstrukcija algoritms vai spēles stratēģija.
+    * 'eliozo:ConstructOrDescribe' (Uzdevumi, kur jāatrod konstrukcija, algoritms vai spēles stratēģija.
       Jautājumu piemēri: "Parādi, kā...", "Apraksti stratēģiju...", "Kā svērt..."
       vai arī "Pierādiet, ka var...", ja sagaidāms konstruktīvs pamatojums.
-      Atrisinājumā ir konstrukcija/algoritms + pārbaude, ka tā vienmēr strādā.
+      Atrisinājumā ir konstrukcija/algoritms + pārbaude, ka tā vienmēr strādā.)
 
 hasSolutionConcept:
   system: |
@@ -273,7 +353,7 @@ hasSolutionConcept:
     ja uzdevumā ir vārds "skaitlis", tas pats par sevi nenozīmē,
     ka jāmin PositiveIntegers, ja vien skaitļu kopa nav būtiska).
     - Neatlasi tādus jēdzienus, kuru `Grade` ir krietni lielāks par
-    uzdevuma virsrakstā norādīto klasi
+    uzdevuma virsrakstā norādīto klasi.
     Meklē vienkāršāku alternatīvu, ar kuru pietiek (piem.,
     dod priekšroku ParityInvariant nevis
     ModularArithmetic 5. klases uzdevumā).
@@ -420,7 +500,7 @@ hasReasoningMistake:
     **Ko atlasīt.** Atlasi 0-3 iespējamās kļūdas (to CamelScriptLabel sarakstu)
     no dotā kļūdu dokumenta, ja tās var būt izplatītas, risinot citēto uzdevumu.
     Ja uzdevums nemēdz novest pie "tipiskām", apspriežamām kļūdām, atgriez tukšu sarakstu
-    ar 0 labels: `{"mistakes": []}`.
+    ar 0 labels: `{"mistakes": [], "mistakesFit": "low"}`.
 
     Iespējamās neuzmanības kļūdas, pārpratumi, un arī izlaistas sadaļas atrisinājumā
     (ja vien uzdevuma formulējums īpaši neveicina šādu izlaišanu vai atrisinājuma
@@ -436,7 +516,7 @@ hasReasoningMistake:
 
     * "low" - "mistakes" saraksts ir tukšs, vai arī uzdevumu parasti neuzskata par
       tipisku piemēru kādai no "mistakes" kļūdām.
-    * "medium" - uzdevums ir tipisks piemērs kādai kļūdai "mistake" sarakstā.
+    * "medium" - uzdevums ir tipisks piemērs kādai kļūdai "mistakes" sarakstā.
     * "high" - uzdevums ir tipisks piemērs kādai kļūdai "mistakes" sarakstā;
       bez tam var radīt arī citus uzdevuma nosacījuma pārpratumus, nepareizus
       spriedumus vai neatbilstošu atrisinājuma struktūru.
