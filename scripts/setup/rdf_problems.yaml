@@ -1,0 +1,61 @@
+# Problem collections converted to Turtle by problems_to_turtle.py.
+#
+# Every collection expands into a list of problem directories. For each directory
+# the script downloads <dir>/content_<lang>.md and writes
+#     <prefix>-content_<lang>.md  and  <prefix>-content_<lang>.ttl
+# into the output directory. <prefix> is the directory name (e.g. lv-amo-2022b).
+#
+# Collection keys (all optional except `dirs` or `years`):
+#   publish   true/false. With false, the collection is skipped (default: true).
+#   repo      GitHub repository URL               (default: defaults.repo)
+#   branch    Branch name                         (default: defaults.branch)
+#   path      Folder in the repo that holds the problem directories
+#             (default: <defaults.base_path>/<collection name>)
+#   dirs      Explicit list of directory names, OR
+#   years     A range "1974-2026", a single year 2022, or a list [2001, 2005].
+#   pattern   Directory name for each year; {year} is replaced
+#             (default: collection name in lowercase, "." -> "-", plus "-{year}",
+#             e.g. LV.AMO -> "lv-amo-{year}").
+#   skip      Years without an olympiad.
+#   split     Years with several olympiads: {2022: [a, b]} yields 2022a and 2022b
+#             in place of 2022.
+#   master    Language of the "Master" file, whose <small> metadata is
+#             imported (default: defaults.master).
+#   markdown  Extra languages imported as "Markdown" (texts only).
+#   overrides Per-directory changes to `master` / `markdown` / `publish`, keyed by
+#             year (2022b) or by directory name (lv-amo-2022b).
+
+defaults:
+  repo: https://github.com/kapsitis/math
+  branch: master
+  base_path: problembase
+  master: lv
+
+collections:
+
+  BOOK.BBK:
+    dirs: [bbk2012-p1, bbk2012-p3]
+
+  WW.IMO:
+    pattern: "ww-imoshl-{year}"
+    years: 2022
+    master: en
+
+  LV.AMO:
+    years: 1974-2026
+    skip: [2020, 2021]
+    split: {2022: [a, b]}
+    overrides:
+      2022b: {markdown: [en]}
+
+  LV.NOL:
+    years: 1975-2026
+    overrides:
+      2023: {markdown: [en]}
+
+  LV.SOL:
+    years: 1988-2020
+    skip: [2003]
+
+  LV.VOL:
+    years: 1976-2026

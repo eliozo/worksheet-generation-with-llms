@@ -1,0 +1,2273 @@
+@prefix eliozo: <http://www.dudajevagatve.lv/eliozo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eliozo:LV.NOL.1979.10.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.NOL.1979.10.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.10.1.SUB1 ;
+    eliozo:problemText "Aprēķināt $\\operatorname{tg}15^{\\circ}$ ar precizitāti līdz $0{,}001$, nelietojot logaritma lineālu, tabulas, kalkulatorus utt."@lv ;
+    eliozo:problemTextHtml "<p>Aprēķināt $\\operatorname{tg}15^{\\circ}$ ar precizitāti līdz $0{,}001$, nelietojot logaritma lineālu, tabulas, kalkulatorus utt.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.NOL.1979.10.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.NOL.1979.10.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.10.2.SUB1 ;
+    eliozo:problemText """Vai taisnība, ka $\\sin 18^{\\circ}=\\frac{\\sqrt{5}-1}{4}$?
+
+Pamatojiet savu atbildi."""@lv ;
+    eliozo:problemTextHtml """<p>Vai taisnība, ka $\\sin 18^{\\circ}=\\frac{\\sqrt{5}-1}{4}$?</p>
+<p>Pamatojiet savu atbildi.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.NOL.1979.10.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.NOL.1979.10.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.10.3.SUB1 ;
+    eliozo:problemText "Telpā dotas divas šķērsas taisnes $t_1$ un $t_2$. Punkts $A$ pieder pie taisnes $t_1$; punkts $B$ pieder pie taisnes $t_2$. Punkta $A$ attālums līdz taisnei $t_2$ ir $a$; punkta $B$ attālums līdz taisnei $t_1$ ir $b$. Pierādīt, ka attālums starp taisnēm $t_1$ un $t_2$ nepārsniedz $\\frac{a+b}{2}$."@lv ;
+    eliozo:problemTextHtml "<p>Telpā dotas divas šķērsas taisnes $t_1$ un $t_2$. Punkts $A$ pieder pie taisnes $t_1$; punkts $B$ pieder pie taisnes $t_2$. Punkta $A$ attālums līdz taisnei $t_2$ ir $a$; punkta $B$ attālums līdz taisnei $t_1$ ir $b$. Pierādīt, ka attālums starp taisnēm $t_1$ un $t_2$ nepārsniedz $\\frac{a+b}{2}$.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.NOL.1979.10.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.NOL.1979.10.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.10.4.SUB1 ;
+    eliozo:problemText "Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ pieskare?"@lv ;
+    eliozo:problemTextHtml "<p>Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ pieskare?</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.NOL.1979.10.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.NOL.1979.10.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.10.5.SUB1 ;
+    eliozo:problemText "Dots, ka $f(x)$ -- funkcija, kas definēta visos skaitļu taisnes punktos. Pie tam zināms, ka, lai kādi būtu skaitļi $a$ un $b$, ir spēkā nevienādība $|f(a)-f(b)|\\leq |a-b|^2$. Pierādīt, ka $f(0)=f(1)$."@lv ;
+    eliozo:problemTextHtml "<p>Dots, ka $f(x)$ -- funkcija, kas definēta visos skaitļu taisnes punktos. Pie tam zināms, ka, lai kādi būtu skaitļi $a$ un $b$, ir spēkā nevienādība $|f(a)-f(b)|\\leq |a-b|^2$. Pierādīt, ka $f(0)=f(1)$.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.NOL.1979.11.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.NOL.1979.11.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.11.1.SUB1 ;
+    eliozo:problemText """Atrisināt vienādojumu
+$$
+\\log_{(3x-1)}(x-2)=\\log_{(9x^2-6x+1)}(2x^2-1).
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrisināt vienādojumu
+$$
+\\log_{(3x-1)}(x-2)=\\log_{(9x^2-6x+1)}(2x^2-1).
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.NOL.1979.11.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.NOL.1979.11.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.11.2.SUB1 ;
+    eliozo:problemText """Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts kvadrāts. Uz ārējās riņķa līnijas ņemts punkts $M$ un savienots ar visām kvadrāta virsotnēm (skat. 29.2. zīm.). Pierādīt, ka iegūto četru nogriežņu garumu kvadrātu summa nav atkarīga no punkta $M$ stāvokļa uz ārējās riņķa līnijas.
+
+![](LV.NOL.1979.11.2.png){ width=150px }
+
+29.2. zīm."""@lv ;
+    eliozo:problemTextHtml """<p>Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts kvadrāts. Uz ārējās riņķa līnijas ņemts punkts $M$ un savienots ar visām kvadrāta virsotnēm (skat. 29.2. zīm.). Pierādīt, ka iegūto četru nogriežņu garumu kvadrātu summa nav atkarīga no punkta $M$ stāvokļa uz ārējās riņķa līnijas.</p>
+<p><img alt="" src="LV.NOL.1979.11.2.png" />{ width=150px }</p>
+<p>29.2. zīm.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.NOL.1979.11.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.NOL.1979.11.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.11.3.SUB1 ;
+    eliozo:problemText "Regulāras četrstūra piramīdas pamata centra attālums līdz sānu šķautnei ir $a$, bet attālums līdz sānu skaldnei ir $b$. Aprēķināt piramīdas tilpumu."@lv ;
+    eliozo:problemTextHtml "<p>Regulāras četrstūra piramīdas pamata centra attālums līdz sānu šķautnei ir $a$, bet attālums līdz sānu skaldnei ir $b$. Aprēķināt piramīdas tilpumu.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.NOL.1979.11.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.NOL.1979.11.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.11.4.SUB1 ;
+    eliozo:problemText """Vai eksistē tāds naturāls skaitlis $n$ un tādi skaitļi $a_1,a_2,a_3,\\ldots,a_n$, ka visām $x$ vērtībām ir spēkā nevienādība
+$$
+a_1\\cos x+a_2\\cos 2x+\\cdots+a_n\\cos nx>0.
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Vai eksistē tāds naturāls skaitlis $n$ un tādi skaitļi $a_1,a_2,a_3,\\ldots,a_n$, ka visām $x$ vērtībām ir spēkā nevienādība
+$$
+a_1\\cos x+a_2\\cos 2x+\\cdots+a_n\\cos nx&gt;0.
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.NOL.1979.11.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.NOL.1979.11.5" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.11.5.A,
+        eliozo:PART.LV.NOL.1979.11.5.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.11.5.SUB1 ;
+    eliozo:problemText """Kaudzītē ir $n>1$ sērkociņu. Divi spēlētāji pēc kārtas ņem no kaudzītes jebkuru skaitu (ne nulli) sērkociņu, ievērojot vienu noteikumu: visus kaudzītē esošos sērkociņus spēlētājs drīkst ņemt tikai tad, ja to skaits nepārsniedz sērkociņu skaitu, ko iepriekšējā gājienā paņēmis pretinieks. Uzvar tas, kas paņem pēdējo sērkociņu. Kas uzvar, ja abi spēlētāji izvēlas sev visizdevīgākās stratēģijas — tas, kas izdara pirmo gājienu, vai tas, kas izdara otro gājienu? Atbildiet uz šo jautājumu
+
+**(A)** ja $n=31$,
+
+**(B)** vispārīgā gadījumā."""@lv ;
+    eliozo:problemTextHtml """<p>Kaudzītē ir $n&gt;1$ sērkociņu. Divi spēlētāji pēc kārtas ņem no kaudzītes jebkuru skaitu (ne nulli) sērkociņu, ievērojot vienu noteikumu: visus kaudzītē esošos sērkociņus spēlētājs drīkst ņemt tikai tad, ja to skaits nepārsniedz sērkociņu skaitu, ko iepriekšējā gājienā paņēmis pretinieks. Uzvar tas, kas paņem pēdējo sērkociņu. Kas uzvar, ja abi spēlētāji izvēlas sev visizdevīgākās stratēģijas — tas, kas izdara pirmo gājienu, vai tas, kas izdara otro gājienu? Atbildiet uz šo jautājumu</p>
+<p><strong>(A)</strong> ja $n=31$,</p>
+<p><strong>(B)</strong> vispārīgā gadījumā.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideWinner" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.NOL.1979.4.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 4 ;
+    eliozo:problemID "LV.NOL.1979.4.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.4.1.SUB1 ;
+    eliozo:problemText "Cik ciparu tiek uzrakstīts, ja pēc kārtas uzraksta visus veselos pozitīvos skaitļus no $1$ līdz $1979$?"@lv ;
+    eliozo:problemTextHtml "<p>Cik ciparu tiek uzrakstīts, ja pēc kārtas uzraksta visus veselos pozitīvos skaitļus no $1$ līdz $1979$?</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.4" ;
+    eliozo:suggestedGrade 4 .
+
+eliozo:LV.NOL.1979.4.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 4 ;
+    eliozo:problemID "LV.NOL.1979.4.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.4.2.SUB1 ;
+    eliozo:problemText "Klasē ir mazāk nekā $50$ skolēnu. Kādā kontroldarbā puse skolēnu saņēma atzīmi \"$5$\", trešdaļa – atzīmi \"$4$\", septītdaļa – atzīmi \"$3$\", pārējie – atzīmi \"$2$\". Cik skolēnu saņēma atzīmi \"$2$\"?"@lv ;
+    eliozo:problemTextHtml "<p>Klasē ir mazāk nekā $50$ skolēnu. Kādā kontroldarbā puse skolēnu saņēma atzīmi \"$5$\", trešdaļa – atzīmi \"$4$\", septītdaļa – atzīmi \"$3$\", pārējie – atzīmi \"$2$\". Cik skolēnu saņēma atzīmi \"$2$\"?</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.4" ;
+    eliozo:suggestedGrade 4 .
+
+eliozo:LV.NOL.1979.4.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 4 ;
+    eliozo:problemID "LV.NOL.1979.4.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.4.3.SUB1 ;
+    eliozo:problemText "Pierādīt, ka trijstūra un četrstūra apvienojums var būt trijstūris, četrstūris, ... , desmitstūris."@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka trijstūra un četrstūra apvienojums var būt trijstūris, četrstūris, ... , desmitstūris.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.4" ;
+    eliozo:suggestedGrade 4 .
+
+eliozo:LV.NOL.1979.4.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructExample",
+        "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 4 ;
+    eliozo:problemID "LV.NOL.1979.4.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.4.4.SUB1 ;
+    eliozo:problemText """Sešpadsmit punkti izvietoti kvadrātiskā režģī, kā parādīts 29.1. zīmējumā. Uzrādiet $16$ nogriežņus, kuru galapunkti ir $2$ no dotajiem punktiem un starp kuriem nav paralēlu nogriežņu.
+
+Vai var uzrādīt $17$ šādus nogriežņus?
+
+![](LV.NOL.1979.4.4.png){ width=100px }
+
+29.2.zīm."""@lv ;
+    eliozo:problemTextHtml """<p>Sešpadsmit punkti izvietoti kvadrātiskā režģī, kā parādīts 29.1. zīmējumā. Uzrādiet $16$ nogriežņus, kuru galapunkti ir $2$ no dotajiem punktiem un starp kuriem nav paralēlu nogriežņu.</p>
+<p>Vai var uzrādīt $17$ šādus nogriežņus?</p>
+<p><img alt="" src="LV.NOL.1979.4.4.png" />{ width=100px }</p>
+<p>29.2.zīm.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructExample",
+        "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.4" ;
+    eliozo:suggestedGrade 4 .
+
+eliozo:LV.NOL.1979.4.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 4 ;
+    eliozo:problemID "LV.NOL.1979.4.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.4.5.SUB1 ;
+    eliozo:problemText "No stieples gabaliem jāizveido kuba karkass. Stieples gabalu gali drīkst atrasties tikai kuba virsotnēs; stieple nedrīkst divas vai vairākas reizes iet pa vienu un to pašu šķautnes posmu. Kāds ir mazākais stieples gabalu skaits, lai varētu izveidot karkasu?"@lv ;
+    eliozo:problemTextHtml "<p>No stieples gabaliem jāizveido kuba karkass. Stieples gabalu gali drīkst atrasties tikai kuba virsotnēs; stieple nedrīkst divas vai vairākas reizes iet pa vienu un to pašu šķautnes posmu. Kāds ir mazākais stieples gabalu skaits, lai varētu izveidot karkasu?</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.4" ;
+    eliozo:suggestedGrade 4 .
+
+eliozo:LV.NOL.1979.5.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.NOL.1979.5.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.5.1.SUB1 ;
+    eliozo:problemText "Atrast skaitli, kuram ir tieši $12$ pozitīvi dalītāji."@lv ;
+    eliozo:problemTextHtml "<p>Atrast skaitli, kuram ir tieši $12$ pozitīvi dalītāji.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructExample" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.NOL.1979.5.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.NOL.1979.5.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.5.2.SUB1 ;
+    eliozo:problemText """Kurš skaitlis lielāks:
+$$
+\\frac{19791979}{19791980}\\quad \\text{vai}\\quad \\frac{19791980}{19791981}\\ ?
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Kurš skaitlis lielāks:
+$$
+\\frac{19791979}{19791980}\\quad \\text{vai}\\quad \\frac{19791980}{19791981}\\ ?
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.NOL.1979.5.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.NOL.1979.5.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.5.3.SUB1 ;
+    eliozo:problemText "Deviņas vienādas grāmatas maksā $11$ rubļus ar kapeikām, bet $13$ tādas pašas grāmatas maksā $15$ rubļus ar kapeikām. Cik maksā $22$ šādas grāmatas?"@lv ;
+    eliozo:problemTextHtml "<p>Deviņas vienādas grāmatas maksā $11$ rubļus ar kapeikām, bet $13$ tādas pašas grāmatas maksā $15$ rubļus ar kapeikām. Cik maksā $22$ šādas grāmatas?</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.NOL.1979.5.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructExample",
+        "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.NOL.1979.5.4" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.5.4.A,
+        eliozo:PART.LV.NOL.1979.5.4.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.5.4.SUB1 ;
+    eliozo:problemText """Kvadrāts sastāv no $4\\cdot 4$ rūtiņām.
+
+**(A)** Iekrāsot tajā $10$ rūtiņas tā, lai iekrāsotajai figūrai būtu simetrijas ass.
+
+**(B)** Vai var šādi iekrāsot $11$ rūtiņas?"""@lv ;
+    eliozo:problemTextHtml """<p>Kvadrāts sastāv no $4\\cdot 4$ rūtiņām.</p>
+<p><strong>(A)</strong> Iekrāsot tajā $10$ rūtiņas tā, lai iekrāsotajai figūrai būtu simetrijas ass.</p>
+<p><strong>(B)</strong> Vai var šādi iekrāsot $11$ rūtiņas?</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructExample",
+        "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.NOL.1979.5.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.NOL.1979.5.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.5.5.SUB1 ;
+    eliozo:problemText """Skolā saņemta vēstule, kurā starp citu teikts:
+
+"Mūsu klasē ir zēni un meitenes. Ja es, Pēteris un Ilze sevi neskaitām, tad zēnu ir $6$ reizes vairāk nekā meiteņu. Bet, ja es un Ilze tiekam skaitīti (bet Pēteris nē), tad zēnu ir $5$ reizes vairāk nekā meiteņu."
+
+Cik zēnu un cik meiteņu ir šajā klasē?"""@lv ;
+    eliozo:problemTextHtml """<p>Skolā saņemta vēstule, kurā starp citu teikts:</p>
+<p>"Mūsu klasē ir zēni un meitenes. Ja es, Pēteris un Ilze sevi neskaitām, tad zēnu ir $6$ reizes vairāk nekā meiteņu. Bet, ja es un Ilze tiekam skaitīti (bet Pēteris nē), tad zēnu ir $5$ reizes vairāk nekā meiteņu."</p>
+<p>Cik zēnu un cik meiteņu ir šajā klasē?</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.NOL.1979.6.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.NOL.1979.6.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.6.1.SUB1 ;
+    eliozo:problemText """Atrisināt vienādojumu
+$$
+2\\cdot(3{,}5x-6)=\\frac{3}{4}x+\\frac{7}{10}(x+1).
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrisināt vienādojumu
+$$
+2\\cdot(3{,}5x-6)=\\frac{3}{4}x+\\frac{7}{10}(x+1).
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.NOL.1979.6.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.NOL.1979.6.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.6.2.SUB1 ;
+    eliozo:problemText """Figūra sastāv no $3$ dažādām riņķa līnijām.
+
+Cik simetrijas asu tām var būt?"""@lv ;
+    eliozo:problemTextHtml """<p>Figūra sastāv no $3$ dažādām riņķa līnijām.</p>
+<p>Cik simetrijas asu tām var būt?</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.NOL.1979.6.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.NOL.1979.6.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.6.3.SUB1 ;
+    eliozo:problemText """Atrast koeficientu summu polinomam, ko iegūst, atverot iekavas reizinājumā
+$$
+(5x^2-8x+4)\\cdot(4x^2-7x+4)\\cdot(3x^2-6x+4).
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrast koeficientu summu polinomam, ko iegūst, atverot iekavas reizinājumā
+$$
+(5x^2-8x+4)\\cdot(4x^2-7x+4)\\cdot(3x^2-6x+4).
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.NOL.1979.6.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.NOL.1979.6.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.6.4.SUB1 ;
+    eliozo:problemText """Figūru $F$ pagriežot ap centru $O$ par $7^{\\circ}$ lielu leņķi vai par $9^{\\circ}$ lielu leņķi, tā attēlojas pati par sevi.
+
+Pierādīt, ka tas pats notiek, pagriežot $F$ ap $O$ par $1^{\\circ}$ lielu leņķi."""@lv ;
+    eliozo:problemTextHtml """<p>Figūru $F$ pagriežot ap centru $O$ par $7^{\\circ}$ lielu leņķi vai par $9^{\\circ}$ lielu leņķi, tā attēlojas pati par sevi.</p>
+<p>Pierādīt, ka tas pats notiek, pagriežot $F$ ap $O$ par $1^{\\circ}$ lielu leņķi.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.NOL.1979.6.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.NOL.1979.6.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.6.5.SUB1 ;
+    eliozo:problemText """Mainīgie $x$ un $y$ ir proporcionāli. Tabula (skat. 29.2. zīm) paredzēta to vērtību attēlošanai. Neviena no vērtībām nav $0$.
+
+![](LV.NOL.1979.6.5.png){ width=200px }
+
+29.2. zīm.
+
+Kāds ir mazākais tabulas rūtiņu skaits, kuras jāaizpilda, lai pārējās rūtiņas varētu aizpildīt viennozīmīgi?"""@lv ;
+    eliozo:problemTextHtml """<p>Mainīgie $x$ un $y$ ir proporcionāli. Tabula (skat. 29.2. zīm) paredzēta to vērtību attēlošanai. Neviena no vērtībām nav $0$.</p>
+<p><img alt="" src="LV.NOL.1979.6.5.png" />{ width=200px }</p>
+<p>29.2. zīm.</p>
+<p>Kāds ir mazākais tabulas rūtiņu skaits, kuras jāaizpilda, lai pārējās rūtiņas varētu aizpildīt viennozīmīgi?</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.NOL.1979.7.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.NOL.1979.7.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.7.1.SUB1 ;
+    eliozo:problemText """Atrisināt nevienādību
+$$
+\\frac{3-x}{x+3} \\ge 0.
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrisināt nevienādību
+$$
+\\frac{3-x}{x+3} \\ge 0.
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.NOL.1979.7.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.NOL.1979.7.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.7.2.SUB1 ;
+    eliozo:problemText """Atrisināt vienādojumu
+$$
+x^8+2x^6+3x^4-6x^2=0.
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrisināt vienādojumu
+$$
+x^8+2x^6+3x^4-6x^2=0.
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.NOL.1979.7.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.NOL.1979.7.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.7.3.SUB1 ;
+    eliozo:problemText """Dots, ka $0 \\le x \\le y \\le z \\le u \\le v \\le 10$. Atrast izteiksmes
+$$
+5x-4y+3z-2u+v
+$$
+lielāko un mazāko iespējamo vērtību."""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka $0 \\le x \\le y \\le z \\le u \\le v \\le 10$. Atrast izteiksmes
+$$
+5x-4y+3z-2u+v
+$$
+lielāko un mazāko iespējamo vērtību.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.NOL.1979.7.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.NOL.1979.7.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.7.4.SUB1 ;
+    eliozo:problemText "Trijstūrim $ABC$ var konstruēt riņķa līniju, kas pieskaras tā visām malām to viduspunktos. Pierādīt, ka trijstūris $ABC$ ir regulārs."@lv ;
+    eliozo:problemTextHtml "<p>Trijstūrim $ABC$ var konstruēt riņķa līniju, kas pieskaras tā visām malām to viduspunktos. Pierādīt, ka trijstūris $ABC$ ir regulārs.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.NOL.1979.7.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.NOL.1979.7.5" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.7.5.A,
+        eliozo:PART.LV.NOL.1979.7.5.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.7.5.SUB1 ;
+    eliozo:problemText """Trapeces $ABCD$ diagonāles $AC$ un $BD$ krustojas punktā $O$. Trapeces pamati ir $AD$ un $BC$.
+
+**(A)** Dots, ka $S_{AOB}=1$. Aprēķināt $S_{COD}$.
+
+**(B)** Papildus dots, ka $S_{BOC}=2$. Aprēķināt $S_{AOD}$."""@lv ;
+    eliozo:problemTextHtml """<p>Trapeces $ABCD$ diagonāles $AC$ un $BD$ krustojas punktā $O$. Trapeces pamati ir $AD$ un $BC$.</p>
+<p><strong>(A)</strong> Dots, ka $S_{AOB}=1$. Aprēķināt $S_{COD}$.</p>
+<p><strong>(B)</strong> Papildus dots, ka $S_{BOC}=2$. Aprēķināt $S_{AOD}$.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.NOL.1979.8.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.NOL.1979.8.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.8.1.SUB1 ;
+    eliozo:problemText """Atrisināt vienādojumu sistēmu
+$$
+\\begin{cases}
+x^2-xy+y^2=13,\\\\
+x+y=5.
+\\end{cases}
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Atrisināt vienādojumu sistēmu
+$$
+\\begin{cases}
+x^2-xy+y^2=13,\\\\
+x+y=5.
+\\end{cases}
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.NOL.1979.8.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.NOL.1979.8.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.8.2.SUB1 ;
+    eliozo:problemText """Divu riņķa līniju rādiusu garumi ir $13$ cm un $14$ cm, un attālums starp to centriem ir $15$ cm.  
+Aprēķināt šo riņķa līniju kopējās hordas garumu."""@lv ;
+    eliozo:problemTextHtml """<p>Divu riņķa līniju rādiusu garumi ir $13$ cm un $14$ cm, un attālums starp to centriem ir $15$ cm.<br />
+Aprēķināt šo riņķa līniju kopējās hordas garumu.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.NOL.1979.8.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.NOL.1979.8.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.8.3.SUB1 ;
+    eliozo:problemText """Skaitļu virknes pirmais loceklis ir $1$, divi nākošie locekļi ir $2$, trīs nākošie locekļi ir $3$, ..., $n$ nākošie locekļi ir $n$, ... . (Tātad virknes sākuma posms ir $1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, \\ldots$).  
+Aprēķināt šīs virknes $1979$-to locekli."""@lv ;
+    eliozo:problemTextHtml """<p>Skaitļu virknes pirmais loceklis ir $1$, divi nākošie locekļi ir $2$, trīs nākošie locekļi ir $3$, ..., $n$ nākošie locekļi ir $n$, ... . (Tātad virknes sākuma posms ir $1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, \\ldots$).<br />
+Aprēķināt šīs virknes $1979$-to locekli.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.NOL.1979.8.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.NOL.1979.8.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.8.4.SUB1 ;
+    eliozo:problemText """Dots, ka $x$ un $y$ ir pozitīvi skaitļi, kas apmierina nevienādību sistēmu
+$$
+\\begin{cases}
+4x-y \\ge 4 \\\\
+y-x \\le 2 .
+\\end{cases}
+$$
+Aprēķināt vislielāko iespējamo attiecības $\\dfrac{y}{x}$ vērtību."""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka $x$ un $y$ ir pozitīvi skaitļi, kas apmierina nevienādību sistēmu
+$$
+\\begin{cases}
+4x-y \\ge 4 \\\\
+y-x \\le 2 .
+\\end{cases}
+$$
+Aprēķināt vislielāko iespējamo attiecības $\\dfrac{y}{x}$ vērtību.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.NOL.1979.8.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructProcedure",
+        "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.NOL.1979.8.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.8.5.SUB1 ;
+    eliozo:problemText "Plaknē dots šaurs leņķis $\\alpha$ ar virsotni $O$, kā arī nogrieznis $a$. Konstruēt punktus $A$ un $B$ tā, lai tie katrs piederētu dažādām leņķa $\\alpha$ malām, nogrieznis $AB$ būtu vienāds ar nogriezni $a$, un trijstūra $AOB$ laukums būtu vislielākais iespējamais."@lv ;
+    eliozo:problemTextHtml "<p>Plaknē dots šaurs leņķis $\\alpha$ ar virsotni $O$, kā arī nogrieznis $a$. Konstruēt punktus $A$ un $B$ tā, lai tie katrs piederētu dažādām leņķa $\\alpha$ malām, nogrieznis $AB$ būtu vienāds ar nogriezni $a$, un trijstūra $AOB$ laukums būtu vislielākais iespējamais.</p>"@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructProcedure",
+        "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.NOL.1979.9.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.NOL.1979.9.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.9.1.SUB1 ;
+    eliozo:problemText """Dots regulārs trijstūris $ABC$ ar malas garumu $1$, $O$ ir šī trijstūra centrs. $A_1B_1C_1$ ir otrs regulārs trijstūris, kas simetrisks trijstūrim $ABC$ attiecībā pret centru $O$ (skat. 29.1. zīm.).  
+Aprēķināt trijstūru $ABC$ un $A_1B_1C_1$ kopējās daļas laukumu.
+
+![](LV.NOL.1979.9.1.png){ width=200px }
+
+29.1. zīm."""@lv ;
+    eliozo:problemTextHtml """<p>Dots regulārs trijstūris $ABC$ ar malas garumu $1$, $O$ ir šī trijstūra centrs. $A_1B_1C_1$ ir otrs regulārs trijstūris, kas simetrisks trijstūrim $ABC$ attiecībā pret centru $O$ (skat. 29.1. zīm.).<br />
+Aprēķināt trijstūru $ABC$ un $A_1B_1C_1$ kopējās daļas laukumu.</p>
+<p><img alt="" src="LV.NOL.1979.9.1.png" />{ width=200px }</p>
+<p>29.1. zīm.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.NOL.1979.9.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.NOL.1979.9.2" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.9.2.A,
+        eliozo:PART.LV.NOL.1979.9.2.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.9.2.SUB1 ;
+    eliozo:problemText """Dota skaitļu virkne, kuras vispārīgais loceklis ir
+$$
+x_n=\\frac{2n^2+n+1}{n^2+3n+1}.
+$$
+
+Pierādīt, ka tās robeža ir $2$,
+
+**(A)** lietojot teorēmas par summas, dalījuma utt. robežām;
+
+**(B)** lietojot robežas definīciju un nelietojot teorēmas par summas, dalījuma utt. robežām."""@lv ;
+    eliozo:problemTextHtml """<p>Dota skaitļu virkne, kuras vispārīgais loceklis ir
+$$
+x_n=\\frac{2n^2+n+1}{n^2+3n+1}.
+$$
+
+Pierādīt, ka tās robeža ir $2$,</p>
+<p><strong>(A)</strong> lietojot teorēmas par summas, dalījuma utt. robežām;</p>
+<p><strong>(B)</strong> lietojot robežas definīciju un nelietojot teorēmas par summas, dalījuma utt. robežām.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.NOL.1979.9.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence",
+        "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.NOL.1979.9.3" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.9.3.A,
+        eliozo:PART.LV.NOL.1979.9.3.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.9.3.SUB1 ;
+    eliozo:problemText """Pierādīt, ka
+
+**(A)** $\\lg 7$ ir iracionāls skaitlis,
+
+**(B)** eksistē tādi iracionāli skaitļi $\\alpha$ un $\\beta$, ka $\\alpha^\\beta$ ir racionāls skaitlis."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādīt, ka</p>
+<p><strong>(A)</strong> $\\lg 7$ ir iracionāls skaitlis,</p>
+<p><strong>(B)</strong> eksistē tādi iracionāli skaitļi $\\alpha$ un $\\beta$, ka $\\alpha^\\beta$ ir racionāls skaitlis.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveExistence",
+        "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.NOL.1979.9.4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.NOL.1979.9.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.9.4.SUB1 ;
+    eliozo:problemText """Vai var novietot $11$ punktus tā, lai, projicējot tos visus paralēli, projekciju plaknē varētu iegūt jebkuru skaitu punktu no $3$ līdz $11$ atkarībā no projicējošo staru virziena?
+
+Ja nevar, tad pierādiet, kāpēc.
+
+Ja var, tad aprakstiet, kā var novietot punktus, un katram veselam skaitlim no $3$ līdz $11$ norādiet tādu projicējošo staru virzienu, ar kuru projekciju plaknē iegūto punktu skaits vienāds ar šo veselo skaitli."""@lv ;
+    eliozo:problemTextHtml """<p>Vai var novietot $11$ punktus tā, lai, projicējot tos visus paralēli, projekciju plaknē varētu iegūt jebkuru skaitu punktu no $3$ līdz $11$ atkarībā no projicējošo staru virziena?</p>
+<p>Ja nevar, tad pierādiet, kāpēc.</p>
+<p>Ja var, tad aprakstiet, kā var novietot punktus, un katram veselam skaitlim no $3$ līdz $11$ norādiet tādu projicējošo staru virzienu, ar kuru projekciju plaknē iegūto punktu skaits vienāds ar šo veselo skaitli.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.NOL.1979.9.5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.NOL.1979" ;
+    eliozo:olympiad "LV.NOL" ;
+    eliozo:olympiadCode "NOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.NOL.1979.9.5" ;
+    eliozo:problemPart eliozo:PART.LV.NOL.1979.9.5.A,
+        eliozo:PART.LV.NOL.1979.9.5.B,
+        eliozo:PART.LV.NOL.1979.9.5.C ;
+    eliozo:problemSolution eliozo:SOLN.LV.NOL.1979.9.5.SUB1 ;
+    eliozo:problemText """Atrast divas funkcijas $f(x)$ un $g(x)$ ar īpašībām:
+
+**(A)** funkcijas $f(x)$ un $g(x)$ ir definētas un nepārtrauktas visos skaitļu taisnes punktos;
+
+**(B)** funkcijām $f(x)$ un $g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos, izņemot $x=0$;
+
+**(C)** funkcijām $f(x)+g(x)$ un $f(x)\\cdot g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos."""@lv ;
+    eliozo:problemTextHtml """<p>Atrast divas funkcijas $f(x)$ un $g(x)$ ar īpašībām:</p>
+<p><strong>(A)</strong> funkcijas $f(x)$ un $g(x)$ ir definētas un nepārtrauktas visos skaitļu taisnes punktos;</p>
+<p><strong>(B)</strong> funkcijām $f(x)$ un $g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos, izņemot $x=0$;</p>
+<p><strong>(C)</strong> funkcijām $f(x)+g(x)$ un $f(x)\\cdot g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos.</p>"""@lv ;
+    eliozo:problemTimeID "1979" ;
+    eliozo:problemYear 1979 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructExample" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.NOL.1979.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:PART.LV.NOL.1979.11.5.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_DecideWinner" .
+
+eliozo:PART.LV.NOL.1979.11.5.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_DecideWinner" .
+
+eliozo:PART.LV.NOL.1979.5.4.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_ConstructExample" .
+
+eliozo:PART.LV.NOL.1979.5.4.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_DecideExistence" .
+
+eliozo:PART.LV.NOL.1979.7.5.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_FindValue" .
+
+eliozo:PART.LV.NOL.1979.7.5.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_FindValue" .
+
+eliozo:PART.LV.NOL.1979.9.2.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_ProveUniversal" .
+
+eliozo:PART.LV.NOL.1979.9.2.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_ProveUniversal" .
+
+eliozo:PART.LV.NOL.1979.9.3.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_ProveUniversal" .
+
+eliozo:PART.LV.NOL.1979.9.3.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_ProveExistence" .
+
+eliozo:PART.LV.NOL.1979.9.5.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_ConstructExample" .
+
+eliozo:PART.LV.NOL.1979.9.5.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_ConstructExample" .
+
+eliozo:PART.LV.NOL.1979.9.5.C a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "C" ;
+    eliozo:partNumber 3 ;
+    eliozo:questionType "QTY_ConstructExample" .
+
+eliozo:SOLN.LV.NOL.1979.10.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.10.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Izpildot pārveidojumus, iegūstam
+
+$$
+\\operatorname{tg}15^{\\circ}=\\operatorname{tg}(45^{\\circ}-30^{\\circ})=\\frac{\\operatorname{tg}45^{\\circ}-\\operatorname{tg}30^{\\circ}}{1+\\operatorname{tg}45^{\\circ}\\cdot \\operatorname{tg}30^{\\circ}}=
+$$
+
+$$
+\\frac{1-\\frac{\\sqrt{3}}{3}}{1+\\frac{\\sqrt{3}}{3}}=2-\\sqrt{3}\\approx 0{,}268.
+$$"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Izpildot pārveidojumus, iegūstam</p>
+<p>$$
+\\operatorname{tg}15^{\\circ}=\\operatorname{tg}(45^{\\circ}-30^{\\circ})=\\frac{\\operatorname{tg}45^{\\circ}-\\operatorname{tg}30^{\\circ}}{1+\\operatorname{tg}45^{\\circ}\\cdot \\operatorname{tg}30^{\\circ}}=
+$$
+
+$$
+\\frac{1-\\frac{\\sqrt{3}}{3}}{1+\\frac{\\sqrt{3}}{3}}=2-\\sqrt{3}\\approx 0{,}268.
+$$</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.10.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.10.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā
+
+$$
+\\cos 3x=\\cos(x+2x)=\\cos x\\cos 2x-\\sin x\\sin 2x=\\cos x(1-4\\sin^2 x),
+$$
+
+tad no vienādības $\\sin 36^{\\circ}=\\cos 54^{\\circ}$ iegūstam
+
+$$
+2\\sin 18^{\\circ}\\cos 18^{\\circ}=\\cos 18^{\\circ}(1-4\\sin^2 18^{\\circ}) \\quad \\Rightarrow
+$$
+
+$$
+2\\sin 18^{\\circ}=1-4\\sin^2 18^{\\circ} \\quad \\Rightarrow
+$$
+
+$$
+4\\sin^2 18^{\\circ}+2\\sin 18^{\\circ}-1=0 \\quad \\Rightarrow
+$$
+
+$$
+\\sin 18^{\\circ}=\\frac{-1\\pm\\sqrt{5}}{4}.
+$$
+
+Tā kā $\\sin 18^{\\circ}>0$, tad $\\sin 18^{\\circ}=\\frac{\\sqrt{5}-1}{4}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā</p>
+<p>$$
+\\cos 3x=\\cos(x+2x)=\\cos x\\cos 2x-\\sin x\\sin 2x=\\cos x(1-4\\sin^2 x),
+$$
+
+tad no vienādības $\\sin 36^{\\circ}=\\cos 54^{\\circ}$ iegūstam
+
+$$
+2\\sin 18^{\\circ}\\cos 18^{\\circ}=\\cos 18^{\\circ}(1-4\\sin^2 18^{\\circ}) \\quad \\Rightarrow
+$$
+
+$$
+2\\sin 18^{\\circ}=1-4\\sin^2 18^{\\circ} \\quad \\Rightarrow
+$$
+
+$$
+4\\sin^2 18^{\\circ}+2\\sin 18^{\\circ}-1=0 \\quad \\Rightarrow
+$$
+
+$$
+\\sin 18^{\\circ}=\\frac{-1\\pm\\sqrt{5}}{4}.
+$$
+
+Tā kā $\\sin 18^{\\circ}&gt;0$, tad $\\sin 18^{\\circ}=\\frac{\\sqrt{5}-1}{4}$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.10.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.10.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Attālums starp šķērsām taisnēm ir īsākais attālums starp punktiem $x$ un $y$, kur punkts $x$ pieder vienai taisnei, bet $y$ -- otrai. Apzīmēsim attālumu starp taisnēm $t_1$ un $t_2$ ar $d$. Uzskatīsim, ka $a\\le b$. Tad
+
+$$
+d\\le a=\\frac{a+a}{2}\\le \\frac{a+b}{2}.
+$$"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Attālums starp šķērsām taisnēm ir īsākais attālums starp punktiem $x$ un $y$, kur punkts $x$ pieder vienai taisnei, bet $y$ -- otrai. Apzīmēsim attālumu starp taisnēm $t_1$ un $t_2$ ar $d$. Uzskatīsim, ka $a\\le b$. Tad</p>
+<p>$$
+d\\le a=\\frac{a+a}{2}\\le \\frac{a+b}{2}.
+$$</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.10.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.10.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā dotā taisne nav paralēla parabolas asij, tad tā pieskarsies parabolai tad un tikai tad, kad tai būs vienīgais kopīgais punkts ar parabolu. Tas būs tad, kad vienādojumam $ax-x^2=4-x$ ir viena sakne. Pārveidojam vienādojumu formā $x^2-(a+1)x+4=0$ un uzrakstām tā diskriminantu:
+
+$$
+D=(a+1)^2-16=0.
+$$
+
+Vienādojuma saknes $a_1=3$, $a_2=-5$ ir meklētās $a$ vērtības."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā dotā taisne nav paralēla parabolas asij, tad tā pieskarsies parabolai tad un tikai tad, kad tai būs vienīgais kopīgais punkts ar parabolu. Tas būs tad, kad vienādojumam $ax-x^2=4-x$ ir viena sakne. Pārveidojam vienādojumu formā $x^2-(a+1)x+4=0$ un uzrakstām tā diskriminantu:</p>
+<p>$$
+D=(a+1)^2-16=0.
+$$
+
+Vienādojuma saknes $a_1=3$, $a_2=-5$ ir meklētās $a$ vērtības.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.10.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.10.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Ja $n$ ir naturāls skaitlis, tad
+
+$$
+0\\le |f(0)-f(1)|=
+$$
+
+$$
+\\left|f(0)-f\\left(\\frac{1}{n}\\right)+f\\left(\\frac{1}{n}\\right)-f\\left(\\frac{2}{n}\\right)+f\\left(\\frac{2}{n}\\right)-f\\left(\\frac{3}{n}\\right)+\\cdots+f\\left(\\frac{n-1}{n}\\right)-f(1)\\right|\\le
+$$
+
+$$
+\\left|f(0)-f\\left(\\frac{1}{n}\\right)\\right|+\\left|f\\left(\\frac{1}{n}\\right)-f\\left(\\frac{2}{n}\\right)\\right|+\\left|f\\left(\\frac{2}{n}\\right)-f\\left(\\frac{3}{n}\\right)\\right|+\\cdots+\\left|f\\left(\\frac{n-1}{n}\\right)-f(1)\\right|\\le
+$$
+
+$$
+\\left|0-\\frac{1}{n}\\right|^2+\\left|\\frac{1}{n}-\\frac{2}{n}\\right|^2+\\cdots+\\left|\\frac{n-1}{n}-1\\right|^2=n\\cdot \\frac{1}{n^2}=\\frac{1}{n}.
+$$
+
+Tā kā nevienādības $0\\le |f(0)-f(1)|\\le \\frac{1}{n}$ ir spēkā visiem naturāliem $n$, un $\\lim_{n\\to\\infty}\\frac{1}{n}=0$, tad $|f(0)-f(1)|=0$, t.i., $f(0)=f(1)$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Ja $n$ ir naturāls skaitlis, tad</p>
+<p>$$
+0\\le |f(0)-f(1)|=
+$$
+
+$$
+\\left|f(0)-f\\left(\\frac{1}{n}\\right)+f\\left(\\frac{1}{n}\\right)-f\\left(\\frac{2}{n}\\right)+f\\left(\\frac{2}{n}\\right)-f\\left(\\frac{3}{n}\\right)+\\cdots+f\\left(\\frac{n-1}{n}\\right)-f(1)\\right|\\le
+$$
+
+$$
+\\left|f(0)-f\\left(\\frac{1}{n}\\right)\\right|+\\left|f\\left(\\frac{1}{n}\\right)-f\\left(\\frac{2}{n}\\right)\\right|+\\left|f\\left(\\frac{2}{n}\\right)-f\\left(\\frac{3}{n}\\right)\\right|+\\cdots+\\left|f\\left(\\frac{n-1}{n}\\right)-f(1)\\right|\\le
+$$
+
+$$
+\\left|0-\\frac{1}{n}\\right|^2+\\left|\\frac{1}{n}-\\frac{2}{n}\\right|^2+\\cdots+\\left|\\frac{n-1}{n}-1\\right|^2=n\\cdot \\frac{1}{n^2}=\\frac{1}{n}.
+$$
+
+Tā kā nevienādības $0\\le |f(0)-f(1)|\\le \\frac{1}{n}$ ir spēkā visiem naturāliem $n$, un $\\lim_{n\\to\\infty}\\frac{1}{n}=0$, tad $|f(0)-f(1)|=0$, t.i., $f(0)=f(1)$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.11.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.11.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Atbrīvojoties no logaritmiem iegūstam
+
+$$x^2-4x+4=2x^2-1\\quad\\Rightarrow\\quad x_1=1,\\ x_2=-5.$$
+
+Taču šīs saknes neder, nepieder vienādojuma definīcijas apgabalam."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Atbrīvojoties no logaritmiem iegūstam</p>
+<p>$$x^2-4x+4=2x^2-1\\quad\\Rightarrow\\quad x_1=1,\\ x_2=-5.$$</p>
+<p>Taču šīs saknes neder, nepieder vienādojuma definīcijas apgabalam.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.11.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.11.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Atzīmēsim punktu $N$, kas ir simetrisks punktam $M$ attiecībā pret riņķa līniju kopīgo centru (skat. 29.7. zīm.).
+
+![](LV.NOL.1979.11.2A.png){ width=150px }
+
+29.7. zīm.
+
+Tad $MANC$ un $NDMB$ ir paralelogrami (jo tie ir četrstūri ar simetrijas centru). No teorēmas par paralelograma malu kvadrātu summu iegūstam:
+
+$$
+\\left(MA^2+MC^2\\right)+\\left(MB^2+MD^2\\right)=\\frac{1}{2}\\left(MN^2+AC^2\\right)+\\frac{1}{2}\\left(MN^2+BD^2\\right)=D^2+d^2.
+$$
+
+kur $D$ un $d$ ir doto riņķa līniju diametru garumi."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Atzīmēsim punktu $N$, kas ir simetrisks punktam $M$ attiecībā pret riņķa līniju kopīgo centru (skat. 29.7. zīm.).</p>
+<p><img alt="" src="LV.NOL.1979.11.2A.png" />{ width=150px }</p>
+<p>29.7. zīm.</p>
+<p>Tad $MANC$ un $NDMB$ ir paralelogrami (jo tie ir četrstūri ar simetrijas centru). No teorēmas par paralelograma malu kvadrātu summu iegūstam:</p>
+<p>$$
+\\left(MA^2+MC^2\\right)+\\left(MB^2+MD^2\\right)=\\frac{1}{2}\\left(MN^2+AC^2\\right)+\\frac{1}{2}\\left(MN^2+BD^2\\right)=D^2+d^2.
+$$
+
+kur $D$ un $d$ ir doto riņķa līniju diametru garumi.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.11.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.11.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim piramīdas augstumu ar $y$, bet pamata malas garumu ar $2x$. Plaknē $SOC$ novilksim $OE$ perpendikulāri $SC$ (skat. 29.8. zīm.)
+
+![](LV.NOL.1979.11.3A.png){ width=200px }
+
+29.8. zīm.
+
+Tad $OC=x\\sqrt{2}$, $SC=\\sqrt{y^2+2x^2}$.
+
+Taisnleņķa trijstūrī $SOC$ nogrieznis $OE$ ir augstums, tātad
+
+$$
+a=OE=\\frac{OS\\cdot OC}{SC}=\\frac{x\\sqrt{2}\\cdot y}{\\sqrt{2x^2+y^2}}.
+$$
+
+No šejienes iegūstam sakarību
+
+$$
+\\frac{1}{2x^2}+\\frac{1}{y^2}=\\frac{1}{a^2}\\quad (1).
+$$
+
+Savienojot $S$ un $O$ ar $CD$ viduspunktu $K$, iegūstam taisnleņķa trijstūri $SOK$, kura augstums pret hipotenūzu ir otrs dotais attālums $b$. No šejienes iegūstam sakarību
+
+$$
+\\frac{1}{x^2}+\\frac{1}{y^2}=\\frac{1}{b^2}\\quad (2).
+$$
+
+No sakarībām $(1)$ un $(2)$ iegūstam
+
+$$
+\\frac{1}{x^2}=2\\left(\\frac{1}{b^2}-\\frac{1}{a^2}\\right),\\quad \\frac{1}{y^2}=\\frac{2}{a^2}-\\frac{1}{b^2}.
+$$
+
+Izmantojot piramīdas tilpuma formulu, iegūstam
+
+$$
+V=\\frac{2a^3b^3}{3(a^2-b^2)\\sqrt{2b^2-a^2}}.
+$$"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim piramīdas augstumu ar $y$, bet pamata malas garumu ar $2x$. Plaknē $SOC$ novilksim $OE$ perpendikulāri $SC$ (skat. 29.8. zīm.)</p>
+<p><img alt="" src="LV.NOL.1979.11.3A.png" />{ width=200px }</p>
+<p>29.8. zīm.</p>
+<p>Tad $OC=x\\sqrt{2}$, $SC=\\sqrt{y^2+2x^2}$.</p>
+<p>Taisnleņķa trijstūrī $SOC$ nogrieznis $OE$ ir augstums, tātad</p>
+<p>$$
+a=OE=\\frac{OS\\cdot OC}{SC}=\\frac{x\\sqrt{2}\\cdot y}{\\sqrt{2x^2+y^2}}.
+$$
+
+No šejienes iegūstam sakarību
+
+$$
+\\frac{1}{2x^2}+\\frac{1}{y^2}=\\frac{1}{a^2}\\quad (1).
+$$
+
+Savienojot $S$ un $O$ ar $CD$ viduspunktu $K$, iegūstam taisnleņķa trijstūri $SOK$, kura augstums pret hipotenūzu ir otrs dotais attālums $b$. No šejienes iegūstam sakarību
+
+$$
+\\frac{1}{x^2}+\\frac{1}{y^2}=\\frac{1}{b^2}\\quad (2).
+$$
+
+No sakarībām $(1)$ un $(2)$ iegūstam
+
+$$
+\\frac{1}{x^2}=2\\left(\\frac{1}{b^2}-\\frac{1}{a^2}\\right),\\quad \\frac{1}{y^2}=\\frac{2}{a^2}-\\frac{1}{b^2}.
+$$
+
+Izmantojot piramīdas tilpuma formulu, iegūstam
+
+$$
+V=\\frac{2a^3b^3}{3(a^2-b^2)\\sqrt{2b^2-a^2}}.
+$$</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.11.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.11.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pieņemsim, ka tādi skaitļi eksistē, un aplūkosim funkciju
+
+$$
+f(x)=a_1\\cos x+a_2\\cos 2x+\\cdots+a_n\\cos nx.
+$$
+
+Tā ir nepārtraukta funkcija un pozitīva visām $x$ vērtībām. Tāpēc integrālis $\\int_0^{2\\pi} f(x)dx$ eksistē un ir pozitīvs, bet
+
+$$
+\\int_0^{2\\pi} f(x)dx=\\sum_{i=1}^n a_i\\int_0^{2\\pi}\\cos ix\\,dx=\\sum_{i=1}^n a_i\\cdot 0=0.
+$$
+
+Iegūta pretruna, tātad skaitļi, kādi bija prasīti uzdevuma nosacījumos, neeksistē."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pieņemsim, ka tādi skaitļi eksistē, un aplūkosim funkciju</p>
+<p>$$
+f(x)=a_1\\cos x+a_2\\cos 2x+\\cdots+a_n\\cos nx.
+$$
+
+Tā ir nepārtraukta funkcija un pozitīva visām $x$ vērtībām. Tāpēc integrālis $\\int_0^{2\\pi} f(x)dx$ eksistē un ir pozitīvs, bet
+
+$$
+\\int_0^{2\\pi} f(x)dx=\\sum_{i=1}^n a_i\\int_0^{2\\pi}\\cos ix\\,dx=\\sum_{i=1}^n a_i\\cdot 0=0.
+$$</p>
+<p>Iegūta pretruna, tātad skaitļi, kādi bija prasīti uzdevuma nosacījumos, neeksistē.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.11.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.11.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**(A)** Uzvar tas, kas izdara pirmo gājienu, jo $31$ nav divnieka pakāpe.
+
+**(B)** Aplūkosim uzreiz vispārīgo gadījumu. Apzīmēsim spēlētāju, kas izdara pirmo gājienu ar $A$, bet viņa pretinieku ar $B$.
+
+1. Pieņemsim, ka $n$ nav divnieka pakāpe ar naturālu kāpinātāju. Tad eksistē tāds naturāls skaitlis $k$, ka $2^k<n<2^{k+1}$. Parādīsim, ka šajā gadījumā $A$ var uzvarēt. Ar savu pirmo gājienu $A$ paņem $(n-2^k)$ sērkociņus, atstājot kaudzē $2^k$ sērkociņus. Ievērosim, ka $B$ tagad nevar paņemt visus sērkociņus, jo viņš nedrīkst ņemt vairāk sērkociņus, kā paņēma $A$. Ja $B$ ņem pusi vai vairāk par atlikušajiem sērkociņiem, tad zaudē, jo nākošajā gājienā $A$ drīkst paņemt visus atlikušos. Ja turpretī $B$ ņem mazāk par $2^{k-1}$ sērkociņiem, tad $A$ rīcībā nonāk kaudzīte ar $n_1$ sērkociņiem, kur $2^{k-1}<n_1<2^k$. Rīkojoties atkārtoti, kā pirmajā gājienā, $A$ panāk uzvaru.
+
+2. $n=2^k$; šajā gadījumā var uzvarēt spēlētājs $B$, ja viņš spēlē tā, kā $A$ spēlēja pirmajā gadījumā."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>(A)</strong> Uzvar tas, kas izdara pirmo gājienu, jo $31$ nav divnieka pakāpe.</p>
+<p><strong>(B)</strong> Aplūkosim uzreiz vispārīgo gadījumu. Apzīmēsim spēlētāju, kas izdara pirmo gājienu ar $A$, bet viņa pretinieku ar $B$.</p>
+<ol>
+<li>
+<p>Pieņemsim, ka $n$ nav divnieka pakāpe ar naturālu kāpinātāju. Tad eksistē tāds naturāls skaitlis $k$, ka $2^k&lt;n&lt;2^{k+1}$. Parādīsim, ka šajā gadījumā $A$ var uzvarēt. Ar savu pirmo gājienu $A$ paņem $(n-2^k)$ sērkociņus, atstājot kaudzē $2^k$ sērkociņus. Ievērosim, ka $B$ tagad nevar paņemt visus sērkociņus, jo viņš nedrīkst ņemt vairāk sērkociņus, kā paņēma $A$. Ja $B$ ņem pusi vai vairāk par atlikušajiem sērkociņiem, tad zaudē, jo nākošajā gājienā $A$ drīkst paņemt visus atlikušos. Ja turpretī $B$ ņem mazāk par $2^{k-1}$ sērkociņiem, tad $A$ rīcībā nonāk kaudzīte ar $n_1$ sērkociņiem, kur $2^{k-1}&lt;n_1&lt;2^k$. Rīkojoties atkārtoti, kā pirmajā gājienā, $A$ panāk uzvaru.</p>
+</li>
+<li>
+<p>$n=2^k$; šajā gadījumā var uzvarēt spēlētājs $B$, ja viņš spēlē tā, kā $A$ spēlēja pirmajā gadījumā.</p>
+</li>
+</ol>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.4.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.4.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Šajā intervālā ir $9$ viencipara skaitļi, $90$ divciparu skaitļi (no $10$ līdz $99$), $900$ trīsciparu skaitļi (no $100$ līdz $999$) un $980$ četrciparu skaitļi (no $1000$ līdz $1979$). Tātad kopējais ciparu skaits ir
+
+$$9 \\cdot 1 + 90 \\cdot 2 + 900 \\cdot 3 + 980 \\cdot 4 = 6709.$$"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Šajā intervālā ir $9$ viencipara skaitļi, $90$ divciparu skaitļi (no $10$ līdz $99$), $900$ trīsciparu skaitļi (no $100$ līdz $999$) un $980$ četrciparu skaitļi (no $1000$ līdz $1979$). Tātad kopējais ciparu skaits ir</p>
+<p>$$9 \\cdot 1 + 90 \\cdot 2 + 900 \\cdot 3 + 980 \\cdot 4 = 6709.$$</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.4.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.4.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+No dotā seko, ka skolēnu skaits klasē dalās ar $2$, $3$ un $7$; tātad dalās ar $\\operatorname{MKD}(2,3,7)=42$. Tā kā skolēnu skaits klasē ir mazāks par $50$, tad tas ir vienāds ar $42$. Tātad $21$ skolēns saņēma atzīmi "$5$", $14$ skolēni – atzīmi "$4$", $6$ skolēni – atzīmi "$3$". Atlikušie $42-21-14-6=1$ skolēni (precīzāk, skolēns) saņēma atzīmi "$2$"."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>No dotā seko, ka skolēnu skaits klasē dalās ar $2$, $3$ un $7$; tātad dalās ar $\\operatorname{MKD}(2,3,7)=42$. Tā kā skolēnu skaits klasē ir mazāks par $50$, tad tas ir vienāds ar $42$. Tātad $21$ skolēns saņēma atzīmi "$5$", $14$ skolēni – atzīmi "$4$", $6$ skolēni – atzīmi "$3$". Atlikušie $42-21-14-6=1$ skolēni (precīzāk, skolēns) saņēma atzīmi "$2$".</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.4.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.4.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Atbilstošie zīmējumi parādīti 29.3. zīmējumā.
+
+![](LV.NOL.1979.4.3A.png){ width=100px }
+
+$3.$
+
+![](LV.NOL.1979.4.3B.png){ width=150px }
+
+$4.$
+
+![](LV.NOL.1979.4.3C.png){ width=100px }
+
+$5.$
+
+![](LV.NOL.1979.4.3D.png){ width=150px }
+
+$6.$
+
+![](LV.NOL.1979.4.3E.png){ width=100px }
+
+$7.$
+
+![](LV.NOL.1979.4.3F.png){ width=100px }
+
+$8.$
+
+![](LV.NOL.1979.4.3G.png){ width=150px }
+
+$9.$
+
+![](LV.NOL.1979.4.3H.png){ width=150px }
+
+$10.$
+
+29.3. zīm.
+
+Zem zīmējuma norādīts atbilstošā daudzstūra virsotņu skaits."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Atbilstošie zīmējumi parādīti 29.3. zīmējumā.</p>
+<p><img alt="" src="LV.NOL.1979.4.3A.png" />{ width=100px }</p>
+<p>$3.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3B.png" />{ width=150px }</p>
+<p>$4.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3C.png" />{ width=100px }</p>
+<p>$5.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3D.png" />{ width=150px }</p>
+<p>$6.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3E.png" />{ width=100px }</p>
+<p>$7.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3F.png" />{ width=100px }</p>
+<p>$8.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3G.png" />{ width=150px }</p>
+<p>$9.$</p>
+<p><img alt="" src="LV.NOL.1979.4.3H.png" />{ width=150px }</p>
+<p>$10.$</p>
+<p>29.3. zīm.</p>
+<p>Zem zīmējuma norādīts atbilstošā daudzstūra virsotņu skaits.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.4.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.4.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Kā novilkt $16$ nogriežņus, parādīts 29.4. zīmējumā.
+
+![](LV.NOL.1979.4.4A.png){ width=100px }
+
+29.4.zīm.
+
+$17$ šādus nogriežņus novilkt nevar. Divi virzieni ir horizontālais un vertikālais. Atliek novilkt $15$ nogriežņus; tie ir divu tipu: "augoši" un "dilstoši". Ja novilkts "augošs" nogrieznis, tad to var paralēli pārbīdīt tā, ka tā viena virsotne nonāk kreisajā apakšējā stūrī (līdzīgi "dilstošos" nogriežņus var vilkt no labā apakšējā stūra). No $15$ nogriežņiem būs vismaz $8$ "augoši" vai $8$ "dilstoši" nogriežņi, taču viegli pārbaudīt, ka no viena stūra var novilkt ne vairāk par $7$ neparalēliem slīpiem nogriežņiem."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Kā novilkt $16$ nogriežņus, parādīts 29.4. zīmējumā.</p>
+<p><img alt="" src="LV.NOL.1979.4.4A.png" />{ width=100px }</p>
+<p>29.4.zīm.</p>
+<p>$17$ šādus nogriežņus novilkt nevar. Divi virzieni ir horizontālais un vertikālais. Atliek novilkt $15$ nogriežņus; tie ir divu tipu: "augoši" un "dilstoši". Ja novilkts "augošs" nogrieznis, tad to var paralēli pārbīdīt tā, ka tā viena virsotne nonāk kreisajā apakšējā stūrī (līdzīgi "dilstošos" nogriežņus var vilkt no labā apakšējā stūra). No $15$ nogriežņiem būs vismaz $8$ "augoši" vai $8$ "dilstoši" nogriežņi, taču viegli pārbaudīt, ka no viena stūra var novilkt ne vairāk par $7$ neparalēliem slīpiem nogriežņiem.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.4.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.4.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Stieples karkasu var izveidot mazākais no $4$ stieples gabaliem.
+
+No katras kuba virsotnes iziet $3$ nogriežņi, tā kā $3$ ir nepāra skaitlis, tad virsotnē jābūt vismaz vienam stieples galam. Tā kā kubam ir $8$ virsotnes, tad jābūt vismaz $8$ stiepļu galiem – tātad vismaz $4$ stieplēm.
+
+29.5. zīmējumā parādīts, kā kuba karkasu izveidot no $4$ stieples gabaliem.
+
+![](LV.NOL.1979.4.5A.png){ width=200px }
+
+29.5.zīm."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Stieples karkasu var izveidot mazākais no $4$ stieples gabaliem.</p>
+<p>No katras kuba virsotnes iziet $3$ nogriežņi, tā kā $3$ ir nepāra skaitlis, tad virsotnē jābūt vismaz vienam stieples galam. Tā kā kubam ir $8$ virsotnes, tad jābūt vismaz $8$ stiepļu galiem – tātad vismaz $4$ stieplēm.</p>
+<p>29.5. zīmējumā parādīts, kā kuba karkasu izveidot no $4$ stieples gabaliem.</p>
+<p><img alt="" src="LV.NOL.1979.4.5A.png" />{ width=200px }</p>
+<p>29.5.zīm.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.5.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.5.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tāds, piemēram, ir skaitlis $2^{11}$. Tā dalītāji ir skaitļi
+
+$$
+1=2^0,\\ 2^1,\\ 2^2,\\ 2^3,\\ldots,\\ 2^{11}.
+$$
+
+Kā redzams, šā skaitļa dalītāju skaits ir $12$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tāds, piemēram, ir skaitlis $2^{11}$. Tā dalītāji ir skaitļi</p>
+<p>$$
+1=2^0,\\ 2^1,\\ 2^2,\\ 2^3,\\ldots,\\ 2^{11}.
+$$
+
+Kā redzams, šā skaitļa dalītāju skaits ir $12$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.5.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.5.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim skaitli $19791980$ ar $n$. Uzdevums ir salīdzināt skaitļus $\\frac{n-1}{n}$ un $\\frac{n}{n+1}$.
+
+No nevienādības
+
+$$
+\\frac{n-1}{n}=1-\\frac{1}{n}<1-\\frac{1}{n+1}=\\frac{n}{n+1}
+$$
+
+seko, ka pirmais no uzrakstītajiem skaitļiem ir mazāks par otro."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim skaitli $19791980$ ar $n$. Uzdevums ir salīdzināt skaitļus $\\frac{n-1}{n}$ un $\\frac{n}{n+1}$.</p>
+<p>No nevienādības</p>
+<p>$$
+\\frac{n-1}{n}=1-\\frac{1}{n}&lt;1-\\frac{1}{n+1}=\\frac{n}{n+1}
+$$</p>
+<p>seko, ka pirmais no uzrakstītajiem skaitļiem ir mazāks par otro.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.5.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.5.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim vienas grāmatas cenu ar $x$.
+
+No uzdevuma pirmā nosacījuma seko, ka $9x>11 \\Rightarrow x>\\frac{11}{9}$.
+
+No uzdevuma otrā nosacījuma seko, ka $13x<16 \\Rightarrow x<\\frac{16}{13}$.
+
+Tātad $1,22<\\frac{11}{9}<x<\\frac{16}{13}<1,24$.
+
+Ņemot vērā, ka $x$ izsakās rubļos un kapeikās, skaitlim $x$ aiz komata var būt tikai divi cipari; tātad $x=1,23$, un $22$ grāmatu kopējā cena ir $27$ rubļi un $6$ kapeikas (jo $1,23\\cdot 22=27,06$)."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim vienas grāmatas cenu ar $x$.</p>
+<p>No uzdevuma pirmā nosacījuma seko, ka $9x&gt;11 \\Rightarrow x&gt;\\frac{11}{9}$.</p>
+<p>No uzdevuma otrā nosacījuma seko, ka $13x&lt;16 \\Rightarrow x&lt;\\frac{16}{13}$.</p>
+<p>Tātad $1,22&lt;\\frac{11}{9}&lt;x&lt;\\frac{16}{13}&lt;1,24$.</p>
+<p>Ņemot vērā, ka $x$ izsakās rubļos un kapeikās, skaitlim $x$ aiz komata var būt tikai divi cipari; tātad $x=1,23$, un $22$ grāmatu kopējā cena ir $27$ rubļi un $6$ kapeikas (jo $1,23\\cdot 22=27,06$).</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.5.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.5.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**(A)** un **(B)** To var izdarīt abos gadījumos (skat. 29.6. zīm.).
+
+![](LV.NOL.1979.5.4A.png){ width=250px }
+
+29.6. zīm."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>(A)</strong> un <strong>(B)</strong> To var izdarīt abos gadījumos (skat. 29.6. zīm.).</p>
+<p><img alt="" src="LV.NOL.1979.5.4A.png" />{ width=250px }</p>
+<p>29.6. zīm.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.5.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.5.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim ar $m$ meiteņu skaitu klasē, bet ar $z$ – zēnu skaitu klasē. No dotā iegūstam vienādojumu sistēmu
+
+$$
+\\begin{cases}
+(m-1)\\cdot 6=z-2\\\\
+m\\cdot 5=z-1
+\\end{cases}
+\\Leftrightarrow
+\\begin{cases}
+6m=z+4\\\\
+5m=z-1
+\\end{cases}.
+$$
+
+Atņemot no pirmā vienādojuma otro, iegūstam $m=5$, $z=26$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim ar $m$ meiteņu skaitu klasē, bet ar $z$ – zēnu skaitu klasē. No dotā iegūstam vienādojumu sistēmu</p>
+<p>$$
+\\begin{cases}
+(m-1)\\cdot 6=z-2\\\\
+m\\cdot 5=z-1
+\\end{cases}
+\\Leftrightarrow
+\\begin{cases}
+6m=z+4\\\\
+5m=z-1
+\\end{cases}.
+$$
+
+Atņemot no pirmā vienādojuma otro, iegūstam $m=5$, $z=26$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.6.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.6.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Atbilde: $x=\\frac{254}{111}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Atbilde: $x=\\frac{254}{111}$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.6.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.6.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā visas $3$ riņķa līnijas ir dažādas, tad katrai riņķa līnijai simetrija ir jāattēlo sevī. Tas nozīmē, ka simetrijas ass iet caur visu riņķa līniju centriem. Iespējami $3$ gadījumi:
+
+**(A)** Visu riņķa līniju centri atrodas uz vienas taisnes, bet tie visi nesakrīt; tad šī taisne ir vienīgā figūras simetrijas ass.
+
+**(B)** Visu riņķa līniju centri neatrodas uz vienas taisnes; tad šai figūrai nav simetrijas ass.
+
+**(C)** Visu riņķu līniju centri sakrīt (tas ir punkts $O$); tad jebkura taisne, kas iet caur punktu $O$, ir figūras simetrijas ass."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā visas $3$ riņķa līnijas ir dažādas, tad katrai riņķa līnijai simetrija ir jāattēlo sevī. Tas nozīmē, ka simetrijas ass iet caur visu riņķa līniju centriem. Iespējami $3$ gadījumi:</p>
+<p><strong>(A)</strong> Visu riņķa līniju centri atrodas uz vienas taisnes, bet tie visi nesakrīt; tad šī taisne ir vienīgā figūras simetrijas ass.</p>
+<p><strong>(B)</strong> Visu riņķa līniju centri neatrodas uz vienas taisnes; tad šai figūrai nav simetrijas ass.</p>
+<p><strong>(C)</strong> Visu riņķu līniju centri sakrīt (tas ir punkts $O$); tad jebkura taisne, kas iet caur punktu $O$, ir figūras simetrijas ass.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.6.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.6.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Polinoma $P(x)$ visu koeficientu summa ir vienāda ar polinoma vērtību punktā $x=1$. Tātad mums jāaprēķina dotās izteiksmes vērtība, ja $x=1$. Viegli pārbaudīt, ka tā ir vienāda ar $1$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Polinoma $P(x)$ visu koeficientu summa ir vienāda ar polinoma vērtību punktā $x=1$. Tātad mums jāaprēķina dotās izteiksmes vērtība, ja $x=1$. Viegli pārbaudīt, ka tā ir vienāda ar $1$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.6.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.6.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pagriežot figūru $F$ par $9^{\\circ}$ pulksteņa rādītāja kustības virzienā un pēc tam par $7^{\\circ}$ pretējā virzienā, secinām, ka, pagriežot figūru par $2^{\\circ}$, tā attēlojas pati sevī. Pagriežot figūru $F$ par $9^{\\circ}$ pulksteņa rādītāja kustības virzienā un pēc tam $4$ reizes par $2^{\\circ}$ pretējā virzienā, secinām, ka, pagriežot figūru par $1^{\\circ}$, tā attēlojas pati sevī."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pagriežot figūru $F$ par $9^{\\circ}$ pulksteņa rādītāja kustības virzienā un pēc tam par $7^{\\circ}$ pretējā virzienā, secinām, ka, pagriežot figūru par $2^{\\circ}$, tā attēlojas pati sevī. Pagriežot figūru $F$ par $9^{\\circ}$ pulksteņa rādītāja kustības virzienā un pēc tam $4$ reizes par $2^{\\circ}$ pretējā virzienā, secinām, ka, pagriežot figūru par $1^{\\circ}$, tā attēlojas pati sevī.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.6.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.6.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Ierakstot $7$ vērtības, pārējās mainīgo vērtības var noskaidrot viennozīmīgi. Piemēram, mēs varam uzdot visas $x$ vērtības un vienu $y$ vērtību. Sastādot atbilstošu proporciju, tiks atrastas pārējās $y$ vērtības.
+
+Var pierādīt, ka ar mazāku skaitu uzdoto vērtību nepietiek, lai viennozīmīgi noteiktu pārējās vērtības. Tiešām, katrā kolonnā ir jāieraksta viens skaitlis; citādi šajā kolonnā ierakstīto skaitļu vērtības noteikt nevarēs. Tātad ierakstīti jau $6$ skaitļi. Ja citi skaitļi nav ierakstīti, tad jebkurā brīvajā rūtiņā var ierakstīt patvaļīgu skaitli un pārējos noteikt, izejot no proporcijām. Tātad pārējos $6$ skaitļus var izvēlēties daudzos veidos."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Ierakstot $7$ vērtības, pārējās mainīgo vērtības var noskaidrot viennozīmīgi. Piemēram, mēs varam uzdot visas $x$ vērtības un vienu $y$ vērtību. Sastādot atbilstošu proporciju, tiks atrastas pārējās $y$ vērtības.</p>
+<p>Var pierādīt, ka ar mazāku skaitu uzdoto vērtību nepietiek, lai viennozīmīgi noteiktu pārējās vērtības. Tiešām, katrā kolonnā ir jāieraksta viens skaitlis; citādi šajā kolonnā ierakstīto skaitļu vērtības noteikt nevarēs. Tātad ierakstīti jau $6$ skaitļi. Ja citi skaitļi nav ierakstīti, tad jebkurā brīvajā rūtiņā var ierakstīt patvaļīgu skaitli un pārējos noteikt, izejot no proporcijām. Tātad pārējos $6$ skaitļus var izvēlēties daudzos veidos.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.7.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.7.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Atbilde: $x \\in (-3,3]$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Atbilde: $x \\in (-3,3]$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.7.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.7.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim $x^2=y$; tad
+
+$$
+y^4+2y^3+3y^2-6y=0 \\Leftrightarrow
+$$
+
+$$
+y \\cdot (y^3+2y^2+3y-6)=0
+$$
+
+Pārveidojam otro reizinātāju:
+
+$$
+y^3+2y^2+3y-6=(y^3-y^2)+(3y^2-3y)+(6y-6)=
+$$
+
+$$
+(y-1)\\cdot(y^2+3y+6)
+$$
+
+Tā kā vienādojumam $y^2+3y+6$ nav reālu sakņu, tad iegūstam $y=0$, $y=1$.
+
+Atbilde: $x \\in \\{0,-1,1\\}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim $x^2=y$; tad</p>
+<p>$$
+y^4+2y^3+3y^2-6y=0 \\Leftrightarrow
+$$
+
+$$
+y \\cdot (y^3+2y^2+3y-6)=0
+$$
+
+Pārveidojam otro reizinātāju:
+
+$$
+y^3+2y^2+3y-6=(y^3-y^2)+(3y^2-3y)+(6y-6)=
+$$
+
+$$
+(y-1)\\cdot(y^2+3y+6)
+$$
+
+Tā kā vienādojumam $y^2+3y+6$ nav reālu sakņu, tad iegūstam $y=0$, $y=1$.
+
+Atbilde: $x \\in {0,-1,1}$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.7.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.7.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Doto izteiksmi apzīmēsim ar $A$. Tad
+
+$$
+A=x+z+v+4(x-y)+2(z-u)\\leq 10+10+10+0+0=30.
+$$
+
+Vērtību $30$ var iegūt, ja $x=y=z=u=v=10$.
+
+No otras puses
+
+$A=5x-y-u+3(z-y)+(v-u)\\ge 0-10-10+0+0=-20$.
+
+Vērtību $-20$ var iegūt, ja $x=0$, $y=z=u=v=10$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Doto izteiksmi apzīmēsim ar $A$. Tad</p>
+<p>$$
+A=x+z+v+4(x-y)+2(z-u)\\leq 10+10+10+0+0=30.
+$$
+
+Vērtību $30$ var iegūt, ja $x=y=z=u=v=10$.
+
+No otras puses
+
+$A=5x-y-u+3(z-y)+(v-u)\\ge 0-10-10+0+0=-20$.
+
+Vērtību $-20$ var iegūt, ja $x=0$, $y=z=u=v=10$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.7.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.7.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+![](LV.NOL.1979.7.4A.png){ width=250px }
+
+29.7. zīm.
+
+Skat. 29.7. zīmējumu.
+
+Taisnleņķa trijstūri $\\triangle OAX$ un $\\triangle OBX$ ir vienādi, jo tiem ir vienādas abas katetes; tāpat vienādi ir trijstūri $\\triangle OAY$ un $\\triangle OCY$.
+
+Pieskares, kas vilktas no viena punkta, ir vienādas; tātad $AX=AY$. No šejienes iegūstam, ka trijstūri $\\triangle OAX$ un $\\triangle OAY$ ir vienādi (vienādas abas katetes).
+
+Tātad $AB=AX+XB=2AX=2AY=AY+YC=AC$.
+
+Līdzīgi pierāda, ka $AB=BC$. Tātad visas trijstūra $\\triangle ABC$ malas ir vienādas."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><img alt="" src="LV.NOL.1979.7.4A.png" />{ width=250px }</p>
+<p>29.7. zīm.</p>
+<p>Skat. 29.7. zīmējumu.</p>
+<p>Taisnleņķa trijstūri $\\triangle OAX$ un $\\triangle OBX$ ir vienādi, jo tiem ir vienādas abas katetes; tāpat vienādi ir trijstūri $\\triangle OAY$ un $\\triangle OCY$.</p>
+<p>Pieskares, kas vilktas no viena punkta, ir vienādas; tātad $AX=AY$. No šejienes iegūstam, ka trijstūri $\\triangle OAX$ un $\\triangle OAY$ ir vienādi (vienādas abas katetes).</p>
+<p>Tātad $AB=AX+XB=2AX=2AY=AY+YC=AC$.</p>
+<p>Līdzīgi pierāda, ka $AB=BC$. Tātad visas trijstūra $\\triangle ABC$ malas ir vienādas.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.7.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.7.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+<!-- TODO: atrisinājums nav atrasts -->"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<!-- TODO: atrisinājums nav atrasts -->"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.8.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Ievietojot $y=5-x$ pirmajā vienādojumā, iegūstam
+
+$$
+\\begin{aligned}
+x^2-x(5-x)+(5-x)^2&=13 \\quad \\Leftrightarrow\\\\
+3x^2-15x+12&=0 \\quad \\Leftrightarrow\\\\
+x_1&=1,\\ x_2=4.
+\\end{aligned}
+$$
+
+Atbilde: $\\{(1,4),(4,1)\\}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Ievietojot $y=5-x$ pirmajā vienādojumā, iegūstam</p>
+<p>$$
+\\begin{aligned}
+x^2-x(5-x)+(5-x)^2&amp;=13 \\quad \\Leftrightarrow\\\\
+3x^2-15x+12&amp;=0 \\quad \\Leftrightarrow\\\\
+x_1&amp;=1,\\ x_2=4.
+\\end{aligned}
+$$
+
+Atbilde: ${(1,4),(4,1)}$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.8.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+![](LV.NOL.1979.8.2A.png){ width=100px }
+
+29.3. zīm.
+
+Aplūkosim 29.3. zīm.
+
+Doto riņķa līniju kopīga horda $AB$ ir divas reizes garāka par $AH$ – augstumu trijstūrī $\\triangle AO_1O_2$, kura malas ir $13$, $14$ un $15$.
+
+No Herona formulas seko, ka trijstūra $AO_1O_2$ laukums ir $84$ (pārbaudiet to!). No šejienes $AH=\\frac{2S}{O_1O_2}=\\frac{168}{15}=11,2$ un $AB=22,4$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><img alt="" src="LV.NOL.1979.8.2A.png" />{ width=100px }</p>
+<p>29.3. zīm.</p>
+<p>Aplūkosim 29.3. zīm.</p>
+<p>Doto riņķa līniju kopīga horda $AB$ ir divas reizes garāka par $AH$ – augstumu trijstūrī $\\triangle AO_1O_2$, kura malas ir $13$, $14$ un $15$.</p>
+<p>No Herona formulas seko, ka trijstūra $AO_1O_2$ laukums ir $84$ (pārbaudiet to!). No šejienes $AH=\\frac{2S}{O_1O_2}=\\frac{168}{15}=11,2$ un $AB=22,4$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.8.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim meklējamo locekli ar $x$. Acīmredzot, $x$ ir pirmais (mazākais) naturālais skaitlis, kuram izpildās nevienādība
+
+$$
+1+2+3+\\cdots+x=\\frac{x(x+1)}{2}\\ge 1979.
+$$
+
+Ievērojot, ka
+
+$$
+\\frac{62\\cdot 63}{2}=1953<1979<2016=\\frac{63\\cdot 64}{2},
+$$
+
+iegūstam $x=63$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim meklējamo locekli ar $x$. Acīmredzot, $x$ ir pirmais (mazākais) naturālais skaitlis, kuram izpildās nevienādība</p>
+<p>$$
+1+2+3+\\cdots+x=\\frac{x(x+1)}{2}\\ge 1979.
+$$
+
+Ievērojot, ka
+
+$$
+\\frac{62\\cdot 63}{2}=1953&lt;1979&lt;2016=\\frac{63\\cdot 64}{2},
+$$
+
+iegūstam $x=63$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.8.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.8.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Viegli redzēt, ka skaitļi $x=2$ un $y=4$ apmierina dotās nevienādības, un attiecības $\\frac{y}{x}$ vērtība ir $2$. Pierādīsim, ka attiecība nevar būt lielāka.
+
+Pieņemsim pretējo, ka $\\frac{y}{x}>2$. Iegūstam nevienādību sistēmu (pie kam $x$ un $y$ ir pozitīvi skaitļi):
+
+$$
+\\begin{cases}
+y>2x\\\\
+4x-y\\ge 4\\\\
+y-x\\le 2
+\\end{cases}
+\\Longleftrightarrow
+\\begin{cases}
+y>2x\\\\
+4x\\ge y+4\\\\
+x\\ge y-2.
+\\end{cases}
+$$
+
+Iegūstam no $1.$ un $3.$ nevienādībām:
+
+$$
+x\\ge y-2>2x-2 \\quad \\Rightarrow \\quad x<2 \\qquad (1).
+$$
+
+No $1.$ un $2.$ nevienādībām iegūstam:
+
+$$
+4x\\ge y+4>2x+4 \\quad \\Rightarrow \\quad x>2 \\qquad (2).
+$$
+
+Taču nevienādības $(1)$ un $(2)$ ir pretrunīgas."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Viegli redzēt, ka skaitļi $x=2$ un $y=4$ apmierina dotās nevienādības, un attiecības $\\frac{y}{x}$ vērtība ir $2$. Pierādīsim, ka attiecība nevar būt lielāka.</p>
+<p>Pieņemsim pretējo, ka $\\frac{y}{x}&gt;2$. Iegūstam nevienādību sistēmu (pie kam $x$ un $y$ ir pozitīvi skaitļi):</p>
+<p>$$
+\\begin{cases}
+y&gt;2x\\\\
+4x-y\\ge 4\\\\
+y-x\\le 2
+\\end{cases}
+\\Longleftrightarrow
+\\begin{cases}
+y&gt;2x\\\\
+4x\\ge y+4\\\\
+x\\ge y-2.
+\\end{cases}
+$$
+
+Iegūstam no $1.$ un $3.$ nevienādībām:
+
+$$
+x\\ge y-2&gt;2x-2 \\quad \\Rightarrow \\quad x&lt;2 \\qquad (1).
+$$
+
+No $1.$ un $2.$ nevienādībām iegūstam:
+
+$$
+4x\\ge y+4&gt;2x+4 \\quad \\Rightarrow \\quad x&gt;2 \\qquad (2).
+$$
+
+Taču nevienādības $(1)$ un $(2)$ ir pretrunīgas.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.8.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.8.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Nofiksēsim nogriezni $AB$, kas ir vienāds ar nogriezni $a$, un noskaidrosim, kā jānovieto leņķis, kas ir vienāds ar leņķi $\\alpha$, lai viena tā mala ietu caur punktu $A$, bet otra – caur $B$ un lai trijstūra laukums, ko nogrieznis $AB$ atšķeļ no leņķa, būtu vislielākais iespējamais.
+
+![](LV.NOL.1979.8.5A.png){ width=150px }
+
+29.4. zīm.
+
+No teorēmas par ievilktu leņķi seko, ka visu tādu leņķu virsotnes, kas vienādi ar fiksētu leņķi $\\alpha$ un kam viena mala iet caur punktu $A$, bet otra – caur $B$, veido divus riņķa līnijas lokus, no kuru punktiem nogriezni $AB$ redz leņķī $\\alpha$ (skat. 29.4. zīm.).
+
+Visiem atšķeltajiem trijstūriem ir kopīgs pamats $AB$; tātad lielākais laukums būs trijstūrim, kuram būs lielākais augstums pret malu $AB$. Viegli redzēt, ka tas būs vienādsānu trijstūra gadījumā, kuram $AB$ ir pamats.
+
+No šejienes izriet konstrukcijas gaita: vispirms konstruējam vienādsānu trijstūri ar pamatu $AB$ un virsotnes leņķi $\\alpha$ (aprakstiet šo konstrukciju). Pēc tam trijstūri $ANB$ pārnesam uz prasītās konstrukcijas vietu, savienojot leņķi $ANB$ ar doto leņķi $\\alpha$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Nofiksēsim nogriezni $AB$, kas ir vienāds ar nogriezni $a$, un noskaidrosim, kā jānovieto leņķis, kas ir vienāds ar leņķi $\\alpha$, lai viena tā mala ietu caur punktu $A$, bet otra – caur $B$ un lai trijstūra laukums, ko nogrieznis $AB$ atšķeļ no leņķa, būtu vislielākais iespējamais.</p>
+<p><img alt="" src="LV.NOL.1979.8.5A.png" />{ width=150px }</p>
+<p>29.4. zīm.</p>
+<p>No teorēmas par ievilktu leņķi seko, ka visu tādu leņķu virsotnes, kas vienādi ar fiksētu leņķi $\\alpha$ un kam viena mala iet caur punktu $A$, bet otra – caur $B$, veido divus riņķa līnijas lokus, no kuru punktiem nogriezni $AB$ redz leņķī $\\alpha$ (skat. 29.4. zīm.).</p>
+<p>Visiem atšķeltajiem trijstūriem ir kopīgs pamats $AB$; tātad lielākais laukums būs trijstūrim, kuram būs lielākais augstums pret malu $AB$. Viegli redzēt, ka tas būs vienādsānu trijstūra gadījumā, kuram $AB$ ir pamats.</p>
+<p>No šejienes izriet konstrukcijas gaita: vispirms konstruējam vienādsānu trijstūri ar pamatu $AB$ un virsotnes leņķi $\\alpha$ (aprakstiet šo konstrukciju). Pēc tam trijstūri $ANB$ pārnesam uz prasītās konstrukcijas vietu, savienojot leņķi $ANB$ ar doto leņķi $\\alpha$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.9.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Viegli pierādīt, ka trijstūru kopīgā daļa ir regulārs sešstūris ar malas garumu $\\frac{1}{3}$ (skat. 29.5. zīm.).
+
+![](LV.NOL.1979.9.1A.png){ width=200px }
+
+29.5. zīm.
+
+Tas sastāv no $6$ regulāriem trijstūriem, un tā laukums ir $\\frac{\\sqrt{3}}{6}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Viegli pierādīt, ka trijstūru kopīgā daļa ir regulārs sešstūris ar malas garumu $\\frac{1}{3}$ (skat. 29.5. zīm.).</p>
+<p><img alt="" src="LV.NOL.1979.9.1A.png" />{ width=200px }</p>
+<p>29.5. zīm.</p>
+<p>Tas sastāv no $6$ regulāriem trijstūriem, un tā laukums ir $\\frac{\\sqrt{3}}{6}$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.9.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**(A)** 
+$$
+\\lim_{n\\to\\infty}\\frac{2n^2+n+1}{n^2+3n+1}=\\lim_{n\\to\\infty}\\frac{2+\\frac{1}{n}+\\frac{1}{n^2}}{1+\\frac{3}{n}+\\frac{1}{n^2}}=
+$$
+
+$$
+\\frac{\\lim_{n\\to\\infty}\\left(2+\\frac{1}{n}+\\frac{1}{n^2}\\right)}{\\lim_{n\\to\\infty}\\left(1+\\frac{3}{n}+\\frac{1}{n^2}\\right)}=\\frac{2+0+0}{1+0+0}=2.
+$$
+
+**(B)** Veiksim sekojošus pārveidojumus
+
+$$
+|x_n-2|=\\left|\\frac{2n^2+n+1}{n^2+3n+1}-2\\right|=\\left|\\frac{5n+1}{n^2+3n+1}\\right|<\\left|\\frac{6n}{n^2}\\right|=\\frac{6}{n}.
+$$
+
+Katram pozitīvam $\\varepsilon$ izvēlēsimies $\\delta=\\frac{6}{\\varepsilon}$. Tad visiem $n>\\delta=\\frac{6}{\\varepsilon}$ izpildās nevienādība
+
+$$
+|x_n-2|<\\frac{6}{n}<\\varepsilon.
+$$
+
+Pēc virknes robežas definīcijas pierādīts, ka virknes robeža ir $2$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>(A)</strong> 
+$$
+\\lim_{n\\to\\infty}\\frac{2n^2+n+1}{n^2+3n+1}=\\lim_{n\\to\\infty}\\frac{2+\\frac{1}{n}+\\frac{1}{n^2}}{1+\\frac{3}{n}+\\frac{1}{n^2}}=
+$$
+
+$$
+\\frac{\\lim_{n\\to\\infty}\\left(2+\\frac{1}{n}+\\frac{1}{n^2}\\right)}{\\lim_{n\\to\\infty}\\left(1+\\frac{3}{n}+\\frac{1}{n^2}\\right)}=\\frac{2+0+0}{1+0+0}=2.
+$$
+
+**(B)** Veiksim sekojošus pārveidojumus
+
+$$
+|x_n-2|=\\left|\\frac{2n^2+n+1}{n^2+3n+1}-2\\right|=\\left|\\frac{5n+1}{n^2+3n+1}\\right|&lt;\\left|\\frac{6n}{n^2}\\right|=\\frac{6}{n}.
+$$
+
+Katram pozitīvam $\\varepsilon$ izvēlēsimies $\\delta=\\frac{6}{\\varepsilon}$. Tad visiem $n&gt;\\delta=\\frac{6}{\\varepsilon}$ izpildās nevienādība
+
+$$
+|x_n-2|&lt;\\frac{6}{n}&lt;\\varepsilon.
+$$
+
+Pēc virknes robežas definīcijas pierādīts, ka virknes robeža ir $2$.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.9.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**(A)** Pieņemsim, ka $\\lg 7=\\frac{m}{n}$, kur $m$ un $n$ – naturāli skaitļi. Tad
+
+$$
+10^{\\frac{m}{n}}=7 \\quad \\Rightarrow \\quad 10^m=7^n.
+$$
+
+Acīmredzot, šāda vienādība nevar izpildīties, jo $7^n$ nedalās ar $10$. Tātad $\\lg 7$ ir iracionāls skaitlis.
+
+**(B)** $\\sqrt{10}$ ir iracionāls skaitlis; kā tikko pierādīts, $2\\lg 7$ arī ir iracionāls skaitlis. Bet
+
+$$
+(\\sqrt{10})^{2\\lg 7}=10^{\\lg 7}=7
+$$
+
+ir racionāls skaitlis."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>(A)</strong> Pieņemsim, ka $\\lg 7=\\frac{m}{n}$, kur $m$ un $n$ – naturāli skaitļi. Tad</p>
+<p>$$
+10^{\\frac{m}{n}}=7 \\quad \\Rightarrow \\quad 10^m=7^n.
+$$
+
+Acīmredzot, šāda vienādība nevar izpildīties, jo $7^n$ nedalās ar $10$. Tātad $\\lg 7$ ir iracionāls skaitlis.
+
+**(B)** $\\sqrt{10}$ ir iracionāls skaitlis; kā tikko pierādīts, $2\\lg 7$ arī ir iracionāls skaitlis. Bet
+
+$$
+(\\sqrt{10})^{2\\lg 7}=10^{\\lg 7}=7
+$$</p>
+<p>ir racionāls skaitlis.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.9.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.9.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Jā, var. Izvietosim šos $11$ punktus vienā plaknē, kā parādīts 29.6. zīmējumā.
+
+![](LV.NOL.1979.9.4A.png){ width=200px }
+
+29.6. zīm.
+
+Patstāvīgi norādiet visus prasītos projekciju virzienus."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Jā, var. Izvietosim šos $11$ punktus vienā plaknē, kā parādīts 29.6. zīmējumā.</p>
+<p><img alt="" src="LV.NOL.1979.9.4A.png" />{ width=200px }</p>
+<p>29.6. zīm.</p>
+<p>Patstāvīgi norādiet visus prasītos projekciju virzienus.</p>"""@lv .
+
+eliozo:SOLN.LV.NOL.1979.9.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.NOL.1979.9.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Šādas funkcijas ir, piemēram,
+
+$$
+f(x)=|x| \\quad \\text{un} \\quad g(x)=-|x|.
+$$
+
+**(A)** Funkcijas $f(x)$ un $g(x)$ ir definētas un nepārtrauktas visos skaitļu taisnes punktos.
+
+**(B)** Funkcijām $f(x)$ un $g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos, izņemot $x=0$.
+
+**(C)** Tad $f(x)+g(x)=0$ un $f(x)\\cdot g(x)=-x^2$.
+
+Iespējami daudzi citi funkciju piemēri."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Šādas funkcijas ir, piemēram,</p>
+<p>$$
+f(x)=|x| \\quad \\text{un} \\quad g(x)=-|x|.
+$$
+
+**(A)** Funkcijas $f(x)$ un $g(x)$ ir definētas un nepārtrauktas visos skaitļu taisnes punktos.
+
+**(B)** Funkcijām $f(x)$ un $g(x)$ eksistē atvasinājums visos skaitļu taisnes punktos, izņemot $x=0$.
+
+**(C)** Tad $f(x)+g(x)=0$ un $f(x)\\cdot g(x)=-x^2$.</p>
+<p>Iespējami daudzi citi funkciju piemēri.</p>"""@lv .
+

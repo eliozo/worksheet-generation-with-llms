@@ -1,0 +1,1090 @@
+@prefix eliozo: <http://www.dudajevagatve.lv/eliozo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eliozo:LV.SOL.2018.10.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.SOL.2018.10.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.10.1.SUB1 ;
+    eliozo:problemText "Pierādīt, ka no jebkuriem $11$ naturāliem skaitļiem var izvēlēties divus tādus, kuru starpība dalās ar $10$."@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka no jebkuriem $11$ naturāliem skaitļiem var izvēlēties divus tādus, kuru starpība dalās ar $10$.</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.SOL.2018.10.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.SOL.2018.10.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.10.2.SUB1 ;
+    eliozo:problemText "Pierādīt, ka aritmētiskajā progresijā, kuras vispārīgais loceklis ir $a_n = 2017 + 2018n$ var atrast bezgalīgi daudzus locekļus, kuru ciparu summas savā starpā ir vienādas!"@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka aritmētiskajā progresijā, kuras vispārīgais loceklis ir $a_n = 2017 + 2018n$ var atrast bezgalīgi daudzus locekļus, kuru ciparu summas savā starpā ir vienādas!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.SOL.2018.10.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.SOL.2018.10.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.10.3.SUB1 ;
+    eliozo:problemText "Taisnleņķa trijstūrī hipotenūzas garums ir $10$. Aprēķināt to mediānu garumu kvadrātu summu, kuras novilktas no šauro leņķu virsotnēm!"@lv ;
+    eliozo:problemTextHtml "<p>Taisnleņķa trijstūrī hipotenūzas garums ir $10$. Aprēķināt to mediānu garumu kvadrātu summu, kuras novilktas no šauro leņķu virsotnēm!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.SOL.2018.11.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.SOL.2018.11.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.11.1.SUB1 ;
+    eliozo:problemText "Pierādīt, ka no patvaļīgiem pieciem naturāliem skaitļiem var izvēlēties divus tādus skaitļus, kuru kvadrāti, dalot ar $7$, dod vienādus atlikumus!"@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka no patvaļīgiem pieciem naturāliem skaitļiem var izvēlēties divus tādus skaitļus, kuru kvadrāti, dalot ar $7$, dod vienādus atlikumus!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.SOL.2018.11.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.SOL.2018.11.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.11.2.SUB1 ;
+    eliozo:problemText """Attēlot koordinātu plaknē visus tos punktus $(x; y)$, kas apmierina vienādību
+$$|8 - x| + |4 - y| = 3.$$"""@lv ;
+    eliozo:problemTextHtml """<p>Attēlot koordinātu plaknē visus tos punktus $(x; y)$, kas apmierina vienādību
+$$|8 - x| + |4 - y| = 3.$$</p>"""@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.SOL.2018.11.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.SOL.2018.11.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.11.3.SUB1 ;
+    eliozo:problemText "Trijstūrī $ABC$ novilkta mediāna $BM$. Vai var gadīties, ka trijstūrī $ABM$ ievilktās riņķa līnijas rādiuss ir divas reizes garāks nekā trijstūrī $CBM$ ievilktās riņķa līnijas rādiuss?"@lv ;
+    eliozo:problemTextHtml "<p>Trijstūrī $ABC$ novilkta mediāna $BM$. Vai var gadīties, ka trijstūrī $ABM$ ievilktās riņķa līnijas rādiuss ir divas reizes garāks nekā trijstūrī $CBM$ ievilktās riņķa līnijas rādiuss?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.SOL.2018.12.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 12 ;
+    eliozo:problemID "LV.SOL.2018.12.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.12.1.SUB1 ;
+    eliozo:problemText "Pierādīt, ka no jebkuriem $15$ naturāliem skaitļiem var izvēlēties divus tādus, kuru starpība dalās ar $14$."@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka no jebkuriem $15$ naturāliem skaitļiem var izvēlēties divus tādus, kuru starpība dalās ar $14$.</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.12" ;
+    eliozo:suggestedGrade 12 .
+
+eliozo:LV.SOL.2018.12.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 12 ;
+    eliozo:problemID "LV.SOL.2018.12.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.12.2.SUB1 ;
+    eliozo:problemText "Dots, ka $a$ un $b$ – naturāli skaitļi un $a^2 + b^2$ dalās ar $7$. Pierādīt, ka $a^2 + b^2$ dalās ar $49$."@lv ;
+    eliozo:problemTextHtml "<p>Dots, ka $a$ un $b$ – naturāli skaitļi un $a^2 + b^2$ dalās ar $7$. Pierādīt, ka $a^2 + b^2$ dalās ar $49$.</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.12" ;
+    eliozo:suggestedGrade 12 .
+
+eliozo:LV.SOL.2018.12.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 12 ;
+    eliozo:problemID "LV.SOL.2018.12.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.12.3.SUB1 ;
+    eliozo:problemText """Izliekta četrstūra $ABCD$ laukums ir $S$, bet malu viduspunkti ir $M, N, K, T$ (skat. $3$. att.). Aprēķināt trijstūru $ANK$, $BKT$, $CTM$ un $DMN$ laukumu summu!
+
+![](LV.SOL.2018.12.3.png){ width=150px }
+
+3. att."""@lv ;
+    eliozo:problemTextHtml """<p>Izliekta četrstūra $ABCD$ laukums ir $S$, bet malu viduspunkti ir $M, N, K, T$ (skat. $3$. att.). Aprēķināt trijstūru $ANK$, $BKT$, $CTM$ un $DMN$ laukumu summu!</p>
+<p><img alt="" src="LV.SOL.2018.12.3.png" />{ width=150px }</p>
+<ol>
+<li>att.</li>
+</ol>"""@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.12" ;
+    eliozo:suggestedGrade 12 .
+
+eliozo:LV.SOL.2018.5.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.SOL.2018.5.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.5.1.SUB1 ;
+    eliozo:problemText "Istabā sēž $8$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimuši vienā un tajā pašā nedēļas dienā!"@lv ;
+    eliozo:problemTextHtml "<p>Istabā sēž $8$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimuši vienā un tajā pašā nedēļas dienā!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.SOL.2018.5.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructExample" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.SOL.2018.5.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.5.2.SUB1 ;
+    eliozo:problemText """Sagriezt $1.$ att. parādīto figūru divās vienādās daļās! Griezumiem jāiet pa rūtiņu līnijām; tumšā rūtiņa ir caurums.
+
+![](LV.SOL.2018.5.2.png){ width=100px }
+
+$1.$ att."""@lv ;
+    eliozo:problemTextHtml """<p>Sagriezt $1.$ att. parādīto figūru divās vienādās daļās! Griezumiem jāiet pa rūtiņu līnijām; tumšā rūtiņa ir caurums.</p>
+<p><img alt="" src="LV.SOL.2018.5.2.png" />{ width=100px }</p>
+<p>$1.$ att.</p>"""@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructExample" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.SOL.2018.5.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 5 ;
+    eliozo:problemID "LV.SOL.2018.5.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.5.3.SUB1 ;
+    eliozo:problemText "Jānis, Juris, Andris, Pēteris un Kārlis katrs iedomājās pa skaitlim; tie visi bija dažādi. Jāņa skaitlis bija lielāks nekā divi citi iedomātie skaitļi, Kārļa skaitlis – lielāks nekā četri citi iedomātie skaitļi, Pētera skaitlis – lielāks nekā viens cits iedomātais skaitlis, bet Jura skaitlis bija vismazākais. Par cik no iedomātajiem skaitļiem bija lielāks Andra iedomātais skaitlis?"@lv ;
+    eliozo:problemTextHtml "<p>Jānis, Juris, Andris, Pēteris un Kārlis katrs iedomājās pa skaitlim; tie visi bija dažādi. Jāņa skaitlis bija lielāks nekā divi citi iedomātie skaitļi, Kārļa skaitlis – lielāks nekā četri citi iedomātie skaitļi, Pētera skaitlis – lielāks nekā viens cits iedomātais skaitlis, bet Jura skaitlis bija vismazākais. Par cik no iedomātajiem skaitļiem bija lielāks Andra iedomātais skaitlis?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.5" ;
+    eliozo:suggestedGrade 5 .
+
+eliozo:LV.SOL.2018.6.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.SOL.2018.6.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.6.1.SUB1 ;
+    eliozo:problemText "Istabā sēž $13$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimuši vienā un tajā pašā mēnesī!"@lv ;
+    eliozo:problemTextHtml "<p>Istabā sēž $13$ cilvēki. Pierādīt, ka starp tiem ir vismaz $2$, kuri dzimuši vienā un tajā pašā mēnesī!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.SOL.2018.6.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.SOL.2018.6.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.6.2.SUB1 ;
+    eliozo:problemText "Vai visus divciparu pirmskaitļus var uzrakstīt rindā tā, lai katrs nākamais pirmskaitlis sāktos ar tādu pašu ciparu, ar kādu beidzas iepriekšējais?"@lv ;
+    eliozo:problemTextHtml "<p>Vai visus divciparu pirmskaitļus var uzrakstīt rindā tā, lai katrs nākamais pirmskaitlis sāktos ar tādu pašu ciparu, ar kādu beidzas iepriekšējais?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.SOL.2018.6.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 6 ;
+    eliozo:problemID "LV.SOL.2018.6.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.6.3.SUB1 ;
+    eliozo:problemText "Vai uz lineāla var atzīmēt četrus punktus tā, lai seši attālumi starp tiem būtu $1$ cm, $2$ cm, $3$ cm, $4$ cm, $5$ cm, $6$ cm? Attālumiem starp jebkuriem diviem atzīmētajiem punktiem jābūt dažādiem."@lv ;
+    eliozo:problemTextHtml "<p>Vai uz lineāla var atzīmēt četrus punktus tā, lai seši attālumi starp tiem būtu $1$ cm, $2$ cm, $3$ cm, $4$ cm, $5$ cm, $6$ cm? Attālumiem starp jebkuriem diviem atzīmētajiem punktiem jābūt dažādiem.</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.6" ;
+    eliozo:suggestedGrade 6 .
+
+eliozo:LV.SOL.2018.7.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.SOL.2018.7.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.7.1.SUB1 ;
+    eliozo:problemText "Tabulā $3 \\times 3$ rūtiņas katrā rūtiņā ierakstīts viens no trim skaitļiem $-1$, $0$ vai $1$. Velta aprēķināja katrā rindiņā, katrā kolonnā un galvenajās diagonālēs ierakstīto skaitļu summas. Vai noteikti Velta ieguva vismaz divas vienādas summas?"@lv ;
+    eliozo:problemTextHtml "<p>Tabulā $3 \\times 3$ rūtiņas katrā rūtiņā ierakstīts viens no trim skaitļiem $-1$, $0$ vai $1$. Velta aprēķināja katrā rindiņā, katrā kolonnā un galvenajās diagonālēs ierakstīto skaitļu summas. Vai noteikti Velta ieguva vismaz divas vienādas summas?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.SOL.2018.7.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.SOL.2018.7.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.7.2.SUB1 ;
+    eliozo:problemText "Vienādojumam $ax=b$ nav neviena atrisinājuma ($a$ un $b$ – kaut kādi doti skaitļi, $x$ – mainīgais). Cik atrisinājumu ir vienādojumam $bx=a$?"@lv ;
+    eliozo:problemTextHtml "<p>Vienādojumam $ax=b$ nav neviena atrisinājuma ($a$ un $b$ – kaut kādi doti skaitļi, $x$ – mainīgais). Cik atrisinājumu ir vienādojumam $bx=a$?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.SOL.2018.7.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 7 ;
+    eliozo:problemID "LV.SOL.2018.7.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.7.3.SUB1 ;
+    eliozo:problemText "Koordinātu plaknē atzīmēti $10$ punkti. Caur katru no tiem novilktas $2$ taisnes perpendikulāri koordinātu asīm. Vai var gadīties, ka pavisam novilktas a) tieši $7$ dažādas taisnes; b) tieši $6$ dažādas taisnes?"@lv ;
+    eliozo:problemTextHtml "<p>Koordinātu plaknē atzīmēti $10$ punkti. Caur katru no tiem novilktas $2$ taisnes perpendikulāri koordinātu asīm. Vai var gadīties, ka pavisam novilktas a) tieši $7$ dažādas taisnes; b) tieši $6$ dažādas taisnes?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.7" ;
+    eliozo:suggestedGrade 7 .
+
+eliozo:LV.SOL.2018.8.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.SOL.2018.8.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.8.1.SUB1 ;
+    eliozo:problemText "Kontroldarbu rakstīja $17$ skolēni. Vienam no viņiem bija $5$ kļūdas, pārējiem mazāk. Pierādīt, ka noteikti var atrast četrus skolēnus, kuriem bija vienāds skaits kļūdu!"@lv ;
+    eliozo:problemTextHtml "<p>Kontroldarbu rakstīja $17$ skolēni. Vienam no viņiem bija $5$ kļūdas, pārējiem mazāk. Pierādīt, ka noteikti var atrast četrus skolēnus, kuriem bija vienāds skaits kļūdu!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.SOL.2018.8.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.SOL.2018.8.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.8.2.SUB1 ;
+    eliozo:problemText "Rindā uzrakstīti cipari $12345678901234567890...1234567890$ (ciparu grupa $1234567890$ atkārtota $100$ reizes). Iegūtajā ciparu virknē izsvītroja visus ciparus, kas atrodas nepāra vietās. Ar palikušo virkni izdarīja to pašu, tas ir, izsvītroja visus ciparus, kas atrodas nepāra vietās. Tā turpināja, kamēr nenosvītrots palika viens cipars. Kāds tas ir?"@lv ;
+    eliozo:problemTextHtml "<p>Rindā uzrakstīti cipari $12345678901234567890...1234567890$ (ciparu grupa $1234567890$ atkārtota $100$ reizes). Iegūtajā ciparu virknē izsvītroja visus ciparus, kas atrodas nepāra vietās. Ar palikušo virkni izdarīja to pašu, tas ir, izsvītroja visus ciparus, kas atrodas nepāra vietās. Tā turpināja, kamēr nenosvītrots palika viens cipars. Kāds tas ir?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.SOL.2018.8.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.SOL.2018.8.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.8.3.SUB1 ;
+    eliozo:problemText "Kvadrāts sastāv no $8 \\times 8$ rūtiņām. Vienu rūtiņu izgriež. Vai atlikušo daļu var sagriezt $63$ vienādsānu taisnleņķa trijstūros, tā, lai trijstūru virsotnes atrastos rūtiņu virsotnēs un katra katete būtu vienas rūtiņas diagonāle?"@lv ;
+    eliozo:problemTextHtml "<p>Kvadrāts sastāv no $8 \\times 8$ rūtiņām. Vienu rūtiņu izgriež. Vai atlikušo daļu var sagriezt $63$ vienādsānu taisnleņķa trijstūros, tā, lai trijstūru virsotnes atrastos rūtiņu virsotnēs un katra katete būtu vienas rūtiņas diagonāle?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.8" ;
+    eliozo:suggestedGrade 8 .
+
+eliozo:LV.SOL.2018.9.1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.SOL.2018.9.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.9.1.SUB1 ;
+    eliozo:problemText "Kādā namā dzīvo $135$ cilvēki. Neviens no viņiem nav jaunāks par $10$ gadiem un neviens nav vecāks par $75$ gadiem. Pierādīt, ka starp nama iedzīvotājiem noteikti ir vismaz trīs tādi cilvēki, kuriem ir vienāds gadu skaits!"@lv ;
+    eliozo:problemTextHtml "<p>Kādā namā dzīvo $135$ cilvēki. Neviens no viņiem nav jaunāks par $10$ gadiem un neviens nav vecāks par $75$ gadiem. Pierādīt, ka starp nama iedzīvotājiem noteikti ir vismaz trīs tādi cilvēki, kuriem ir vienāds gadu skaits!</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.SOL.2018.9.2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.SOL.2018.9.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.9.2.SUB1 ;
+    eliozo:problemText "Cik ir tādu naturālu skaitļu $n$, ka $\\left[\\sqrt{n}\\right] = 25$? Ar $[x]$ apzīmē skaitļa $x$ veselo daļu, tas ir, lielāko veselo skaitli, kas nepārsniedz $x$. Piemēram, $[4{,}1] = 4$, $[3] = 3$, $[-4{,}3] = -5$."@lv ;
+    eliozo:problemTextHtml "<p>Cik ir tādu naturālu skaitļu $n$, ka $\\left[\\sqrt{n}\\right] = 25$? Ar $[x]$ apzīmē skaitļa $x$ veselo daļu, tas ir, lielāko veselo skaitli, kas nepārsniedz $x$. Piemēram, $[4{,}1] = 4$, $[3] = 3$, $[-4{,}3] = -5$.</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:LV.SOL.2018.9.3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-6.1-terra" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:event "LV.SOL.2018" ;
+    eliozo:olympiad "LV.SOL" ;
+    eliozo:olympiadCode "SOL" ;
+    eliozo:olympiadType "RegionalOrOpen" ;
+    eliozo:problemGrade 9 ;
+    eliozo:problemID "LV.SOL.2018.9.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.SOL.2018.9.3.SUB1 ;
+    eliozo:problemText "Vai trapeces diagonāļu krustpunkts var atrasties uz tās viduslīnijas?"@lv ;
+    eliozo:problemTextHtml "<p>Vai trapeces diagonāļu krustpunkts var atrasties uz tās viduslīnijas?</p>"@lv ;
+    eliozo:problemTimeID "2018" ;
+    eliozo:problemYear 2018 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.SOL.2018.9" ;
+    eliozo:suggestedGrade 9 .
+
+eliozo:SOLN.LV.SOL.2018.10.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.10.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Naturāls skaitlis, dalot ar $10$, var dot $10$ dažādus atlikumus: $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$ vai $9$. Dotos $11$ skaitļus uzskatīsim par „trušiem”, savukārt vienā „būrī” ievietosim tos skaitļus, kas dod vienādus atlikumus, dalot ar $10$, tātad ir $10$ „būri”. No Dirihlē principa izriet, ka, $11$ „trušus” izvietojot pa $10$ „būriem”, vismaz vienā „būrī” nonāks vismaz divi „truši”, tas ir, vismaz divi skaitļi dod vienādus atlikumus, dalot ar $10$. Šo divu skaitļu starpība dalās ar $10$.
+
+*Piezīme.* Prasīto var pierādīt arī, apskatot izvēlēto skaitļu pēdējo ciparu."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Naturāls skaitlis, dalot ar $10$, var dot $10$ dažādus atlikumus: $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$ vai $9$. Dotos $11$ skaitļus uzskatīsim par „trušiem”, savukārt vienā „būrī” ievietosim tos skaitļus, kas dod vienādus atlikumus, dalot ar $10$, tātad ir $10$ „būri”. No Dirihlē principa izriet, ka, $11$ „trušus” izvietojot pa $10$ „būriem”, vismaz vienā „būrī” nonāks vismaz divi „truši”, tas ir, vismaz divi skaitļi dod vienādus atlikumus, dalot ar $10$. Šo divu skaitļu starpība dalās ar $10$.</p>
+<p><em>Piezīme.</em> Prasīto var pierādīt arī, apskatot izvēlēto skaitļu pēdējo ciparu.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.10.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.10.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Dotajai aritmētiskajai progresijai pieder visi skaitļi, kas uzrakstāmi formā $2018\\underbrace{00\\ldots 0}_{k}2017$. Visiem šādiem skaitļiem ciparu summa ir $21$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Dotajai aritmētiskajai progresijai pieder visi skaitļi, kas uzrakstāmi formā $2018\\underbrace{00\\ldots 0}_{k}2017$. Visiem šādiem skaitļiem ciparu summa ir $21$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.10.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.10.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmējam $BC=2a$ un $AC=2b$. Izmantojot Pitagora teorēmu (skat. $6.$ att.), iegūstam
+
+- $AB^2=4a^2+4b^2$ (no $\\triangle ACB$);
+- $(AA_1)^2=4b^2+a^2$ (no $\\triangle ACA_1$);
+- $(BB_1)^2=b^2+4a^2$ (no $\\triangle BCB_1$).
+
+Saskaitām pēdējās divas iegūtās vienādības
+
+$$(AA_1)^2+(BB_1)^2=5a^2+5b^2=5(a^2+b^2)=\\frac{5}{4}AB^2=\\frac{5}{4}\\cdot 10^2=125$$
+
+![](LV.SOL.2018.10.3A.png){ width=250px }
+
+$6.$ att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmējam $BC=2a$ un $AC=2b$. Izmantojot Pitagora teorēmu (skat. $6.$ att.), iegūstam</p>
+<ul>
+<li>$AB^2=4a^2+4b^2$ (no $\\triangle ACB$);</li>
+<li>$(AA_1)^2=4b^2+a^2$ (no $\\triangle ACA_1$);</li>
+<li>$(BB_1)^2=b^2+4a^2$ (no $\\triangle BCB_1$).</li>
+</ul>
+<p>Saskaitām pēdējās divas iegūtās vienādības</p>
+<p>$$(AA_1)^2+(BB_1)^2=5a^2+5b^2=5(a^2+b^2)=\\frac{5}{4}AB^2=\\frac{5}{4}\\cdot 10^2=125$$
+
+![](LV.SOL.2018.10.3A.png){ width=250px }
+
+$6.$ att.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.11.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.11.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Aprēķinām, kādus atlikumus pēc moduļa $7$ dod naturālu skaitļu kvadrāti:
+
+| $n\\ (mod\\ 7)$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|---|
+| $n^2\\ (mod\\ 7)$ | $0$ | $1$ | $4$ | $2$ | $2$ | $4$ | $1$ |
+
+Tātad naturāla skaitļa kvadrāts, dalot ar $7$, var dot tikai atlikumu $0$, $1$, $2$ vai $4$. Tā kā doti pieci skaitļi, tad no Dirihlē principa izriet, ka divus no tiem kāpinot kvadrātā un dalot ar $7$, iegūsim vienādus atlikumus."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Aprēķinām, kādus atlikumus pēc moduļa $7$ dod naturālu skaitļu kvadrāti:</p>
+<table>
+<thead>
+<tr>
+<th>$n\\ (mod\\ 7)$</th>
+<th>$0$</th>
+<th>$1$</th>
+<th>$2$</th>
+<th>$3$</th>
+<th>$4$</th>
+<th>$5$</th>
+<th>$6$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n^2\\ (mod\\ 7)$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table>
+<p>Tātad naturāla skaitļa kvadrāts, dalot ar $7$, var dot tikai atlikumu $0$, $1$, $2$ vai $4$. Tā kā doti pieci skaitļi, tad no Dirihlē principa izriet, ka divus no tiem kāpinot kvadrātā un dalot ar $7$, iegūsim vienādus atlikumus.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.11.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.11.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā moduļa vērtības ir nenegatīvas, tad jāizpildās nevienādībām $|8-x|\\leq 3$ un $|4-y|\\leq 3$. Tātad $x\\in[5;11]$ un $y\\in[1;7]$. Apskatām četrus iespējamos gadījumus:
+
+|  |  |  |
+|---|---|---|
+| $x\\in[5;8]$ | $y\\in[1;4]$ | $8-x+4-y=3$<br>$y=9-x$ |
+| $x\\in[8;11]$ | $y\\in[1;4]$ | $x-8+4-y=3$<br>$y=x-7$ |
+| $x\\in[5;8]$ | $y\\in[4;7]$ | $8-x+y-4=3$<br>$y=x-1$ |
+| $x\\in[8;11]$ | $y\\in[4;7]$ | $x-8+y-4=3$<br>$y=15-x$ |
+
+Tātad punkti veido kvadrāta kontūru (skat. 7. att.), kura virsotnes atrodas punktos ar koordinātām $(5; 4)$, $(11; 4)$, $(8; 1)$, $(8; 7)$.
+
+![](LV.SOL.2018.11.2A.png){ width=250px }
+
+7. att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā moduļa vērtības ir nenegatīvas, tad jāizpildās nevienādībām $|8-x|\\leq 3$ un $|4-y|\\leq 3$. Tātad $x\\in[5;11]$ un $y\\in[1;7]$. Apskatām četrus iespējamos gadījumus:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$x\\in[5;8]$</td>
+<td>$y\\in[1;4]$</td>
+<td>$8-x+4-y=3$<br>$y=9-x$</td>
+</tr>
+<tr>
+<td>$x\\in[8;11]$</td>
+<td>$y\\in[1;4]$</td>
+<td>$x-8+4-y=3$<br>$y=x-7$</td>
+</tr>
+<tr>
+<td>$x\\in[5;8]$</td>
+<td>$y\\in[4;7]$</td>
+<td>$8-x+y-4=3$<br>$y=x-1$</td>
+</tr>
+<tr>
+<td>$x\\in[8;11]$</td>
+<td>$y\\in[4;7]$</td>
+<td>$x-8+y-4=3$<br>$y=15-x$</td>
+</tr>
+</tbody>
+</table>
+<p>Tātad punkti veido kvadrāta kontūru (skat. 7. att.), kura virsotnes atrodas punktos ar koordinātām $(5; 4)$, $(11; 4)$, $(8; 1)$, $(8; 7)$.</p>
+<p><img alt="" src="LV.SOL.2018.11.2A.png" />{ width=250px }</p>
+<ol>
+<li>att.</li>
+</ol>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.11.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.11.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim trijstūrī $ABM$ (skat. 8. att.) ievilktās riņķa līnijas rādiusu ar $r_1$, bet trijstūrī $CBM$ ievilktās riņķa līnijas rādiusu ar $r_2$. Pieņemsim, ka $r_1=2r_2$.
+
+Trijstūru $AMB$ un $CBM$ laukumi ir vienādi (vienāda garuma pamati un kopīgs augstums).
+
+No formulas $S=p\\cdot r$ izriet, ka trijstūra $CBM$ perimetrs ir divas reizes lielāks nekā trijstūra $AMB$ perimetrs jeb $MB+MC+BC=2\\cdot(AM+BM+AB)$.
+
+Tātad $BC=AM+BM+2AB=CM+BM+2AB>CM+BM$, kas ir pretrunā ar trijstūra nevienādību. Tātad trijstūrī $ABM$ ievilktās riņķa līnijas rādiuss nevar būt divas reizes garāks nekā trijstūrī $CBM$ ievilktās riņķa līnijas rādiuss.
+
+![](LV.SOL.2018.11.3A.png){ width=150px }
+
+8. att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim trijstūrī $ABM$ (skat. 8. att.) ievilktās riņķa līnijas rādiusu ar $r_1$, bet trijstūrī $CBM$ ievilktās riņķa līnijas rādiusu ar $r_2$. Pieņemsim, ka $r_1=2r_2$.</p>
+<p>Trijstūru $AMB$ un $CBM$ laukumi ir vienādi (vienāda garuma pamati un kopīgs augstums).</p>
+<p>No formulas $S=p\\cdot r$ izriet, ka trijstūra $CBM$ perimetrs ir divas reizes lielāks nekā trijstūra $AMB$ perimetrs jeb $MB+MC+BC=2\\cdot(AM+BM+AB)$.</p>
+<p>Tātad $BC=AM+BM+2AB=CM+BM+2AB&gt;CM+BM$, kas ir pretrunā ar trijstūra nevienādību. Tātad trijstūrī $ABM$ ievilktās riņķa līnijas rādiuss nevar būt divas reizes garāks nekā trijstūrī $CBM$ ievilktās riņķa līnijas rādiuss.</p>
+<p><img alt="" src="LV.SOL.2018.11.3A.png" />{ width=150px }</p>
+<ol>
+<li>att.</li>
+</ol>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.12.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.12.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Naturāls skaitlis, dalot ar $14$, var dot $14$ dažādus atlikumus: $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$; $11$; $12$ vai $13$. Dotos $15$ skaitļus uzskatīsim par „trušiem”, savukārt vienā „būrī” ievietosim tos skaitļus, kas dod vienādus atlikumus, dalot ar $14$, tātad ir $14$ „būri”. No Dirihlē principa izriet, ka, $15$ „trušus” izvietojot pa $14$ „būriem”, vismaz vienā „būrī” nonāks vismaz divi „truši”, tas ir, vismaz divi skaitļi dod vienādus atlikumus, dalot ar $14$. Šo divu skaitļu starpība dalās ar $14$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Naturāls skaitlis, dalot ar $14$, var dot $14$ dažādus atlikumus: $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$; $11$; $12$ vai $13$. Dotos $15$ skaitļus uzskatīsim par „trušiem”, savukārt vienā „būrī” ievietosim tos skaitļus, kas dod vienādus atlikumus, dalot ar $14$, tātad ir $14$ „būri”. No Dirihlē principa izriet, ka, $15$ „trušus” izvietojot pa $14$ „būriem”, vismaz vienā „būrī” nonāks vismaz divi „truši”, tas ir, vismaz divi skaitļi dod vienādus atlikumus, dalot ar $14$. Šo divu skaitļu starpība dalās ar $14$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.12.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.12.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Aprēķinām, kādus atlikumus pēc moduļa $7$ dod naturālu skaitļu kvadrāti:
+
+| $n\\ (\\mathrm{mod}\\ 7)$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|---|
+| $n^2\\ (\\mathrm{mod}\\ 7)$ | $0$ | $1$ | $4$ | $2$ | $2$ | $4$ | $1$ |
+
+Tātad naturāla skaitļa kvadrāts, dalot ar $7$, var dot tikai atlikumu $0$, $1$, $2$ vai $4$.
+
+Tā kā $a^2+b^2\\equiv 0\\ (\\mathrm{mod}\\ 7)$, tad vienīgais veids, kā iegūt $0$ no iespējamajiem atlikumiem, ir $0+0$. Tas nozīmē, ka $a$ un $b$ dalās ar $7$, bet tādā gadījumā $a^2$ un $b^2$ dalās ar $49$ un arī $a^2+b^2$ dalās ar $49$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Aprēķinām, kādus atlikumus pēc moduļa $7$ dod naturālu skaitļu kvadrāti:</p>
+<table>
+<thead>
+<tr>
+<th>$n\\ (\\mathrm{mod}\\ 7)$</th>
+<th>$0$</th>
+<th>$1$</th>
+<th>$2$</th>
+<th>$3$</th>
+<th>$4$</th>
+<th>$5$</th>
+<th>$6$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n^2\\ (\\mathrm{mod}\\ 7)$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table>
+<p>Tātad naturāla skaitļa kvadrāts, dalot ar $7$, var dot tikai atlikumu $0$, $1$, $2$ vai $4$.</p>
+<p>Tā kā $a^2+b^2\\equiv 0\\ (\\mathrm{mod}\\ 7)$, tad vienīgais veids, kā iegūt $0$ no iespējamajiem atlikumiem, ir $0+0$. Tas nozīmē, ka $a$ un $b$ dalās ar $7$, bet tādā gadījumā $a^2$ un $b^2$ dalās ar $49$ un arī $a^2+b^2$ dalās ar $49$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.12.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.12.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā $N$ un $K$ ir malu viduspunkti (skat. $10.$ att.), tad
+
+$$
+S_{ANK}=S-S_{ABN}-S_{DKA}-S_{CNK}=S-\\frac{1}{2}S_{ABC}-\\frac{1}{2}S_{ACD}-\\frac{1}{4}S_{CDB}=\\frac{1}{2}S-\\frac{1}{4}S_{CDB}
+$$
+
+Līdzīgas sakarības iegūst arī pārējiem trim trijstūriem. Izmantojot šīs formulas, aprēķinām prasīto summu:
+
+$$
+\\begin{aligned}
+S_{ANK}+S_{BKT}+S_{CTM}+S_{DMN}={}&\\\\
+={}&\\left(\\frac{1}{2}S-\\frac{1}{4}S_{CDB}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ACD}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ABD}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ABC}\\right)=\\\\
+={}&2S-\\frac{1}{2}S=\\frac{3}{2}S
+\\end{aligned}
+$$
+
+![](LV.SOL.2018.12.3A.png){ width=150px }
+
+10. att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā $N$ un $K$ ir malu viduspunkti (skat. $10.$ att.), tad</p>
+<p>$$
+S_{ANK}=S-S_{ABN}-S_{DKA}-S_{CNK}=S-\\frac{1}{2}S_{ABC}-\\frac{1}{2}S_{ACD}-\\frac{1}{4}S_{CDB}=\\frac{1}{2}S-\\frac{1}{4}S_{CDB}
+$$
+
+Līdzīgas sakarības iegūst arī pārējiem trim trijstūriem. Izmantojot šīs formulas, aprēķinām prasīto summu:
+
+$$
+\\begin{aligned}
+S_{ANK}+S_{BKT}+S_{CTM}+S_{DMN}={}&amp;\\\\
+={}&amp;\\left(\\frac{1}{2}S-\\frac{1}{4}S_{CDB}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ACD}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ABD}\\right)+\\left(\\frac{1}{2}S-\\frac{1}{4}S_{ABC}\\right)=\\\\
+={}&amp;2S-\\frac{1}{2}S=\\frac{3}{2}S
+\\end{aligned}
+$$</p>
+<p><img alt="" src="LV.SOL.2018.12.3A.png" />{ width=150px }</p>
+<ol>
+<li>att.</li>
+</ol>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.5.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.5.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Ja uzdevumā prasītais neizpildītos, tad katrā nedēļas dienā būtu dzimis ne vairāk kā $1$ cilvēks, bet tādā gadījumā istabā atrastos ne vairāk kā $7$ cilvēki. Tā ir pretruna ar doto, ka istabā ir $8$ cilvēki. Tātad ir vismaz divi cilvēki, kas dzimuši vienā nedēļas dienā."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Ja uzdevumā prasītais neizpildītos, tad katrā nedēļas dienā būtu dzimis ne vairāk kā $1$ cilvēks, bet tādā gadījumā istabā atrastos ne vairāk kā $7$ cilvēki. Tā ir pretruna ar doto, ka istabā ir $8$ cilvēki. Tātad ir vismaz divi cilvēki, kas dzimuši vienā nedēļas dienā.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.5.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.5.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Skat. $2.$ att.
+
+![](LV.SOL.2018.5.2A.png){ width=100px }
+
+$2.$ att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Skat. $2.$ att.</p>
+<p><img alt="" src="LV.SOL.2018.5.2A.png" />{ width=100px }</p>
+<p>$2.$ att.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.5.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.5.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Katrs no iedomātajiem skaitļiem var būt lielāks nekā $0$, $1$, $2$, $3$ vai $4$ citi iedomātie skaitļi. Tā kā no iedomātajiem skaitļiem jau ir skaitļi, kas ir lielāki nekā $0$, $1$, $2$ vai $4$ citi iedomātie skaitļi un visi iedomātie skaitļi ir dažādi, tad Andra iedomātais skaitlis ir lielāks nekā $3$ citi iedomātie skaitļi."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Katrs no iedomātajiem skaitļiem var būt lielāks nekā $0$, $1$, $2$, $3$ vai $4$ citi iedomātie skaitļi. Tā kā no iedomātajiem skaitļiem jau ir skaitļi, kas ir lielāki nekā $0$, $1$, $2$ vai $4$ citi iedomātie skaitļi un visi iedomātie skaitļi ir dažādi, tad Andra iedomātais skaitlis ir lielāks nekā $3$ citi iedomātie skaitļi.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.6.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.6.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Ja uzdevumā prasītais neizpildītos, tad katrā mēnesī būtu dzimis ne vairāk kā $1$ cilvēks, bet tādā gadījumā istabā atrastos ne vairāk kā $12$ cilvēki. Tā ir pretruna ar doto, ka istabā ir $13$ cilvēki. Tātad ir vismaz divi cilvēki, kas dzimuši vienā mēnesī."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Ja uzdevumā prasītais neizpildītos, tad katrā mēnesī būtu dzimis ne vairāk kā $1$ cilvēks, bet tādā gadījumā istabā atrastos ne vairāk kā $12$ cilvēki. Tā ir pretruna ar doto, ka istabā ir $13$ cilvēki. Tātad ir vismaz divi cilvēki, kas dzimuši vienā mēnesī.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.6.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.6.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Nē, nevar. Pirmskaitlis $43$ nevar atrasties ne aiz viena cita pirmskaitļa (nav pirmskaitļa, kura pēdējais cipars ir $4$). To varētu ņemt kā pirmo, taču tad rindā nevar uzrakstīt pirmskaitli $47$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Nē, nevar. Pirmskaitlis $43$ nevar atrasties ne aiz viena cita pirmskaitļa (nav pirmskaitļa, kura pēdējais cipars ir $4$). To varētu ņemt kā pirmo, taču tad rindā nevar uzrakstīt pirmskaitli $47$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.6.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.6.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+To var izdarīt, skat., piemēram, $3.$ att.
+
+![](LV.SOL.2018.6.3A.png){ width=150px }
+
+$3.$ att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>To var izdarīt, skat., piemēram, $3.$ att.</p>
+<p><img alt="" src="LV.SOL.2018.6.3A.png" />{ width=150px }</p>
+<p>$3.$ att.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.7.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.7.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pamatosim, ka Velta noteikti ieguva vismaz divas vienādas summas. Velta aprēķināja astoņas summas ($3$ rindas, $3$ kolonnas un $2$ diagonāles). No skaitļiem $-1$, $0$, $1$ var iegūt septiņas dažādas summas (mazāko summu iegūst, ja visās trīs rūtiņās ieraksta “$-1$”, lielāko summu iegūst, ja visās trīs rūtiņās ieraksta “$1$”):
+
+- $-1-1-1=-3$
+- $-1-1+0=-2$
+- $-1+0+0=-1$
+- $0+0+0=0$
+- $1+0+0=1$
+- $1+1+0=2$
+- $1+1+1=3$
+
+Ja Velta nebūtu ieguvusi divas vienādas summas, tad viņa būtu aprēķinājusi ne vairāk kā septiņas summas, bet tā ir pretruna ar to, ka Velta aprēķināja astoņas summas. Tātad no iegūtajām summām vismaz divas ir vienādas.
+
+*Piezīme.* Risinājumā var izmantot Dirihlē principu: tā kā Velta ieguva $8$ summas un ir iespējamas $7$ dažādas summas, tad no Dirihlē principa izriet, ka Velta noteikti ieguva vismaz divas vienādas summas (“truši” – Veltas aprēķinātās summas, “būri” – iespējamās summas)."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pamatosim, ka Velta noteikti ieguva vismaz divas vienādas summas. Velta aprēķināja astoņas summas ($3$ rindas, $3$ kolonnas un $2$ diagonāles). No skaitļiem $-1$, $0$, $1$ var iegūt septiņas dažādas summas (mazāko summu iegūst, ja visās trīs rūtiņās ieraksta “$-1$”, lielāko summu iegūst, ja visās trīs rūtiņās ieraksta “$1$”):</p>
+<ul>
+<li>$-1-1-1=-3$</li>
+<li>$-1-1+0=-2$</li>
+<li>$-1+0+0=-1$</li>
+<li>$0+0+0=0$</li>
+<li>$1+0+0=1$</li>
+<li>$1+1+0=2$</li>
+<li>$1+1+1=3$</li>
+</ul>
+<p>Ja Velta nebūtu ieguvusi divas vienādas summas, tad viņa būtu aprēķinājusi ne vairāk kā septiņas summas, bet tā ir pretruna ar to, ka Velta aprēķināja astoņas summas. Tātad no iegūtajām summām vismaz divas ir vienādas.</p>
+<p><em>Piezīme.</em> Risinājumā var izmantot Dirihlē principu: tā kā Velta ieguva $8$ summas un ir iespējamas $7$ dažādas summas, tad no Dirihlē principa izriet, ka Velta noteikti ieguva vismaz divas vienādas summas (“truši” – Veltas aprēķinātās summas, “būri” – iespējamās summas).</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.7.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.7.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā vienādojumam $ax=b$ nav atrisinājuma, tad $a=0$ un $b \\ne 0$. Tātad vienādojumam $bx=a$ ir viens atrisinājums $x=0$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā vienādojumam $ax=b$ nav atrisinājuma, tad $a=0$ un $b \\ne 0$. Tātad vienādojumam $bx=a$ ir viens atrisinājums $x=0$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.7.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.7.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**a)** Var būt $7$ taisnes, skat., piemēram, $4$. att.
+
+![](LV.SOL.2018.7.3A.png){ width=200px }
+
+$4$. att.
+
+**b)** Nevar būt novilktas tieši $6$ taisnes. Ja horizontālajā virzienā ir tieši $n$ taisnes, bet vertikālajā virzienā ir $(6-n)$ taisnes, tad kopā veidojas $n \\cdot (6-n)$ krustpunkti. Apskatām, kādas vērtības var pieņemt reizinājums $n \\cdot (6-n)$.
+
+| $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|---|
+| $n \\cdot (6-n)$ | $0$ | $5$ | $8$ | $9$ | $8$ | $5$ | $0$ |
+
+Tātad krustpunktu skaits šajā gadījumā nav lielāks kā $9$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>a)</strong> Var būt $7$ taisnes, skat., piemēram, $4$. att.</p>
+<p><img alt="" src="LV.SOL.2018.7.3A.png" />{ width=200px }</p>
+<p>$4$. att.</p>
+<p><strong>b)</strong> Nevar būt novilktas tieši $6$ taisnes. Ja horizontālajā virzienā ir tieši $n$ taisnes, bet vertikālajā virzienā ir $(6-n)$ taisnes, tad kopā veidojas $n \\cdot (6-n)$ krustpunkti. Apskatām, kādas vērtības var pieņemt reizinājums $n \\cdot (6-n)$.</p>
+<table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>$0$</th>
+<th>$1$</th>
+<th>$2$</th>
+<th>$3$</th>
+<th>$4$</th>
+<th>$5$</th>
+<th>$6$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n \\cdot (6-n)$</td>
+<td>$0$</td>
+<td>$5$</td>
+<td>$8$</td>
+<td>$9$</td>
+<td>$8$</td>
+<td>$5$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table>
+<p>Tātad krustpunktu skaits šajā gadījumā nav lielāks kā $9$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.8.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Zināms, ka $5$ kļūdas bija tikai vienam skolēnam. Apskatīsim kādās grupās varam sadalīt pārējos $16$ skolēnus:
+
+- $1$. grupa – skolēni, kuriem nebija kļūdu,
+- $2$. grupa – skolēni, kuriem bija $1$ kļūda,
+- $3$. grupa – skolēni, kuriem bija $2$ kļūdas,
+- $4$. grupa – skolēni, kuriem bija $3$ kļūdas,
+- $5$. grupa – skolēni, kuriem bija $4$ kļūdas.
+
+No Dirihlē principā izriet, ka noteikti būs viena grupa, kurā būs vismaz $4$ skolēni, jo $16=5\\cdot 3+1$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Zināms, ka $5$ kļūdas bija tikai vienam skolēnam. Apskatīsim kādās grupās varam sadalīt pārējos $16$ skolēnus:</p>
+<ul>
+<li>$1$. grupa – skolēni, kuriem nebija kļūdu,</li>
+<li>$2$. grupa – skolēni, kuriem bija $1$ kļūda,</li>
+<li>$3$. grupa – skolēni, kuriem bija $2$ kļūdas,</li>
+<li>$4$. grupa – skolēni, kuriem bija $3$ kļūdas,</li>
+<li>$5$. grupa – skolēni, kuriem bija $4$ kļūdas.</li>
+</ul>
+<p>No Dirihlē principā izriet, ka noteikti būs viena grupa, kurā būs vismaz $4$ skolēni, jo $16=5\\cdot 3+1$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.8.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Rindā pavisam ir uzrakstīti $1000$ cipari. Ievērojam, ka
+
+- pēc pirmās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $2$,
+- pēc otrās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $4$,
+- pēc trešās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $8$,
+- ...
+- pēc devītās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $512$.
+
+Tāds cipars ir tikai viens – tas, kas atrodas $512$. vietā. Tas ir cipars $2$, jo $512=51\\cdot 10+2$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Rindā pavisam ir uzrakstīti $1000$ cipari. Ievērojam, ka</p>
+<ul>
+<li>pēc pirmās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $2$,</li>
+<li>pēc otrās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $4$,</li>
+<li>pēc trešās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $8$,</li>
+<li>...</li>
+<li>pēc devītās svītrošanas paliek cipari, kuru sākotnējais kārtas numurs dalās ar $512$.</li>
+</ul>
+<p>Tāds cipars ir tikai viens – tas, kas atrodas $512$. vietā. Tas ir cipars $2$, jo $512=51\\cdot 10+2$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.8.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Izkrāsosim kvadrātu kā šaha galdiņu, ir $32$ baltas un $32$ melnas rūtiņas. Pēc vienas rūtiņas izgriešanas vienas krāsas rūtiņu skaits samazinās par $1$. Katrs trijstūris pārklāj vienādu balto un melno laukumu. Tātad prasītā sagriešana nav iespējama."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Izkrāsosim kvadrātu kā šaha galdiņu, ir $32$ baltas un $32$ melnas rūtiņas. Pēc vienas rūtiņas izgriešanas vienas krāsas rūtiņu skaits samazinās par $1$. Katrs trijstūris pārklāj vienādu balto un melno laukumu. Tātad prasītā sagriešana nav iespējama.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.9.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Sadalīsim visus iedzīvotājus grupās pēc to vecumiem:
+
+- $1$. grupa – cilvēki, kuriem ir $10$ gadi,
+- $2$. grupa – cilvēki, kuriem ir $11$ gadi,
+- $3$. grupa – cilvēki, kuriem ir $12$ gadi,
+- ...
+- $66$. grupa - cilvēki, kuriem ir $75$ gadi.
+
+Pieņemsim, ka nav tādu trīs cilvēku, kuru gadu skaits būtu vienāds, jeb nav tādas grupas, kurā būtu trīs cilvēki. Tādā gadījumā katrā grupā ir ne vairāk kā $2$ cilvēki, taču tas nozīmētu, ka šajā namā dzīvo ne vairāk kā $2\\cdot 66=132$ cilvēki. Bet uzdevumā dots, ka ēkā dzīvo $135$ cilvēki, tātad mūsu pieņēmums bijis aplams, un starp nama iedzīvotājiem noteikti ir vismaz trīs tādi cilvēki, kuriem ir vienāds gadu skaits."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Sadalīsim visus iedzīvotājus grupās pēc to vecumiem:</p>
+<ul>
+<li>$1$. grupa – cilvēki, kuriem ir $10$ gadi,</li>
+<li>$2$. grupa – cilvēki, kuriem ir $11$ gadi,</li>
+<li>$3$. grupa – cilvēki, kuriem ir $12$ gadi,</li>
+<li>...</li>
+<li>$66$. grupa - cilvēki, kuriem ir $75$ gadi.</li>
+</ul>
+<p>Pieņemsim, ka nav tādu trīs cilvēku, kuru gadu skaits būtu vienāds, jeb nav tādas grupas, kurā būtu trīs cilvēki. Tādā gadījumā katrā grupā ir ne vairāk kā $2$ cilvēki, taču tas nozīmētu, ka šajā namā dzīvo ne vairāk kā $2\\cdot 66=132$ cilvēki. Bet uzdevumā dots, ka ēkā dzīvo $135$ cilvēki, tātad mūsu pieņēmums bijis aplams, un starp nama iedzīvotājiem noteikti ir vismaz trīs tādi cilvēki, kuriem ir vienāds gadu skaits.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.9.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Lai izpildītos vienādība $\\left[\\sqrt{n}\\right]=25$, tad jāizpildās divkāršajai nevienādībai $25\\leq \\sqrt{n}<26$ jeb $25^2\\leq n<26^2$. Tātad šādu naturālu skaitļu skaits ir $26^2-25^2=(26-25)(26+25)=51$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Lai izpildītos vienādība $\\left[\\sqrt{n}\\right]=25$, tad jāizpildās divkāršajai nevienādībai $25\\leq \\sqrt{n}&lt;26$ jeb $25^2\\leq n&lt;26^2$. Tātad šādu naturālu skaitļu skaits ir $26^2-25^2=(26-25)(26+25)=51$.</p>"""@lv .
+
+eliozo:SOLN.LV.SOL.2018.9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.SOL.2018.9.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Nē, nevar. Pieņemsim, ka tāda situācija izveidojusies (skat. $5$. att.). Tā kā $BM=AM$ un $MO\\parallel BC$, tad pēc Talesa teorēmas $AO=OC$. Līdzīgi pierāda, ka $DO=OB$. Tātad četrstūra $ABCD$ diagonāles krustojoties dalās uz pusēm, no tā secinām, ka četrstūris ir paralelograms; tātad nav trapece.
+
+![](LV.SOL.2018.9.3A.png){ width=250px }
+
+$5$. att."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Nē, nevar. Pieņemsim, ka tāda situācija izveidojusies (skat. $5$. att.). Tā kā $BM=AM$ un $MO\\parallel BC$, tad pēc Talesa teorēmas $AO=OC$. Līdzīgi pierāda, ka $DO=OB$. Tātad četrstūra $ABCD$ diagonāles krustojoties dalās uz pusēm, no tā secinām, ka četrstūris ir paralelograms; tātad nav trapece.</p>
+<p><img alt="" src="LV.SOL.2018.9.3A.png" />{ width=250px }</p>
+<p>$5$. att.</p>"""@lv .
+

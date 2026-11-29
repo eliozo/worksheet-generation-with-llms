@@ -1,0 +1,678 @@
+@prefix eliozo: <http://www.dudajevagatve.lv/eliozo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eliozo:BBK2012.P3.108 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.108" ;
+    eliozo:problemText """Apzīmēsim ar $x_n$ skaitļa $n^n$ 
+pēdējo ciparu. Pierādiet, ka virkne $(x_n)$ ir periodiska."""@lv ;
+    eliozo:problemTextHtml """<p>Apzīmēsim ar $x_n$ skaitļa $n^n$ 
+pēdējo ciparu. Pierādiet, ka virkne $(x_n)$ ir periodiska.</p>"""@lv ;
+    eliozo:problem_number 108 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.109 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.109" ;
+    eliozo:problemText """Apzīmēsim ar $x_n$ skaitļa $n^{n^n}$ pēdējo ciparu. 
+Pierādiet, ka virkne $(x_n)$ ir periodiska, 
+un atrodiet tās perioda garumu. Vai šī virkne ir tīri periodiska?"""@lv ;
+    eliozo:problemTextHtml """<p>Apzīmēsim ar $x_n$ skaitļa $n^{n^n}$ pēdējo ciparu. 
+Pierādiet, ka virkne $(x_n)$ ir periodiska, 
+un atrodiet tās perioda garumu. Vai šī virkne ir tīri periodiska?</p>"""@lv ;
+    eliozo:problem_number 109 ;
+    eliozo:questionType "QTY_Decide",
+        "QTY_FindAll",
+        "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.110 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.110" ;
+    eliozo:problemText """Atrodiet skaitļu $1^8 - 1^2$, $2^8 - 2^2$,
+$\\ldots$, $n^8 - n^2$, $\\ldots$ 
+lielāko kopīgo dalītāju."""@lv ;
+    eliozo:problemTextHtml """<p>Atrodiet skaitļu $1^8 - 1^2$, $2^8 - 2^2$,
+$\\ldots$, $n^8 - n^2$, $\\ldots$ 
+lielāko kopīgo dalītāju.</p>"""@lv ;
+    eliozo:problem_number 110 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.111 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.111" ;
+    eliozo:problemText """Pierādiet, ka skaitļu virknē $x_n = 2^n-3$ ir 
+bezgalīgi daudz skaitļu, kas dalās ar $5$, un 
+bezgalīgi daudz skaitļu, kas dalās ar $13$, 
+bet virknē nav skaitļu, kas dalās ar $65$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka skaitļu virknē $x_n = 2^n-3$ ir 
+bezgalīgi daudz skaitļu, kas dalās ar $5$, un 
+bezgalīgi daudz skaitļu, kas dalās ar $13$, 
+bet virknē nav skaitļu, kas dalās ar $65$.</p>"""@lv ;
+    eliozo:problem_number 111 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.112 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.112" ;
+    eliozo:problemText "Pierādiet, ka skaitlis $20^{15}-1$ dalās ar $11 \\cdot 31 \\cdot 61$."@lv ;
+    eliozo:problemTextHtml "<p>Pierādiet, ka skaitlis $20^{15}-1$ dalās ar $11 \\cdot 31 \\cdot 61$.</p>"@lv ;
+    eliozo:problem_number 112 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.113 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.113" ;
+    eliozo:problemText """Pierādiet apgalvojumu: ja $a$ ir nepāra cipars, tad 
+$a^{36}$ dalās ar $1976$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet apgalvojumu: ja $a$ ir nepāra cipars, tad 
+$a^{36}$ dalās ar $1976$.</p>"""@lv ;
+    eliozo:problem_number 113 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.114 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.114" ;
+    eliozo:problemText """Pierādiet apgalvojumu: ja $p$ ir nepāra pirmskaitlis, 
+tad visi skaitļa $2^p-1$ naturālie dalītāji ir uzrakstāmi formā
+$2pr+1$, $r \\in \\mathbb{Z}$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet apgalvojumu: ja $p$ ir nepāra pirmskaitlis, 
+tad visi skaitļa $2^p-1$ naturālie dalītāji ir uzrakstāmi formā
+$2pr+1$, $r \\in \\mathbb{Z}$.</p>"""@lv ;
+    eliozo:problem_number 114 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.115 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.115" ;
+    eliozo:problemText """Pierādiet apgalvojumu: ja $p$ ir pirmskaitlis, 
+tad visi skaitļa $2^p+1$ pirmreizinātāji, 
+izņemot skaitli $3$, ir uzrakstāmi formā $2pr+1$, $r \\in \\mathbb{Z}$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet apgalvojumu: ja $p$ ir pirmskaitlis, 
+tad visi skaitļa $2^p+1$ pirmreizinātāji, 
+izņemot skaitli $3$, ir uzrakstāmi formā $2pr+1$, $r \\in \\mathbb{Z}$.</p>"""@lv ;
+    eliozo:problem_number 115 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.116 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.116" ;
+    eliozo:problemText """Pierādiet, ka visi skaitļa $2^{2^n}$ dalītāji ir izsakāmi formā  
+$2^{n+1}r+1$, $r \\in \\mathbb{Z}$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka visi skaitļa $2^{2^n}$ dalītāji ir izsakāmi formā<br />
+$2^{n+1}r+1$, $r \\in \\mathbb{Z}$.</p>"""@lv ;
+    eliozo:problem_number 116 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.117 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.117" ;
+    eliozo:problemText """Pierādiet, ka neeksistē tāds naturāls skaitlis $n>1$, 
+kuram $2^n-1$ dalās ar $n$."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka neeksistē tāds naturāls skaitlis $n&gt;1$, 
+kuram $2^n-1$ dalās ar $n$.</p>"""@lv ;
+    eliozo:problem_number 117 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.118 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.118" ;
+    eliozo:problemText """Pierādiet, ka jebkuram naturālam $n$ skaitļi $n$ un $2^{2^n}+1$ ir 
+savstarpēji pirmskaitļi."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka jebkuram naturālam $n$ skaitļi $n$ un $2^{2^n}+1$ ir 
+savstarpēji pirmskaitļi.</p>"""@lv ;
+    eliozo:problem_number 118 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.75 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.75" ;
+    eliozo:problemText """Virkne ir definēta šādi:
+
+$$x_1 = 9,\\;x_2 = 161,\\;x_{n+1}=18x_n - x_{n-1},\\;\\mbox{ja $n \\geq 2$}.$$
+
+Pierādiet, ka skaitlis $x_n^2 - 1$ dalās 
+ar $5$ visiem naturāliem skaitļiem $n$."""@lv ;
+    eliozo:problemTextHtml """<p>Virkne ir definēta šādi:</p>
+<p>$$x_1 = 9,\\;x_2 = 161,\\;x_{n+1}=18x_n - x_{n-1},\\;\\mbox{ja $n \\geq 2$}.$$
+
+Pierādiet, ka skaitlis $x_n^2 - 1$ dalās 
+ar $5$ visiem naturāliem skaitļiem $n$.</p>"""@lv ;
+    eliozo:problem_number 75 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.76 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.76" ;
+    eliozo:problemText """Virkne ir definēta šādi:
+
+$$a_0=a_1 = 1,\\;a_{n+1}=a_{n-1}a_n + 1,\\;\\mbox{ja $n \\geq 1$}.$$
+
+Pierādiet, ka skaitlis $a_{1964}$ nedalās ar $4$."""@lv ;
+    eliozo:problemTextHtml """<p>Virkne ir definēta šādi:</p>
+<p>$$a_0=a_1 = 1,\\;a_{n+1}=a_{n-1}a_n + 1,\\;\\mbox{ja $n \\geq 1$}.$$
+
+Pierādiet, ka skaitlis $a_{1964}$ nedalās ar $4$.</p>"""@lv ;
+    eliozo:problem_number 76 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.77 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.77" ;
+    eliozo:problemText """Skaitļu virkne ir definēta ar formulu $a_n = 3(n^2+n)+7$. 
+Pierādiet, ka no jebkuriem pieciem pēc kārtas ņemtiem 
+virknes locekļiem tieši viens dalās ar $5$."""@lv ;
+    eliozo:problemTextHtml """<p>Skaitļu virkne ir definēta ar formulu $a_n = 3(n^2+n)+7$. 
+Pierādiet, ka no jebkuriem pieciem pēc kārtas ņemtiem 
+virknes locekļiem tieši viens dalās ar $5$.</p>"""@lv ;
+    eliozo:problem_number 77 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.78 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.78" ;
+    eliozo:problemText """Pierādiet, ka Fibonači virknes
+
+$$u_1=u_2=1,\\;u_{n+2}=u_{n+1}+u_n,\\;\\mbox{ja $n \\geq 1$}$$
+
+loceklis $u_{5k}$ dalās ar $5$ jebkurai naturālai $k$ vērtībai."""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka Fibonači virknes</p>
+<p>$$u_1=u_2=1,\\;u_{n+2}=u_{n+1}+u_n,\\;\\mbox{ja $n \\geq 1$}$$
+
+loceklis $u_{5k}$ dalās ar $5$ jebkurai naturālai $k$ vērtībai.</p>"""@lv ;
+    eliozo:problem_number 78 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.79 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.79" ;
+    eliozo:problemPart eliozo:PART.BBK2012.P3.79.A,
+        eliozo:PART.BBK2012.P3.79.B ;
+    eliozo:problemText """Skaitļu virknē pirmais un otrais loceklis abi ir $1$, 
+bet katrs nākošais vienāds ar abu iepriekšējo summu. 
+Vai ar $5$ dalās šīs virknes  
+**(A)** $21$-ais,  
+**(B)** $2000$-ais loceklis?"""@lv ;
+    eliozo:problemTextHtml """<p>Skaitļu virknē pirmais un otrais loceklis abi ir $1$, 
+bet katrs nākošais vienāds ar abu iepriekšējo summu. 
+Vai ar $5$ dalās šīs virknes<br />
+<strong>(A)</strong> $21$-ais,<br />
+<strong>(B)</strong> $2000$-ais loceklis?</p>"""@lv ;
+    eliozo:problem_number 79 ;
+    eliozo:questionType "QTY_Decide" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.80 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.80" ;
+    eliozo:problemText """Skaitļu virkni veido šādi:
+$$a_1=1,\\;a_{n+1}=3a_n+1,\\;n=1,2,3,\\ldots.$$
+Noskaidrot, vai $a_{1000}$ dalās ar $11$."""@lv ;
+    eliozo:problemTextHtml """<p>Skaitļu virkni veido šādi:
+$$a_1=1,\\;a_{n+1}=3a_n+1,\\;n=1,2,3,\\ldots.$$
+Noskaidrot, vai $a_{1000}$ dalās ar $11$.</p>"""@lv ;
+    eliozo:problem_number 80 ;
+    eliozo:questionType "QTY_Decide" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.81 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.81" ;
+    eliozo:problemPart eliozo:PART.BBK2012.P3.81.A,
+        eliozo:PART.BBK2012.P3.81.B ;
+    eliozo:problemText """Atrast visus naturālos skaitļus $n$, kuriem  
+**(A)** skaitlis $2^n-1$ dalās ar $7$;  
+**(B)** skaitlis $2^n+1$ dalās ar 7."""@lv ;
+    eliozo:problemTextHtml """<p>Atrast visus naturālos skaitļus $n$, kuriem<br />
+<strong>(A)</strong> skaitlis $2^n-1$ dalās ar $7$;<br />
+<strong>(B)</strong> skaitlis $2^n+1$ dalās ar 7.</p>"""@lv ;
+    eliozo:problem_number 81 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.82 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.82" ;
+    eliozo:problemText """Pierādiet, ka četri pēdējie skaitļa $5^n$ cipari 
+veido periodisku virkni, un atrodiet šīs virknes periodu. 
+Vai šī virkne ir tīri periodiska?"""@lv ;
+    eliozo:problemTextHtml """<p>Pierādiet, ka četri pēdējie skaitļa $5^n$ cipari 
+veido periodisku virkni, un atrodiet šīs virknes periodu. 
+Vai šī virkne ir tīri periodiska?</p>"""@lv ;
+    eliozo:problem_number 82 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.83 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.83" ;
+    eliozo:problemText """Pieņemsim, ka $2^n = 10a+b$, kur $n,a,b \\in \\mathbb{N}$ un $b < 10$.
+Pierādīt, ka skaitlis $ab$ dalās ar $6$."""@lv ;
+    eliozo:problemTextHtml """<p>Pieņemsim, ka $2^n = 10a+b$, kur $n,a,b \\in \\mathbb{N}$ un $b &lt; 10$.
+Pierādīt, ka skaitlis $ab$ dalās ar $6$.</p>"""@lv ;
+    eliozo:problem_number 83 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.84 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.84" ;
+    eliozo:problemText """Cik daudz ir tādu naturālu skaitļu $x$, kuri nepārsniedz $10000$, 
+un, kuriem skaitlis $2^x - x^2$ dalās ar $7$?"""@lv ;
+    eliozo:problemTextHtml """<p>Cik daudz ir tādu naturālu skaitļu $x$, kuri nepārsniedz $10000$, 
+un, kuriem skaitlis $2^x - x^2$ dalās ar $7$?</p>"""@lv ;
+    eliozo:problem_number 84 ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.85 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.85" ;
+    eliozo:problemText "Vai skaitļa $n^2 - 2^n$ pēdējais cipars var būt $5$?"@lv ;
+    eliozo:problemTextHtml "<p>Vai skaitļa $n^2 - 2^n$ pēdējais cipars var būt $5$?</p>"@lv ;
+    eliozo:problem_number 85 ;
+    eliozo:questionType "QTY_Decide" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.86 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.86" ;
+    eliozo:problemText """Ciparu virkni veido sekojoši: divi pirmie cipari tajā ir 
+$2$ un $3$, un ar katru kārtējo gājienu aprēķina 
+abu pēdējo virknes ciparu reizinājumu un tā 
+ciparus pievieno virknei. Tātad virknes sākums ir šāds:
+$$2,\\;3,\\;6,\\;1,\\;8,\\;8,\\;6,\\;4,\\ldots$$
+Vai šajā virknē ir sastopams cipars $7$?"""@lv ;
+    eliozo:problemTextHtml """<p>Ciparu virkni veido sekojoši: divi pirmie cipari tajā ir 
+$2$ un $3$, un ar katru kārtējo gājienu aprēķina 
+abu pēdējo virknes ciparu reizinājumu un tā 
+ciparus pievieno virknei. Tātad virknes sākums ir šāds:
+$$2,\\;3,\\;6,\\;1,\\;8,\\;8,\\;6,\\;4,\\ldots$$
+Vai šajā virknē ir sastopams cipars $7$?</p>"""@lv ;
+    eliozo:problem_number 86 ;
+    eliozo:questionType "QTY_Decide" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.87 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.87" ;
+    eliozo:problemPart eliozo:PART.BBK2012.P3.87.A,
+        eliozo:PART.BBK2012.P3.87.B ;
+    eliozo:problemText """Naturālu skaitļu virkni $(a_n)$ definē šādi:
+
+1. $a_1$ – patvaļīgs naturāls skaitlis,
+2. $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.
+
+Pierādīt, ka šajā virknē   
+**(A)** bezgalīgi daudzi locekļi nedalās ar $3$,  
+**(B)** bezgalīgi daudzi locekļi dalās ar $3$."""@lv ;
+    eliozo:problemTextHtml """<p>Naturālu skaitļu virkni $(a_n)$ definē šādi:</p>
+<ol>
+<li>$a_1$ – patvaļīgs naturāls skaitlis,</li>
+<li>$a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.</li>
+</ol>
+<p>Pierādīt, ka šajā virknē <br />
+<strong>(A)</strong> bezgalīgi daudzi locekļi nedalās ar $3$,<br />
+<strong>(B)</strong> bezgalīgi daudzi locekļi dalās ar $3$.</p>"""@lv ;
+    eliozo:problem_number 87 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.88 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.88" ;
+    eliozo:problemPart eliozo:PART.BBK2012.P3.88.A,
+        eliozo:PART.BBK2012.P3.88.B ;
+    eliozo:problemText """Ar kādu ciparu beidzas visu naturālo skaitļu summa  
+**(A)** no $1$ līdz $9$ ieskaitot,  
+**(B)** no $1$ līdz $99$ ieskaitot?"""@lv ;
+    eliozo:problemTextHtml """<p>Ar kādu ciparu beidzas visu naturālo skaitļu summa<br />
+<strong>(A)</strong> no $1$ līdz $9$ ieskaitot,<br />
+<strong>(B)</strong> no $1$ līdz $99$ ieskaitot?</p>"""@lv ;
+    eliozo:problem_number 88 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.89 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.89" ;
+    eliozo:problemText """Virknē izrakstīti $1994$ cipari. Katru divu blakus 
+uzrakstītu ciparu veidotais skaitlis dalās vai nu ar $19$, 
+vai ar $21$.
+Pirmais cipars ir $7$. Kāds ir pēdējais?"""@lv ;
+    eliozo:problemTextHtml """<p>Virknē izrakstīti $1994$ cipari. Katru divu blakus 
+uzrakstītu ciparu veidotais skaitlis dalās vai nu ar $19$, 
+vai ar $21$.
+Pirmais cipars ir $7$. Kāds ir pēdējais?</p>"""@lv ;
+    eliozo:problem_number 89 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.90 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.90" ;
+    eliozo:problemPart eliozo:PART.BBK2012.P3.90.A,
+        eliozo:PART.BBK2012.P3.90.B ;
+    eliozo:problemText """Vai, saskaitot visus naturālos skaitļus no $1$ 
+līdz kādai vietai (nevienu neizlaižot), 
+var iegūt summu, kuras pēdējais cipars ir  
+**(A)** $8$,  
+**(B)** $7$?"""@lv ;
+    eliozo:problemTextHtml """<p>Vai, saskaitot visus naturālos skaitļus no $1$ 
+līdz kādai vietai (nevienu neizlaižot), 
+var iegūt summu, kuras pēdējais cipars ir<br />
+<strong>(A)</strong> $8$,<br />
+<strong>(B)</strong> $7$?</p>"""@lv ;
+    eliozo:problem_number 90 ;
+    eliozo:questionType "QTY_Decide" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.91 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.91" ;
+    eliozo:problemText """Dota virkne $a_1=19$, $a_2=98$, $a_{n+2}$  
+ir skaitļa $a_{n+1}+a_n$ atlikums, dalot ar $100$. 
+Aprēķināt skaitļa $a_1^2+a_2^2+\\ldots+a_{1998}^2$ 
+atlikumu, dalot ar $8$."""@lv ;
+    eliozo:problemTextHtml """<p>Dota virkne $a_1=19$, $a_2=98$, $a_{n+2}$<br />
+ir skaitļa $a_{n+1}+a_n$ atlikums, dalot ar $100$. 
+Aprēķināt skaitļa $a_1^2+a_2^2+\\ldots+a_{1998}^2$ 
+atlikumu, dalot ar $8$.</p>"""@lv ;
+    eliozo:problem_number 91 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P3.92 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P3" ;
+    eliozo:problemID "BBK2012.P3.92" ;
+    eliozo:problemText """Dots, ka $n$-ciparu skaitlis 
+$\\overline{a_1a_2a_3\\ldots{}a_{n-1}a_n}$, 
+starp kura cipariem nav nuļļu, ir pirmskaitlis. 
+Ne visi tā cipari ir vienādi. Pierādīt, ka visi $n$ skaitļi  
+$$\\overline{a_1a_2a_3\\ldots{}a_{n-1}a_n}, 
+\\overline{a_2a_3\\ldots{}a_{n-1}a_na_1}, 
+\\overline{a_3\\ldots{}a_{n-1}a_na_1a_2},$$
+$$\\ldots,\\overline{a_{n-1}a_na_1a_2\\ldots{}a_{n-2}},
+\\overline{a_na_1a_2\\ldots{}a_{n-1}}$$
+ir dažādi."""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka $n$-ciparu skaitlis 
+$\\overline{a_1a_2a_3\\ldots{}a_{n-1}a_n}$, 
+starp kura cipariem nav nuļļu, ir pirmskaitlis. 
+Ne visi tā cipari ir vienādi. Pierādīt, ka visi $n$ skaitļi<br />
+$$\\overline{a_1a_2a_3\\ldots{}a_{n-1}a_n}, 
+\\overline{a_2a_3\\ldots{}a_{n-1}a_na_1}, 
+\\overline{a_3\\ldots{}a_{n-1}a_na_1a_2},$$
+$$\\ldots,\\overline{a_{n-1}a_na_1a_2\\ldots{}a_{n-2}},
+\\overline{a_na_1a_2\\ldots{}a_{n-1}}$$
+ir dažādi.</p>"""@lv ;
+    eliozo:problem_number 92 ;
+    eliozo:questionType "QTY_Prove" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:sameAs "LV.OTHER.TST.1983.9.3" ;
+    eliozo:suffix "BBK2012.P3" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:PART.BBK2012.P3.79.A a eliozo:ProblemPart ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_Decide" .
+
+eliozo:PART.BBK2012.P3.79.B a eliozo:ProblemPart ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_Decide" .
+
+eliozo:PART.BBK2012.P3.81.A a eliozo:ProblemPart ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_FindAll" .
+
+eliozo:PART.BBK2012.P3.81.B a eliozo:ProblemPart ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 .
+
+eliozo:PART.BBK2012.P3.87.A a eliozo:ProblemPart ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_Prove" .
+
+eliozo:PART.BBK2012.P3.87.B a eliozo:ProblemPart ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_Prove" .
+
+eliozo:PART.BBK2012.P3.88.A a eliozo:ProblemPart ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_FindAll" .
+
+eliozo:PART.BBK2012.P3.88.B a eliozo:ProblemPart ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_FindAll" .
+
+eliozo:PART.BBK2012.P3.90.A a eliozo:ProblemPart ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_Decide" .
+
+eliozo:PART.BBK2012.P3.90.B a eliozo:ProblemPart ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_Decide" .
+
