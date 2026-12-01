@@ -63,6 +63,16 @@ FunctionConcept,"Funkcija (piekārtojums)","Function (mapping)","Likums $f: A \t
 FunctionDomainRange,"Funkcijas definīcijas apgabals un vērtību kopa","Domain and range of a function","Definīcijas apgabals — kopa, no kuras ņemam argumentu; vērtību kopa — visu funkcijas vērtību kopums.",Alg,Functions,8
 Bijection,"Bijekcija (savstarpēji viennozīmīgs attēlojums)","Bijection","Funkcija $f: A \to B$, kurā katram $b \in B$ atbilst tieši viens $a \in A$. Galvenais instruments, lai pierādītu, ka $|A| = |B|$, neskaitot abas kopas.",Comb,Functions,8
 FunctionComposition,"Funkciju kompozīcija","Function composition","Operācija $(g \circ f)(x) = g(f(x))$ — vispirms pielieto $f$, pēc tam $g$. Olimpiādēs vienkāršākajos gadījumos parādās ""funkcijas iterācijās"".",Alg,Functions,9
+InjectiveFunction,"Injektīva funkcija","Injective function","Funkcija, kas dažādiem argumentiem piekārto dažādas vērtības: no $f(a)=f(b)$ seko $a=b$.",Alg,Functions,10
+SurjectiveFunction,"Sirjektīva funkcija","Surjective function","Funkcija $f: A \to B$, kas pieņem katru kopas $B$ vērtību.",Alg,Functions,10
+InverseFunction,"Apgrieztā funkcija","Inverse function","Bijekcijai $f$ funkcija $f^{-1}$, kurai $f^{-1}(f(x))=x$ un $f(f^{-1}(y))=y$.",Alg,Functions,10
+MonotoneFunction,"Monotona funkcija","Monotone function","Augoša vai dilstoša funkcija: no $x<y$ seko $f(x)\le f(y)$ (vai $f(x)\ge f(y)$); stingri monotonai — stingrās nevienādības.",Alg,Functions,10
+EvenOddFunction,"Pāra un nepāra funkcija","Even and odd function","Pāra funkcijai $f(-x)=f(x)$, nepāra funkcijai $f(-x)=-f(x)$ visiem $x$ no definīcijas apgabala.",Alg,Functions,10
+PeriodicFunction,"Periodiska funkcija","Periodic function","Funkcija, kurai eksistē $T\neq 0$, ka $f(x+T)=f(x)$ visiem $x$; $T$ — periods.",Alg,Functions,10
+FixedPoint,"Nekustīgais punkts","Fixed point","Arguments $x$, kuram $f(x)=x$.",Alg,Functions,10
+ContinuousFunction,"Nepārtraukta funkcija","Continuous function","Funkcija, kuras grafiku var uzzīmēt, ""nepaceļot zīmuli""; nogrieznī tā pieņem visas starpvērtības.",Alg,Functions,11
+DerivativeOfFunction,"Funkcijas atvasinājums","Derivative of a function","Robeža $f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}$; pieskares virziena koeficients.",Alg,Functions,11
+FunctionalEquation,"Funkcionālvienādojums","Functional equation","Vienādība starp nezināmas funkcijas vērtībām, kurai jāizpildās visiem argumentiem no dotās kopas.",Alg,Functions,10
 CountingProductRule,"Kombinatorikas reizināšanas likums","Multiplication principle","Ja viens objekts izvēlams $a$ veidos un (neatkarīgi) otrs — $b$ veidos, tad pāri var izvēlēties $a \cdot b$ veidos.",Comb,CountingPrinciples,5
 CountingSumRule,"Kombinatorikas saskaitīšanas likums","Addition principle","Ja objekts ir vai nu no $A$ ($a$ veidi), vai no $B$ ($b$ veidi), un $A \cap B = \emptyset$, tad to var izvēlēties $a + b$ veidos.",Comb,CountingPrinciples,5
 ExhaustiveCheck,"Pilnā pārlase","Exhaustive enumeration","Visu iespējamo gadījumu sistemātiska uzskaitīšana — gan kā risināšanas paņēmiens, gan kā pamatojuma struktūra.",Comb,CountingPrinciples,5
