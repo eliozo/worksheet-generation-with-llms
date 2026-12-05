@@ -21,6 +21,9 @@ $30~\mathrm{km}$?
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -79,6 +82,9 @@ summa uz katras trijstūra malas būtu viena un tā pati!
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -119,6 +125,9 @@ citiem punktiem?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -152,6 +161,9 @@ variantus un pamato, ka citu nav!
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -190,6 +202,9 @@ Ja mēneša $13.$ datums ir piektdiena, tad saka, ka tā ir melnā piektdiena.
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -256,6 +271,9 @@ soļu ir starp draugu mājām?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -287,6 +305,9 @@ summa visās rindās, visās kolonnās un abās diagonālēs būtu viena un tā 
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -323,6 +344,9 @@ līnijām jāiet pa rūtiņu līnijām un stūrīši var būt pagriezti.
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -369,6 +393,9 @@ meiteņu." Cik zēnu sēž pie apaļā galda?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -414,6 +441,9 @@ dalās ar visiem skaitļiem no $1$ līdz $10$ bez atlikuma!
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -449,6 +479,9 @@ ar nemainīgu ātrumu?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -496,6 +529,9 @@ summa visās joslās būtu viena un tā pati!
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -538,6 +574,9 @@ vienādmalu!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -586,6 +625,9 @@ un $2017$ melnas bumbiņas; **(B)** $2016$ baltas un $2018$ melnas bumbiņas?
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -628,6 +670,9 @@ divas reizes mazāks nekā pats skaitlis?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -680,6 +725,9 @@ vienādas; **(B)** ordināta ir divas reizes lielāka nekā abscisa?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -719,6 +767,9 @@ skaitļu summa uz katras trijstūra malas būtu **(A)** $22$; **(B)** $23$?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -769,6 +820,9 @@ malu garumi?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -823,6 +877,9 @@ kauss ir smagāks nekā otrs.
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -899,6 +956,9 @@ reizinājumu?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -935,6 +995,9 @@ vienādas; **(B)** ordināta ir trīs reizes lielāka nekā abscisa?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -970,6 +1033,9 @@ Pierādīt, ka $x^{6}+y^{6}+\frac{2}{x^{3}y^{3}}-4 \geq 0$, ja $x>0$, $y>0$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1011,6 +1077,9 @@ Aprēķināt trijstūra $ABC$ leņķus!
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1091,6 +1160,9 @@ varētu izvietot saskaņā ar uzdevuma nosacījumiem?
 * _questionType:B: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1140,6 +1212,9 @@ Atrisināt naturālos skaitļos vienādojumu $x^{3}+(x+1)^{3}=(x+3)^{3}+1$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1200,6 +1275,9 @@ aritmētiskās progresijas trīs pēc kārtas ņemti locekļi!
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1241,6 +1319,9 @@ $$\left(\frac{3a}{b}+1\right)\left(\frac{3b}{a}+1\right) \geq 16$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1293,6 +1374,9 @@ $AB \cdot AP+AD \cdot AR=AC \cdot AQ$ !
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1417,6 +1501,9 @@ augšu!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1454,6 +1541,9 @@ pirmskaitļi, tad trešais skaitlis dalās ar $6$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1500,6 +1590,9 @@ Atrisināt nevienādību $2 \sin^{2} x - \sin x - 1 < 0$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1527,6 +1620,9 @@ $\left(a_{1}+a_{2}\right)\left(a_{3}+a_{4}\right)$ vērtība?
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1558,6 +1654,9 @@ atrodas uz vienas taisnes!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1601,6 +1700,9 @@ vissmagākais?
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1654,6 +1756,9 @@ elementiem.
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1683,6 +1788,9 @@ ir tieši $2017$ dažādas reālas saknes?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1707,6 +1815,9 @@ $a,\ b,\ c$ ir pozitīvi skaitļi!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1740,6 +1851,9 @@ trijstūra augstuma (vai tā pagarinājuma), kas no $A$ vilkts pret malu $BC$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1801,6 +1915,9 @@ turnīrā paredzēto spēli!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1923,6 +2040,9 @@ abās galvenajās diagonālēs ierakstīto skaitļu summa dalās ar $7$.
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

@@ -9,6 +9,9 @@ Rindā uzrakstīti visi naturālie skaitļi no $1$ līdz $1000$ ieskaitot, katrs
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -28,6 +31,9 @@ Naturālam trīsciparu skaitlim pirmo ciparu palielināja par $3$, otro - par $2
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -47,6 +53,9 @@ Naturālā desmitciparu skaitlī vienādus ciparus aizstāja ar vienādiem burti
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -73,6 +82,9 @@ $2$. zīm.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -101,6 +113,9 @@ b) Vai tās var būt citādas?
 * _questionType: QTY_ProveExistence,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -126,6 +141,9 @@ Vai kvadrātu, kas sastāv no $7 \cdot 7$ rūtiņām, var sagriezt kvadrātos, k
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -145,6 +163,9 @@ Krūzē ir tīra kafija un piens vienādās daļās. Profesors Cipariņš nodzē
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -166,6 +187,9 @@ Kvadrāts sastāv no $4 \cdot 4$ rūtiņām. Tajās jāieraksta naturāli nepār
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -191,6 +215,9 @@ Cik klasē ir zēnu, un cik no viņiem ir meļi?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -210,6 +237,9 @@ Klasē ir $34$ skolēni. Visi sēž $17$ divvietīgos solos. Ir zināms, ka tie�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -229,6 +259,9 @@ Dots, ka $a$, $b$, $c$ - dažādi pozitīvi skaitļi. Vai var eksistēt tāds sk
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -251,6 +284,9 @@ b) Vai to var izdarīt tā, lai katrā rindiņā un katrā kolonnā ierakstīto 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -276,6 +312,9 @@ Andris uzrakstīja piecciparu skaitli, izsvītroja no tā vienu ciparu un iegūt
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -295,6 +334,9 @@ Kvadrāts sastāv no $9 \cdot 9$ rūtiņām. Tajā atzīmētas $9$ rūtiņas tā
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -314,6 +356,9 @@ Plaknē uzzīmēti $6$ nogriežņi. Nekādi divi no tiem neatrodas uz vienas tai
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -337,6 +382,9 @@ Uz sakarības $y=\frac{1}{x}$ grafika ņemti $2$ punkti $A$ un $B$ un no tiem no
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -356,6 +404,9 @@ Vai eksistē $100$ dažādi veseli skaitļi, kuru summa vienāda ar to reizināj
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -379,6 +430,9 @@ Trijstūra $MNK$ malas vienādas ar trijstūra $ABC$ mediānām (katra mala - ar
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -406,6 +460,9 @@ $$\operatorname{LKD}(x,y)=52;\ \operatorname{LKD}(x,z)=54;\ \operatorname{LKD}(y
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -431,6 +488,9 @@ Kvadrāts sastāv no $11\times 11$ rūtiņām. Tajā iezīmētas $28$ tādas fig
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -460,6 +520,9 @@ Uz koordinātu asīm nav uzrādīti mērogi. Vai var gadīties, ka 5.zīm. attē
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -479,6 +542,9 @@ Pierādīt: trijstūra $ABC$ tā ārējā leņķa bisektrise, kas atrodas pie vi
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -504,6 +570,9 @@ Dots, ka $p$ – pirmskaitlis. Pierādīt, ka $p^4-1$ dalās vai nu ar $15$, vai
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -525,6 +594,9 @@ Riņķa līnija ar rādiusu $R$ pieskaras $\triangle ABC$ malām $AB$ un $BC$, b
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -556,6 +628,9 @@ Kvadrātisks režģis sastāv no $5\cdot5$ vienādām kvadrātiskām rūtiņām 
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -586,6 +661,9 @@ Dots, ka $a>0$ un $b>0$. Pierādīt: taisne, kuras vienādojums ir $\frac{x}{a}+
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -605,6 +683,9 @@ Vai eksistē tādi racionāli skaitļi $x$ un $y$, ka vienlaicīgi $x\ne0$, $y\n
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -626,6 +707,9 @@ $$R_{12}\cdot R_{34}=R_{13}\cdot R_{24}.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -649,6 +733,9 @@ Dots, ka $a$, $b$, $c$ – pozitīvi skaitļi un $abc=1$. Pierādīt, ka $a^2+b^
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -668,6 +755,9 @@ Klasē ir $6$ aktīvisti. Katri divi aktīvisti veido tieši vienu komisiju. Atr
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -696,6 +786,9 @@ Divas paralēlas taisnes krusto funkcijas $y=x^2$ grafiku: viena taisne - punkto
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -719,6 +812,9 @@ Klasē ir $5$ aktīvisti. Viņi izveidojuši vairākas komisijas. Katrā komisij
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -740,6 +836,9 @@ Riņķa līnijas $W_1$ un $W_2$ krustojas punktos $A$ un $B$. Riņķa līnijas $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -767,6 +866,9 @@ $\sin(\alpha+\beta)\cdot \sin(\beta+\gamma)\cdot \sin(\gamma+\delta)\cdot \sin(\
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -798,6 +900,9 @@ ja $n$- patvaļīgs piecciparu naturāls skaitlis, tad $M$ ciparus var pārkārt
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -821,6 +926,9 @@ Dots, ka $a$, $b$, $c$ – reāli skaitļi un $|a-b|<c<a+b$. Vai noteikti $|a-c|
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -840,6 +948,9 @@ Vai eksistē tādi naturāli skaitļi $x$ un $y$, ka abi skaitļi $7^x \cdot 2^y
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -859,6 +970,9 @@ Dots, ka $ABCDE$ ir izliekts piecstūris, pie tam $AB\parallel CE$, $BC\parallel
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -882,6 +996,9 @@ $$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -919,6 +1036,9 @@ Futbola turnīrā piedalījās $28$ komandas, katra ar katru citu spēlēja tie�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 

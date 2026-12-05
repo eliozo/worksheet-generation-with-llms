@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.SOL.2002.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -24,10 +27,13 @@ eliozo:LV.SOL.2002.10.1 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.SOL.2002.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -46,10 +52,13 @@ eliozo:LV.SOL.2002.10.2 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.SOL.2002.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -68,10 +77,13 @@ eliozo:LV.SOL.2002.10.3 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.SOL.2002.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -90,10 +102,14 @@ eliozo:LV.SOL.2002.10.4 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.SOL.2002.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -112,10 +128,13 @@ eliozo:LV.SOL.2002.10.5 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.SOL.2002.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -134,10 +153,13 @@ eliozo:LV.SOL.2002.5.1 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.2002.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -156,10 +178,13 @@ eliozo:LV.SOL.2002.5.2 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.2002.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -178,11 +203,15 @@ eliozo:LV.SOL.2002.5.3 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.2002.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence",
         "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -214,10 +243,13 @@ b) kāds mazākais daudzums no šīm summām var būt pāra skaitļi?</p>
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.2002.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -236,10 +268,14 @@ eliozo:LV.SOL.2002.5.5 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.2002.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -266,10 +302,13 @@ eliozo:LV.SOL.2002.7.1 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.2002.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -288,10 +327,13 @@ eliozo:LV.SOL.2002.7.2 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.2002.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -310,10 +352,13 @@ eliozo:LV.SOL.2002.7.3 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.2002.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -332,10 +377,14 @@ eliozo:LV.SOL.2002.7.4 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.2002.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -354,10 +403,14 @@ eliozo:LV.SOL.2002.7.5 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.2002.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -376,10 +429,13 @@ eliozo:LV.SOL.2002.8.1 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.SOL.2002.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -398,10 +454,14 @@ eliozo:LV.SOL.2002.8.2 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.SOL.2002.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -420,10 +480,13 @@ eliozo:LV.SOL.2002.8.3 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.SOL.2002.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -442,10 +505,13 @@ eliozo:LV.SOL.2002.8.4 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.SOL.2002.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -464,10 +530,13 @@ eliozo:LV.SOL.2002.8.5 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.SOL.2002.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -486,10 +555,13 @@ eliozo:LV.SOL.2002.9.1 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.SOL.2002.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -508,10 +580,13 @@ eliozo:LV.SOL.2002.9.2 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.SOL.2002.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -530,10 +605,13 @@ eliozo:LV.SOL.2002.9.3 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.SOL.2002.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructProcedure" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -552,10 +630,13 @@ eliozo:LV.SOL.2002.9.4 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.SOL.2002.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.2002" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;

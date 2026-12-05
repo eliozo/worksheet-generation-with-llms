@@ -11,6 +11,9 @@ Cik konfektes apēda Edgars?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -32,6 +35,9 @@ Cik no $1$ līdz $1999$ ieskaitot ir tādu naturālu skaitļu, kuru ciparu summa
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -53,6 +59,9 @@ Apskatām taisnstūrus, kuru malu garumi ir veseli skaitļi un augstums nepārsn
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -74,6 +83,9 @@ Astoņstūra virsotnēs ierakstīja pa naturālam skaitlim. Katras malas viduspu
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -95,6 +107,9 @@ Konferencē piedalījās $17$ zinātnieki. Katrs no viņiem konstatēja, ka konf
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -116,6 +131,9 @@ Pieci bērni apēd $5$ mandarīnus $5$ minūtēs. Cik bērni apēd $50$ mandarī
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -141,6 +159,9 @@ Katra kuba skaldne sadalīta $4$ vienādās kvadrātiskās rūtiņās. Vai kuba 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -164,6 +185,9 @@ Kādas vērtības var pieņemt ciparu summa naturālam skaitlim, kas dalās ar $
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -191,6 +215,9 @@ Pa apli kaut kādā kārtībā uzrakstīti visi nenulles cipari, katrs vienu rei
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -214,6 +241,9 @@ $$(1+2+3+\cdots+9)\cdot 111=45\cdot 111=4995.$$
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -236,6 +266,9 @@ Kādu lielāko daudzumu naturālu skaitļu, kas dalās ar $3$, var uzrakstīt, l
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -266,6 +299,9 @@ Atrisināt uzdevumu, ja
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -287,6 +323,9 @@ Dots, ka $a,\ b,\ c,\ d$ - naturāli skaitļi un $a+b=c+d$. Pierādīt, ka skait
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -308,6 +347,9 @@ Dots, ka $ABC$ ir vienādmalu trijstūris. Uz malas $BC$ ņemts punkts $M$, kas 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -335,6 +377,9 @@ Dotas $13$ pēc ārējā izskata vienādas monētas. No tām $12$ monētas ir ar
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -360,6 +405,9 @@ Dots, ka $a+b+c=0$ un $a \neq 0$. Pierādīt, ka vienādojumam $ax^2+bx+c=0$ ir 
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -379,6 +427,9 @@ Dots, ka $ABC$ ir vienādsānu trijstūris, $AB=BC$. Uz malas $AC$ ņemts punkts
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -404,6 +455,9 @@ Jānis raksta uz tāfeles skaitļus. Pirmais skaitlis ir $23$, katrs nākošais 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -425,6 +479,9 @@ Rindā kaut kādā kārtībā jāizraksta naturālie skaitļi no $1$ līdz $13$,
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -454,6 +511,9 @@ Pierādīt, ka spēlētājs, kas izdara pirmo gājienu, var panākt, lai iegūt�
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -476,6 +536,9 @@ $$\begin{cases}x^2+y=1,\\x+y^2=1.\end{cases}$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -507,6 +570,9 @@ Dots, ka $k$ ir naturāls skaitlis. Pierādīt:
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -532,6 +598,9 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -555,6 +624,9 @@ Uz riņķa līnijas atzīmēti $n$ punkti, $n>3$. Pakāpeniski novelkam pa viena
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -585,6 +657,9 @@ Vai taisnība, ka konfektes var apvienot vienā visas kaudzē neatkarīgi no to 
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -606,6 +681,9 @@ Dots, ka $x^2+y^2=1$, $x$ un $y$ - pozitīvi skaitļi. Kādas vērtības var pie
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -653,6 +731,9 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -684,6 +765,9 @@ Trijstūrī $ABC$ novilkta bisektrise $BD$. Trijstūrim $BDC$ apvilktā riņķa 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -725,6 +809,9 @@ Pierādīt, ka izdarot šādus gājienus pietiekami ilgi, uz tāfeles uzrakstīt
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -754,6 +841,9 @@ Jānis uzrakstījis naturālus skaitļus no $1$ līdz $20$ (katru vienu reizi) r
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -791,6 +881,9 @@ Doti sviras svari bez atsvariem un sešas pēc ārējā izskata vienādas monēt
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -817,6 +910,9 @@ Smaragda pilsētas armijā ir $n$ karavīri. Cik dažādos veidos var sarīkot p
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -844,6 +940,9 @@ Dots, ka $x^2+y^2+z^2=t^2$, kur $x,\ y,\ z,\ t$ - naturāli skaitļi. Cik no ska
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -871,6 +970,9 @@ Dots, ka $A_1A_2A_3\ldots A_n$ - regulārs $n$-stūris. Tā virsotnēs atbilsto�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -906,6 +1008,9 @@ $$-1\leq ab+bc+cd+da\leq 0.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -941,6 +1046,9 @@ $$x^{3}+x^{2}+1=0?$$
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -971,10 +1079,14 @@ Atrast visas šādas funkcijas $f(x)$ un pierādīt, ka citu bez atrastajām nav
 
 * questionType:
 * domain:
+* seeAlso: LV.NOL.1981.10.5
 * _questionType:A: QTY_FindAll
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1020,6 +1132,9 @@ Vai telpā var novietot $5$ punktus tā, lai vienlaicīgi izpildītos sekojošas
 * _questionType:C: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1043,6 +1158,9 @@ Katram naturālam skaitlim no $1$ līdz $2^{n}$ atrodam lielāko nepāra skaitli
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1076,6 +1194,9 @@ Andris norāda uz divām figūriņām. Pierādīt, ka ar šādu gājienu palīdz
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

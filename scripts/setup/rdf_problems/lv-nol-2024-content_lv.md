@@ -17,6 +17,9 @@ visi pieci ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $2$.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -47,6 +50,9 @@ Kāds mazākais skaits punktu jānodzēš, lai nekādi trīs no atlikušajiem pu
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -86,6 +92,9 @@ sakrīt (figūras var pagriezt un apmest otrādi).
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -117,6 +126,9 @@ $4 \cdot 1+23=27$). Kāds ir pēdējais uzrakstītais skaitlis?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -156,6 +168,9 @@ Vai iespējams, ka pēc atkārtotas automāta izmantošanas viṇai palika:
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -197,6 +212,9 @@ visi seši ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $3$.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -226,6 +244,9 @@ ja jābūt izgrieztām arī tieši divām 6.att. figūrām?
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -272,6 +293,9 @@ ka abas figūras sakrīt (figūras var pagriezt un apmest otrādi).
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -302,6 +326,9 @@ Kāds ir pēdējais uzrakstītais skaitlis?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -343,6 +370,9 @@ ko sauc par posmiem. Lauztu līniju, kuras galapunkti sakrīt, sauc par slēgtu 
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -379,6 +409,9 @@ katru ciparu tieši vienu reizi! (Iekavas lietot nedrīkst un jāievēro darbīb
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -406,6 +439,9 @@ Kāda lielākā ciparu summa var būt desmitciparu skaitlim, kas dalās ar $18$?
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -441,6 +477,9 @@ Kāds var būt nogriežņa $AC$ garums, ja zināms, ka tas ir naturāls skaitlis
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -488,6 +527,9 @@ salikt taisnstūri, kurā 16. att. figūras nesaskaras ne ar malu, ne ar stūri!
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -522,6 +564,9 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -560,6 +605,9 @@ Vai iespējams, sareizinot sešus dažādus pirmskaiț̣us, iegūt sešciparu sk
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -588,6 +636,9 @@ $D$ un $E$ tā, lai $AE=AD$ un $\sphericalangle BAD=30^{\circ}$. Aprēk̄ināt l
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -634,6 +685,9 @@ kolonnā vai diagonālē, bet arī, piemēram, punkti $A, B, C$ (skat. 20. att.)
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -669,6 +723,9 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -717,6 +774,9 @@ viens skaitlis un katrā rindā un katrā kolonnā skaitli pieaugtu bultiņas no
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -753,6 +813,9 @@ un malu $K L$ un $M N$ vidusperpendikulu krustpunkts $X$ atrodas uz malas $K N$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -791,6 +854,9 @@ Pierādīt, ka $\sqrt{17-12 \sqrt{2}}+\sqrt{3-2 \sqrt{2}}+\sqrt{3+2 \sqrt{2}}=3$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -854,6 +920,9 @@ Uz kvadrāta $ABCD$ diagonāles $BD$ atlikts punkts $E$. Pierādīt, ka $ED \cdo
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -901,6 +970,9 @@ Vai var gadīties, ka tagad visi kaķi atrodas tieši: **(A)** $8$ rūtiņās; *
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -943,6 +1015,9 @@ Pierādīt, ka $9$ reizes lielāka skaitļa ciparu summa ir $9$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -974,6 +1049,9 @@ Pierādīt, ka $AC$ ir paralēla ar $BD$!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1002,6 +1080,9 @@ Doti reāli skaiții $x$ un $y$, kuriem $xy^{3}+1=x+y^{3}$. Pierādīt, ka $y x^
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1040,6 +1121,9 @@ iekšējus punktus $P$ un $Q$, ka nogriežnu $AP, AQ, BP$ un $BQ$ garumi ir izsa
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1087,6 +1171,9 @@ Atrast visus tādus veselu skaitlu pārus $(a ; b)$, kuriem izpildās vienādīb
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1148,6 +1235,9 @@ Vai var gadīties, ka tagad visas vardes atrodas tieši: **(A)** $24$ rūtiņās
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1177,6 +1267,9 @@ $A$ un $E$ un $OB = OC$. Pierādīt, ka punkti $O$, $A$, $B$ un $C$ atrodas uz v
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1208,6 +1301,9 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}<
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1256,6 +1352,9 @@ Aprēķināt $EC$ garumu!
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1316,6 +1415,9 @@ $a+\operatorname{LKD}(a, b)=b+\operatorname{LKD}(b, c)=c+\operatorname{LKD}(c, a
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1359,6 +1461,9 @@ Vai iespējams, ka: **(A)** $n=2024$; **(B)** $n=2025$?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1416,6 +1521,9 @@ Pierādīt, ka $DH$ ir leṇka $EDF$ bisektrise!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1447,6 +1555,9 @@ Pierādīt, ka $\frac{x^{2}+y^{2}}{x^{2}-y^{2}}+\frac{x^{2}-y^{2}}{x^{2}+y^{2}}>
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1493,6 +1604,9 @@ $BD=1, DE=3$. Aprēķināt $EC$ garumu!
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1533,6 +1647,9 @@ ja sākumā kastē ir: **(A)** $20$; **(B)** $2024$ konfektes?
 * _questionType:B: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1570,6 +1687,9 @@ Atrast visus pirmskaitlu pārus $(p;q)$, kuriem izpildās vienādība $p^{q}=q^{
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

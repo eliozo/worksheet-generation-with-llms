@@ -10,6 +10,9 @@ Kāds ir īsākais laiks, pēc kura visi būri var būt iecelti furgonos? Katrā
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -33,6 +36,9 @@ Kādu mazāko skaitu mazo trijstūrīšu var nokrāsot melnus tā, lai katram ma
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -57,6 +63,9 @@ Atrodi kaut vienu interesantu četrciparu skaitli.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -82,6 +91,9 @@ Vai var panākt, lai katrās divās rūtiņās ar kopīgu malu ierakstīto skait
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -112,6 +124,9 @@ Pa apli ar seju pret centru stāv vairāki zēni un vairākas meitenes. Daži b�
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -138,6 +153,9 @@ Naturāls skaitlis $A$ ir lielāks par naturālu skaitli $B$. Jānis pierakstīj
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -159,6 +177,9 @@ Pierādīt: sešciparu skaitlis dalās ar $13$ tādā un tikai tādā gadījumā
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -178,6 +199,9 @@ Atrodi desmit pēc kārtas ņemtus naturālus skaitļus, kuru summas ciparu summ
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -211,6 +235,9 @@ No virsotnes $A$ jāaiziet uz virsotni $B$, ejot tikai pa rūtiņu malām un nev
 * _questionType:C: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -240,6 +267,9 @@ Katram bērnam uzdeva divus jautājumus “Kas stāv Tev pa labi?” un “Kas s
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -263,6 +293,9 @@ Divdesmit rūķīši dalīja saldējumu. Pirmais paņēma $\frac{1}{20}$ visa sa
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -282,6 +315,9 @@ Zināms, ka $a$ un $b$ ir divciparu naturāli skaitļi, kas viens no otra iegūt
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -306,6 +342,9 @@ Plaknē uzzīmēti trīs leņķi, kuru kopīgā daļa ir daudzstūris.
 * _questionType:B: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -336,6 +375,9 @@ Kvadrāts sastāv no $3\cdot 3$ rūtiņām. Rūtiņās jāieraksta naturāli ska
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -366,6 +408,9 @@ Naturālu skaitli sauc par interesantu, ja tā pirmais cipars izsaka nuļļu ska
 * _questionType:B: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -396,6 +441,9 @@ $$
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -421,6 +469,9 @@ Dots, ka $\angle A=\angle B$ (skat. 3. zīm.); abu leņķu malas pieskaras riņ�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -444,6 +495,9 @@ Katra trijstūra perimetrs ir no $A$ resp. $B$ vilkto pieskaru garumu summa (ska
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -476,6 +530,9 @@ Taisnstūris sastāv no $3 \times 4$ rūtiņām. Rūtiņās ierakstīti naturāl
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -506,6 +563,9 @@ No viena punkta uz apļveida šosejas vienlaicīgi startē $3$ automašīnas: $A
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -533,6 +593,9 @@ ja $a$ un $b$ - pozitīvi skaitļi.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -555,6 +618,9 @@ Pēc pārveidojumiem iegūst $(a+b)(x+a)(x+b)=0$ vai arī atbilstošu kvadrātvi
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -580,6 +646,9 @@ Riņķī ievilktu četrstūri ar diagonāli sadala divos trijstūros. Cik no ši
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -613,6 +682,9 @@ Naturālu skaitli sauc par **skaistu**, ja to var izsacīt gan kā triju, gan k�
 * _questionType:C: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -641,6 +713,9 @@ Pierādiet, ka visi rūķīši Smaragda pilsētā ir kautrīgi.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -660,6 +735,9 @@ Dots, ka $x \cdot y^3+1=x+y^3$. Pierādīt, ka $y \cdot x^3+1=y+x^3$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -679,6 +757,9 @@ Riņķī ievilkts piecstūris ar diagonālēm sadalīts trijos trijstūros. Pier
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -706,6 +787,9 @@ Pierādīt, ka no katriem pēc kārtas ņemtiem naturāliem skaitļiem var izvē
 * _questionType:C: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -737,6 +821,9 @@ Izliekta četrstūra $ABCD$ malu $AB$ un $CD$ viduspunkti ir attiecīgi $M$ un $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -762,6 +849,9 @@ Izdomājiet, kā Sprīdītis iespējami mazā dienu skaitā var par katru lutaus
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -786,6 +876,9 @@ $$(A+C)(B+D)<(A+D)(B+C)$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -805,6 +898,9 @@ Funkcijas $y=x^2+px+q$ grafiks krusto koordinātu asis trīs dažādos punktos. 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -826,6 +922,9 @@ Pierādīt, ka nogriežņi $SM$ un $SN$ ir vienādi un perpendikulāri savā sta
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -847,6 +946,9 @@ Atrast mazāko pozitīvo vērtību, ko var pieņemt izteiksme $56^x-5^y$, ja $x$
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -868,6 +970,9 @@ Atverot iekavas vienādībā $56^x=(4+1)^y+1$, redzam, ka labā puse dod atlikum
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -897,6 +1002,9 @@ Vai eksistē tādi skaitļi $x$ un $y$, ka vienlaicīgi pastāv vienādības $\o
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -919,6 +1027,9 @@ $$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -942,6 +1053,9 @@ Izliektā četrstūrī $ABCD$ virsotnes savienotas ar patvaļīgiem malu iekšē
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -967,6 +1081,9 @@ izpildās visām $x$ vērtībām.
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -1004,6 +1121,9 @@ Kādā pilsētā dzīvo $3n$ iedzīvotāji, $n$ - naturāls skaitlis. Katriem di
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

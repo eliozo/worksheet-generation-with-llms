@@ -10,6 +10,9 @@ $$|a|+|b|<6\ ?$$
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -39,6 +42,9 @@ $1.$ zīm.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -62,6 +68,9 @@ Vai var atrast tādus trīs naturālus skaitļus $a$, $b$ un $c$, ka $(a+b)(b+c)
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -83,6 +92,9 @@ Dotas $8$ pēc ārējā izskata vienādas monētas. No tām $7$ ir ar vienādu m
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -105,6 +117,9 @@ Konferencē piedalījās $17$ zinātnieki. Katrs no viņiem konstatēja, ka konf
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -124,6 +139,9 @@ Vai naturālos skaitļus no $1$ līdz $25$ ieskaitot var izrakstīt rindā katru
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -148,6 +166,9 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat. 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -176,6 +197,9 @@ Par kurām funkcijām var noteikti pateikt, kurš no dotajiem ir tās grafiks?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -203,6 +227,9 @@ Ar $\overline{xyz}$ apzīmēsim trīsciparu skaitli ar cipariem $x$ (simti), $y$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -233,6 +260,9 @@ Pierādīt: vai nu ir divas kaudzītes, kurās ir vienāds sērkociņu skaits, v
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -255,6 +285,9 @@ $$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -289,6 +322,9 @@ Pārējās daļas saīsinās.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -314,6 +350,9 @@ Dots, ka $a$ un $b$ ir naturāli skaitļi un $a+b=210$. Pierādīt, ka $ab$ neda
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -337,6 +376,9 @@ Dots, ka $x$ un $y$ – naturāli skaitļi un $x+y$ ir nepāra skaitlis. Zināms
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -361,6 +403,9 @@ b) $n=100$?
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -382,6 +427,9 @@ Atrisināt vienādojumu $x^2+y^2+4x-6y+13=0$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -413,6 +461,9 @@ Tātad $x+2=0$ un $y-3=0$ jeb $x=-2$ un $y=3$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -438,6 +489,9 @@ Kāda ir lielākā iespējamā ciparu summa septiņciparu naturālam skaitlim, k
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -472,6 +526,9 @@ Nekādas divas komisijas nesastāv no vieniem un tiem pašiem cilvēkiem. Komisi
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -498,6 +555,9 @@ Ja kaut kāds skaitlis $x$ jau ir uz tāfeles, tad ar kārtējo gājienu drīkst
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -520,6 +580,9 @@ Atrisināt vienādojumu $x^2+5y^2+2xy+4y+1=0$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -558,6 +621,9 @@ b) Vai var 6.zīm. parādītās tabulas rūtiņās ierakstīt naturālus skaitļ
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -584,6 +650,9 @@ Pierādīt, ka punkti, kas ir simetriski trijstūra augstumu krustpunktam attiec
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -607,6 +676,9 @@ Kvadrāts sastāv no $4 \cdot 4$ vienādām kvadrātiskām rūtiņām. Katrā r�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -645,6 +717,9 @@ b) vai $5n+3$ var būt pirmskaitlis?
 * _questionType: QTY_ConstructExample,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -670,6 +745,9 @@ $$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -705,6 +783,9 @@ Trijstūrī $ABC$ visas malas dažāda garuma un $\angle B = 60^{\circ}$. Uz sta
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -728,6 +809,9 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $6^n - 1$ dalās ar $4^n - 1$?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -753,6 +837,9 @@ b) $x^2 + x$ un $x^2 - 2$?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -783,6 +870,9 @@ Cik dažādi skolēnu izvietojumi iespējami pēc pārkārtošanās?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 

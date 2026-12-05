@@ -9,6 +9,9 @@ Jānis no grāmatas bija izlasījis $50$ lappuses, kad šo pašu grāmatu sāka 
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -34,6 +37,9 @@ Kvadrātisku rūtiņu režģī dažas virsotnes atzīmētas (sk. $20.$ zīm.). C
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -53,6 +59,9 @@ Vai eksistē $6$ pēc kārtas ņemti naturāli skaitļi, no kuriem nevienam cipa
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -74,6 +83,9 @@ Kvadrāts sadalīts $8 \times 8$ kvadrātiskās rūtiņās. Labajā augšējā r
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -103,6 +115,9 @@ Pierādīt, ka šie strādnieki var vienlaicīgi strādāt katrs ar savu instrum
 * _questionType: QTY_FindValue,QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -122,6 +137,9 @@ Grāmatnīcā $A$ ir par $10\%$ vairāk grāmatu nekā grāmatnīcā $B$. Grāma
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -145,6 +163,9 @@ Plaknē atzīmēja punktus $A(-1;\ 4)$, $B(1;\ 2)$ un $C(-3;\ -6)$. Pēc tam koo
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -164,6 +185,9 @@ Uz tāfeles uzrakstīti $1983$ skaitļi "$-1$" un $1984$ skaitļi "$+1$". Atļau
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -183,6 +207,9 @@ Kvadrāts sadalīts $5 \times 5$ rūtiņās. Kādu lielāko rūtiņu daudzumu va
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -206,6 +233,9 @@ Var iekrāsot $15$ rūtiņas tā kā parādīts 11.2. zīmējumā.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -225,6 +255,9 @@ Atrast visas tās veselās $k$ vērtības, pie kurām $(k-2)(k+4)$ ir pirmskaitl
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -244,6 +277,9 @@ Punkts $B$ atrodas trijstūra $ADC$ iekšpusē. Pierādīt, ka leņķis $ABC$ li
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -272,6 +308,9 @@ Dota kartīte, uz kuras uzrakstīts skaitlis $2$, un divi automāti $A$ un $B$. 
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -295,6 +334,9 @@ Bērnudārza grupā ir $12$ bērni. Kāds ir lielākais iespējamais dienu skait
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -316,6 +358,9 @@ Plaknē doti $4000$ punkti. Nekādi trīs no tiem neatrodas uz vienas taisnes. P
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -335,6 +380,9 @@ Dots, ka $n$ un $n^2+9$ ir pirmskaitļi. Atrast visas iespējamās $n$ vērtība
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -356,6 +404,9 @@ $$1+\frac{1}{2+\frac{1}{3+\frac{1}{4+x}}}=\frac{53}{37}$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -375,6 +426,9 @@ Doti $8$ nogriežņi. Neviens no tiem nav īsāks par $1$ cm un neviens nav gar�
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -398,6 +452,9 @@ Regulārs $12$-stūris sagriezts paralelogramos. Pierādiet, ka vismaz $3$ no š
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -422,6 +479,9 @@ Dotas vairākas pēc ārējā izskata vienādas monētas, kuru masas visas ir da
 * _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -443,6 +503,9 @@ Dots, ka $x+y=a+b$ un $xy=ab$. Pierādīt, ka vai nu $x=a$ un $y=b$, vai arī $x
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -464,6 +527,9 @@ Kvadrāts sastāv no $16\times 16$ rūtiņām. Viena no tām nokrāsota melna. P
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -489,6 +555,9 @@ Pierādīt, ka izliekta sešstūra $ABCDEF$ perimetrs ir lielāks par $\frac{2}{
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -508,6 +577,9 @@ Pulksteņa ciparnīca tās centrā piestiprināta pie tāfeles un var pagrieztie
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -527,6 +599,9 @@ Riņķī, kura rādiuss ir $r$, ievilkts daudzstūris ar laukumu $S$; riņķa ce
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -546,6 +621,9 @@ Apskatām divas skaitļu virknes $(a_n)$ un $(b_n)$. Dots, ka $\lim_{n \to \inft
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -572,6 +650,9 @@ Figūra atrodas plaknē. Tās ortogonālā projekcija uz katru taisni šajā pla
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -598,6 +679,9 @@ No trīsciparu naturāla skaitļa atņem tā ciparu kubu summu.
 * _questionType:B: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -627,6 +711,9 @@ Aplūkojam nevienādību $|x^2+px+q|\leq 2$, kur $p$ un $q$ ir konstantes. Pier�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -658,6 +745,9 @@ Plauktā novietoti $30$ sējumu kopotie raksti numuru pieaugšanas kārtībā. A
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -677,6 +767,9 @@ Vai var gadīties, ka trīsplakņu kaktā triju virsotnes leņķu summa vienāda
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -696,6 +789,9 @@ Pierādīt, ka starp skaitļiem $6n+3$, kur $n$ - naturāls skaitlis, ir bezgal�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -726,6 +822,9 @@ Pierādīt, ka
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -755,6 +854,9 @@ Valsts teritorijai ir kvadrāta forma, kvadrāta malas garums $1000$ km. Valstī
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -780,6 +882,9 @@ Plaknē dotas $6$ taisnes. Apskatām visus regulāros trijstūrus, kuru malas at
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -801,6 +906,9 @@ Pierādīt nevienādību $\sin^6 x+\cos^6 x \geq \sin^8 x+\cos^8 x$. Kad pastāv
 * _questionType: QTY_ProveUniversal,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -826,6 +934,9 @@ Regulāra trijstūra $ABC$ iekšpusē ņemts punkts $O$. Taisne $AO$ krusto $BC$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -847,6 +958,9 @@ Uz $50$ kartītēm uzrakstīti dažādi skaitļi, uz katras kartītes viens skai
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -866,6 +980,9 @@ Trijstūra piramīdas $ABCD$ skaldnē $BCD$ ņemts punkts $A_1$, skaldnē $ACD$ 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -892,6 +1009,9 @@ Vai eksistē tāds naturāls skaitlis $n$, ka $2^n$ beidzas ar cipariem
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

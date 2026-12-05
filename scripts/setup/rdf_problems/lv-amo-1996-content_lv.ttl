@@ -2,10 +2,14 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.AMO.1996.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -24,10 +28,13 @@ eliozo:LV.AMO.1996.10.1 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1996.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -46,10 +53,13 @@ eliozo:LV.AMO.1996.10.2 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1996.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -68,10 +78,13 @@ eliozo:LV.AMO.1996.10.3 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1996.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -93,10 +106,13 @@ Pierādīt, ka visu virkņu minimālo elementu summa ir $1^4+2^4+\\ldots+n^4$.""
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1996.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -118,10 +134,13 @@ Aprēķināt summu $\\frac{1}{a(1)}+\\frac{1}{a(2)}+\\cdots+\\frac{1}{a(1996)}$.
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1996.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -140,10 +159,13 @@ eliozo:LV.AMO.1996.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1996.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -162,10 +184,13 @@ eliozo:LV.AMO.1996.11.2 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1996.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -184,10 +209,13 @@ eliozo:LV.AMO.1996.11.3 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1996.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -206,10 +234,13 @@ eliozo:LV.AMO.1996.11.4 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1996.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -228,10 +259,13 @@ eliozo:LV.AMO.1996.11.5 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1996.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -250,10 +284,13 @@ eliozo:LV.AMO.1996.12.1 a eliozo:Problem ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1996.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -272,10 +309,13 @@ eliozo:LV.AMO.1996.12.2 a eliozo:Problem ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1996.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -299,10 +339,13 @@ eliozo:LV.AMO.1996.12.3 a eliozo:Problem ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1996.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -324,10 +367,13 @@ Pierādīt, ka $\\angle BAC \\geq 45^{\\circ}$."""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1996.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -346,10 +392,13 @@ eliozo:LV.AMO.1996.12.5 a eliozo:Problem ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1996.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -376,10 +425,14 @@ eliozo:LV.AMO.1996.5.1 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1996.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -401,10 +454,13 @@ eliozo:LV.AMO.1996.5.2 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1996.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -423,10 +479,13 @@ eliozo:LV.AMO.1996.5.3 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1996.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -448,10 +507,13 @@ Pierādīt, ka no katra stāva var nokļūt uz katru citu."""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1996.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -470,10 +532,14 @@ eliozo:LV.AMO.1996.5.5 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1996.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -492,10 +558,14 @@ eliozo:LV.AMO.1996.6.1 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1996.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -514,10 +584,13 @@ eliozo:LV.AMO.1996.6.2 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1996.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -536,10 +609,14 @@ eliozo:LV.AMO.1996.6.3 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1996.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -558,10 +635,13 @@ eliozo:LV.AMO.1996.6.4 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1996.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -588,10 +668,14 @@ eliozo:LV.AMO.1996.6.5 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1996.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -618,10 +702,13 @@ eliozo:LV.AMO.1996.7.1 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1996.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -640,10 +727,13 @@ eliozo:LV.AMO.1996.7.2 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1996.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideWinner" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -670,10 +760,14 @@ eliozo:LV.AMO.1996.7.3 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1996.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -692,10 +786,13 @@ eliozo:LV.AMO.1996.7.4 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1996.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -717,10 +814,13 @@ Vai, daudzkārt atkārtojot šādus gājienus, var panākt, lai uz tāfeles vien
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1996.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -739,10 +839,13 @@ eliozo:LV.AMO.1996.8.1 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1996.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -761,10 +864,13 @@ eliozo:LV.AMO.1996.8.2 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1996.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -783,10 +889,13 @@ eliozo:LV.AMO.1996.8.3 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1996.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructProcedure" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -805,10 +914,13 @@ eliozo:LV.AMO.1996.8.4 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1996.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -830,10 +942,13 @@ eliozo:LV.AMO.1996.8.5 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1996.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -852,10 +967,13 @@ eliozo:LV.AMO.1996.9.1 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1996.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -874,10 +992,14 @@ eliozo:LV.AMO.1996.9.2 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1996.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -896,10 +1018,13 @@ eliozo:LV.AMO.1996.9.3 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1996.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -918,10 +1043,13 @@ eliozo:LV.AMO.1996.9.4 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1996.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1996" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;

@@ -14,6 +14,9 @@ Aritmētiskajā progresijā $a_p=q^2$, $a_q=p^2$, $p$, $q$ -- dotie naturālie s
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -40,6 +43,9 @@ Krava iesaiņota vairākās kastēs. Tās svars kopā ar taru ir $13{,}5$ t. Kat
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -59,6 +65,9 @@ Trijstūrī $ABC$ dotas malas $AC=b$, $AB=c$ un zināms, ka $\angle A=2\angle B$
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -78,6 +87,9 @@ Atrast un attēlot koordinātu plaknē visu to punktu kopu, kuru koordinātas ap
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -105,6 +117,9 @@ Pierādīt, ka punkti, kuros nogriežņu $AP$, $BP$, $CP$ pagarinājumi aiz punk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -131,6 +146,9 @@ Jānītim jārisina vienādojums, kuram labajā pusē ir sešu ciparu skaitlis. 
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -150,6 +168,9 @@ No daļas $\frac{a}{b}$ atļauts iegūt jebkuru no trim daļām $\frac{a+b}{b}$,
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -182,6 +203,9 @@ $$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -203,6 +227,9 @@ Izliekta četrstūra nogriežņu garumu summa, kuri savieno četrstūra pretējo
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -238,6 +265,9 @@ Plaknē doti pieci punkti, no kuriem nekādi trīs neatrodas uz vienas taisnes. 
 * _questionType: QTY_ProveUniversal,QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -261,6 +291,9 @@ Aprēķināt izteiksmes $2^{\sqrt{\log_2 3}}-3^{\sqrt{\log_3 2}}$ skaitlisko vē
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -290,6 +323,9 @@ Dota kaste ar pūdercukuru, svari un $1\text{ g}$ atsvars. Kā ar vismazāko sv�
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -311,6 +347,9 @@ No daļu pāra $\left(\frac{a}{b},\frac{c}{d}\right)$ ir iespējams iegūt jebku
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -344,6 +383,9 @@ Vienādsānu trijstūra pamata leņķis ir $2\alpha$. Caur sānu malas viduspunk
 * _questionType: QTY_FindValue,QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -371,6 +413,9 @@ Vai kubu ar izmēriem $6\cdot6\cdot6$ var uzbūvēt no $27$ ķieģeļiem, kuriem
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -400,6 +445,9 @@ Plaknē dotas divas vienādas riņķa līnijas ar rādiusu $R$, kas savstarpēji
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -423,6 +471,9 @@ Taisnstūra paralēlskaldnī $ABCDA_1B_1C_1D_1$ ir zināms, ka $AB=a$, $AD=b$, $
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -442,6 +493,9 @@ Atrast visus naturālos skaitļus $n$, kuriem skaitļa $2^n$ ciparu summa ir $5$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -469,6 +523,9 @@ ir lielāka par $-1$ visām $t$ vērtībām? Attēlot koordinātu plaknē atbils
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -488,6 +545,9 @@ Pierādīt nevienādību $2^{\sin x}+2^{\cos x}\ge 2^{1-\frac{1}{\sqrt{2}}}$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -517,6 +577,9 @@ Punkti $A$ un $B$ atrodas uz vienas upes. Plosts aizpeld no $A$ uz $B$ $24$ stun
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -582,6 +645,9 @@ Trijstūra $ABC$ malu garumi ir $a$, $b$, $c$. Tā iekšpusē ņemts punkts $P$ 
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -612,6 +678,9 @@ Dots, ka $n$ -- naturāls skaitlis. Pierādīt, ka $3n+2$ un $7n+5$ ir savstarp�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -631,6 +700,9 @@ Plaknē novilktas četras taisnes, starp kurām nekādas divas taisnes nav paral
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -654,6 +726,9 @@ Dotas deviņas monētas, astoņas no tām vienāda svara, bet devītā -- smagā
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -679,6 +754,9 @@ No daļu pāra $\left(\frac{a}{b}, \frac{c}{d}\right)$ ir iespējams iegūt jebk
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -702,6 +780,9 @@ Dots izliekts piecstūris. Tā diagonāles nošķeļ no piecstūra trijstūrus, 
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -745,6 +826,9 @@ Pierādīt, ka vienādojumam $x^2-6y^2=1$ ir bezgalīgi daudz atrisinājumu natu
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -764,6 +848,9 @@ Doti $20$ punkti, no kuriem nekādi $3$ punkti neatrodas uz vienas taisnes. Daž
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -790,6 +877,9 @@ Naturālie skaitļi no $1$ līdz $65$ kaut kādā kārtībā uzrakstīti rindā.
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -829,6 +919,9 @@ Volejbola turnīrā piedalījās $14$ komandas. Katra ar katru spēlēja vienu r
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -850,6 +943,9 @@ Aprēķināt $f\left(\frac{1}{m}\right)+f\left(\frac{2}{m}\right)+\cdots+f\left(
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -883,6 +979,9 @@ Kubs, kura šķautnes garums ir $a$, rotē ap savu diagonāli. Aprēķināt rot�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -902,6 +1001,9 @@ Dots lineāls, kuram ir tikai viena taisna mala un tās garums nepārsniedz $1$ 
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -921,6 +1023,9 @@ Pierādīt, ka eksistē tikai galīgs skaits tādu naturālu skaitļu $n$, ka sk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

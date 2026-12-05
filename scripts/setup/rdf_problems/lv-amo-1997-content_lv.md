@@ -9,6 +9,9 @@ Andris paziņo: "Aizvakar man bija $11$ gadi, bet nākošgad man paliks $14$ gad
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -28,6 +31,9 @@ Rindā aug $16$ ābeles. Katrās divās blakus augošās ābelēs ābolu daudzum
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -47,6 +53,9 @@ Cik ir tādu naturālu skaitļu no $1$ līdz $1997$, kam ciparu summa dalās ar 
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -70,6 +79,9 @@ Pierādīt, ka no katra stāva var nokļūt uz katru citu, nepieciešamības gad
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -82,11 +94,9 @@ $1 = 3 + 3 - 5$; $(-1) = 3 + 3 + 3 - 5 - 5$. Tātad var pārvietoties par $1$ st
 
 Kādā salā dzīvo $100$ cilvēku. Daži no viņiem vienmēr runā patiesību, citi vienmēr melo. Katram mājās paslēpts zelta, sudraba vai vara naudas pods (tieši viens!). Katram cilvēkam uzdeva $3$ jautājumus:
 
-**(A)** vai Tev mājās ir zelta nauda?
-
-**(B)** vai Tev mājās ir sudraba nauda?
-
-**(C)** vai Tev mājās ir vara nauda?
+a. Vai Tev mājās ir zelta nauda?  
+b. Vai Tev mājās ir sudraba nauda?  
+c. Vai Tev mājās ir vara nauda?
 
 Uz pirmo jautājumu "jā" atbildēja $70$, uz otro - $60$, uz trešo - $50$ salinieku. Cik salā meļu?
 
@@ -94,6 +104,9 @@ Uz pirmo jautājumu "jā" atbildēja $70$, uz otro - $60$, uz trešo - $50$ sali
 
 * questionType:
 * domain:
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -113,6 +126,9 @@ Tabula sastāv no $4 \times 4$ rūtiņām. Vai var katrā rūtiņā ierakstīt v
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -138,6 +154,9 @@ Dotas $10$ kartiņas; uz tām uzrakstīts pa vienam ciparam (visi cipari dažād
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -163,6 +182,9 @@ Rindā izrakstīti naturāli skaitļi no $1$ līdz $100$ ieskaitot, katrs tieši
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -184,6 +206,9 @@ Kādam mazākajam daudzumam rīmu jāķeras pie ēšanas, lai, ēdot vienlaicīg
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -205,6 +230,9 @@ Vai šaha zirdziņš var pa šaha galdiņu veikt noslēgtu ceļu (t.i., tādu, k
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -229,6 +257,9 @@ Izsacīt reizinājumu $2^{197} \cdot 8^{97}$ kā
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -248,6 +279,9 @@ Daudzstūri ar vienu taisnu griezienu sagrieza divās daļās - piecstūrī un s
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -275,6 +309,9 @@ Centieties atrast $3$ dažādus veidus, kā to izdarīt.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -298,6 +335,9 @@ Trijstūrī viena mala trīs reizes īsāka par abu pārējo malu garumu summu. 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -322,6 +362,9 @@ Karnevāla zālē karājas $6$ spuldzes. Izņemot vienu spuldžu pāri, kas nav 
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -345,6 +388,9 @@ Dots, ka $a+b+c=0$ un $a \neq 0$. Pierādīt, ka vienādojumam $ax^2+bx+c=0$ ir 
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -364,6 +410,9 @@ Nezinītim ir $15$ pēc ārējā izskata vienādas lodītes; uz tām uzrakstīts
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -389,6 +438,9 @@ Trīs riņķa līnijas pa pāriem ārēji pieskaras $3$ dažādos punktos $A$, $
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -416,6 +468,9 @@ Atrast kaut vienu naturālu skaitli, kas dalās ar $13$, kura ciparu summa ir $1
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -437,6 +492,9 @@ Kvadrāts sastāv no $8 \times 8$ rūtiņām. No tā izgrieztas četras stūra r
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -460,6 +518,9 @@ Atrast sešus dažādus naturālus skaitļus, kuru reizinājums ir $1152$. Pieti
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -479,6 +540,9 @@ Pierādīt: neatkarīgi no tā, kādi ir skaitļi $a$ un $b$, vienādojumam $x^2
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -500,6 +564,9 @@ Uz tāfeles uzrakstīti $50$ dažādi naturāli skaitļi, kas nepārsniedz $100$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -523,6 +590,9 @@ Punkts $M$ ir paralelograma $ABCD$ malas $AD$ viduspunkts. Punkts $K$ ir tā per
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -544,6 +614,9 @@ Kādām naturālām $n$ vērtībām vienādmalu trijstūri ar malas garumu $n$ v
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -565,6 +638,9 @@ $$\begin{cases}x+y=1,\\ \frac{1}{x}+\frac{1}{y}=1997.\end{cases}$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -584,6 +660,9 @@ Uz šaurleņķu trijstūra $ABC$ malām kā pamatiem ārpus $ABC$ konstruēti re
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -605,6 +684,9 @@ $$x^4+y^4+\frac{2}{x^2y^2}\geq 4.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -629,6 +711,9 @@ $$x^4+y^4+\frac{2}{x^2y^2}\geq 2\sqrt{x^4y^4}+\frac{2}{x^2y^2}=2\left(x^2y^2+\fr
 * _questionType:B: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -650,6 +735,9 @@ Spēlētāji $A$ un $B$ spēlē sekojošu spēli. Vispirms $A$ nokrāso vienu pl
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -671,6 +759,9 @@ Cik pavisam ir šādu skaitļu?
 * _questionType: QTY_ConstructExample,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -697,6 +788,9 @@ Apskatām vienādojumu $x^2-y=\sqrt{x-y}-\frac{1}{2}$.
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -725,6 +819,9 @@ Kāds kvadrāts sagriezts taisnleņķa trijstūros, katram no kuriem katešu gar
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -746,6 +843,9 @@ Dots, ka $ABC$ ir šaurleņķa trijstūris un $\angle BAC=60^{\circ}$. Novelkam 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -765,6 +865,9 @@ Katrā no diviem šaha turnīriem piedalās vieni un tie paši $2n$ šahisti; ka
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -784,6 +887,9 @@ Dots, ka $\sin x=\sin y$ un $\cos x\neq 0$. Pierādīt, ka $|\operatorname{tg} x
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -803,6 +909,9 @@ Vai eksistē tādi pirmskaitļi $x$, $y$ un $z$, ka $x^2+y^2=z^2$?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -822,6 +931,9 @@ Vai var četras no kuba virsotnēm nokrāsot baltas, bet atlikušās četras - m
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -843,6 +955,9 @@ Pierādīt, ka trijstūra $ABC$ laukums ir puse no sešstūra $AXBYCZ$ laukuma.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -862,6 +977,9 @@ Ballē ieradušies $n$ zēni un $n+1$ meitene. Kādām $n$ vērtībām iespējam
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.VOL.2004.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -30,10 +33,13 @@ $1$.</p>
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2004.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -60,6 +66,8 @@ punktā $E$.</p>
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2004.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -87,10 +95,13 @@ Kāds vislielākais pirmskaitlis var būt uzrakstīts uz tāfeles?"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2004.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -116,10 +127,13 @@ virsotnes, pie tam šī trijstūra katetes paralēlas kvadrāta malām?</p>"""@l
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2004.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -155,10 +169,13 @@ svaru kausa kaut kas tiek mainīts, tā jau skaitās cita svēršana)</p>"""@lv 
         eliozo:WeighingToFindAuthenticObject .
 
 eliozo:LV.VOL.2004.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -181,6 +198,8 @@ $$(x+y)(1+xy) \\geq 4xy$$"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2004.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -207,10 +226,13 @@ kvadrāts?</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2004.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -233,10 +255,13 @@ un $CF$ - augstumi. Pierādīt, ka $OA \\perp EF$.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2004.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -272,6 +297,8 @@ ir tieši viens atrisinājums reālos skaitļos $(x,\\ y,\\ z)$?</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2004.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -306,10 +333,13 @@ un tās abas uzlikt uz kāda cita škīvja. Citas darbības nav atļautas.</p>
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2004.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -341,10 +371,13 @@ tikai no hordas $AB$ garuma, bet ne no tās novietojuma.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2004.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -376,10 +409,13 @@ iedomāto skaitli ar $3$ jautājumiem, ja</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2004.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -401,10 +437,14 @@ mazākais iespējamais $M$ virsotņu skaits?</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2004.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Comb" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -431,6 +471,8 @@ ir lielākā iespējamā $n$ vērtība?</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2004.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -464,10 +506,13 @@ skaitļa kubs.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2004.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -490,10 +535,13 @@ Pierādīt, ka $\\frac{1}{a+c}+\\frac{1}{b+c}=\\frac{2}{a+b}$"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2004.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -518,6 +566,8 @@ atrodas uz $\\sphericalangle ASC$ bisektrises.</p>
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2004.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -549,10 +599,13 @@ uzrakstīto skaitļu summa nedalītos ar $6$.</p>
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2004.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -585,10 +638,13 @@ atrodas vienā horizontālē vai vienā vertikālē un starp tiem nav citu torņ
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2004.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.2004" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;

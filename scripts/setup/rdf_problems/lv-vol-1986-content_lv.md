@@ -9,6 +9,9 @@ Dots ka $A$ un $B$ ir divi naturāli trīsciparu skaitļi. To summa $A+B$ dalās
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -34,6 +37,9 @@ Tā kā $999$ dalās ar $37$ un $A+B$ arī dalās ar $37$, tad $\overline{AB}$ d
 * _questionType:B: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -70,6 +76,9 @@ Dots, ka $(x+y)^2=(x+1)(y-1)$. Atrast $x$ un $y$. (Jāatrod visas iespējas un j
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -95,6 +104,9 @@ Pierādīt, ka katru izliektu daudzstūri var sagriezt tādos četrstūros, ap k
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -120,6 +132,9 @@ Figūra $A$ uzzīmēta uz rūtiņu lapas, un tās kontūra iet pa rūtiņu līni
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -148,6 +163,9 @@ Uz kvadrāta malām un diagonālēm jāizvēlas virzieni, pārvēršot tās par 
 * _questionType:B: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -174,6 +192,9 @@ $$x_1=1,\quad x_2=2,\quad x_{n+2}=\frac{1}{2}(x_{n+1}+x_n),\ \text{ja } n\geq 1.
 * _questionType:B: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -209,6 +230,9 @@ Dota trijstūra piramīda $ABCD$ un punkti $P$, $Q$, $R$ un $S$, kas ir attiecī
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -232,6 +256,9 @@ Pierādīt, ka $f(x)$ nevar būt nepārtraukta visos skaitļu ass punktos.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -255,6 +282,9 @@ Cik rokasspiedienu izdarīja Smaragda pilsētas premjerministrs?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -288,6 +318,9 @@ $$\frac{\sin x}{\sin 2x}=\frac{\cos x}{\cos 2x}.$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -311,6 +344,9 @@ Trijstūra piramīdas visu šķautņu garumi ir $1$. Piramīda tiek šķelta ar 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -336,6 +372,9 @@ Dots trijstūris $ABC$. Ap katras malas viduspunktu kā centru konstruēta riņ�
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -372,6 +411,9 @@ Kādas ir tās parametra $a$ vērtības, ar kurām sistēmai eksistē atrisināj
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -410,6 +452,9 @@ Uz lapas rindā uzrakstīti naturāli skaitļi no $1$ līdz $1986$: $1\ 2\ 3\ \l
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -429,6 +474,9 @@ Trijstūra malu garumi ir $6$ cm, $8$ cm un $10$ cm. Pierādīt, ka eksistē tie
 * _questionType: QTY_ProveExistence,QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -452,6 +500,9 @@ $$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -481,6 +532,9 @@ Kuba šķautnes garums ir $1$. Vai tajā var ievietot divas tādas trijstūra pi
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -500,6 +554,9 @@ Funkcija $f(x)$ definēta veseliem $x$. Zināms, ka katriem diviem veseliem skai
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -541,6 +598,9 @@ $$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -562,6 +622,9 @@ Taisnstūris sastāv no $19\cdot 86$ rūtiņām. Divi spēlētāji pēc kārtas 
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -587,6 +650,9 @@ Riņķa līnijā ievilkts trijstūris $ABC$ un tā iekšpusē ņemts punkts $S$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -606,6 +672,9 @@ Kādiem pirmskaitļiem $p$ skaitlis $2^p+p^2$ arī ir pirmskaitlis?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -637,6 +706,9 @@ Izliekta četrstūra $ABCD$ laukums ir $L$. Tā iekšpusē atrodas punkts $O$. D
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -673,6 +745,9 @@ Galda tenisa turnīrā katrs dalībnieks spēlē ar katru citu tieši reizi. (Ne
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -716,6 +791,9 @@ Pierādīt, ka šajā virknē nav skaitļa $5$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -737,6 +815,9 @@ Grupā mācās $27$ studenti. Jānodibina vairākas komisijas tā, ka jebkuriem 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -766,6 +847,9 @@ Skaitļu virkni $x_1,x_2,x_3,\ldots$ definē šādi: $1<x_1<2$; $x_{n+1}=1+x_n-\
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -799,6 +883,9 @@ Trijstūru $A_1B_1C_1$ un $A_3B_3C_3$ malas ir attiecīgi paralēlas; apzīmēsi
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -844,6 +931,9 @@ Rūtiņu lapā rūtiņas malas garums ir $1$. Tajā uzzīmēts kvadrāts, kura m
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -877,6 +967,9 @@ Trijstūra piramīdas $ABCD$ šķautņu $AB$ un $CD$ viduspunkti ir attiecīgi $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -896,6 +989,9 @@ Dots, ka $p$ – pirmskaitlis. Pierādīt, ka $2^p+3^p$ nav naturāla skaitļa p
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -930,6 +1026,9 @@ Doti $7$ nenegatīvi skaitļi $a_1,a_2,a_3,a_4,a_5,a_6,a_7$, turklāt $a_1=a_7=0
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -970,6 +1069,9 @@ Kvadrāts sadalīts $2n\times 2n$ rūtiņās. Tā iekšpusē novietotas $2n$ pl�
 * _questionType:B: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -991,6 +1093,9 @@ Doti $19$ veseli skaitļi. Pierādīt, ka no tiem var izvēlēties tieši $10$ s
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

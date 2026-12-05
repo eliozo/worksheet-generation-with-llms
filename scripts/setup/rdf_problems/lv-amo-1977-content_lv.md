@@ -9,6 +9,9 @@ Atrisināt nevienādību $\frac{(7-x)(x+5)}{x-3}>0$.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -28,6 +31,9 @@ Uz papīra lapas uzzīmēts šaurleņķa trijstūris. Vienai no malām atzīmēt
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -47,6 +53,9 @@ Par kādu naturālu skaitli zināms tikai tas, ka tajā ir vairāk par vienu cip
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -70,6 +79,9 @@ Jānim pieder akmeņu kolekcija. Zināms, ka neviens akmens nesver vairāk par $
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -99,6 +111,9 @@ Vai var uzzīmēt tādu slēgtu lauztu līniju, kas katru savu posmu krusto tie�
 * _questionType:C: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -122,6 +137,9 @@ Skaitļi $x$, $y$, $z$ veido ģeometrisko progresiju. Skaitļi $z-1$, $y$, $x$ v
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -147,6 +165,9 @@ Plaknē dots punkts $P$ un taisne $k$. Atrast visu to taišņu $t$ kopu, kurām 
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -166,6 +187,9 @@ Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un l
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -191,6 +215,9 @@ Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -216,6 +243,9 @@ $$0\leq \left[1{,}5\left\{\frac{x-1}{3}\right\}\right]+2\left[\frac{x+1}{3}\righ
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -237,6 +267,9 @@ Cik ir tādu septiņciparu skaitļu, kas dalās ar $4$ un kuru decimālajā pier
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -249,18 +282,31 @@ Pavisam kopā ir $7 \cdot 8^4 \cdot 13$ šādi skaitļi.
 
 # <lo-sample/> LV.AMO.1977.9.2
 
-Skat. $4.8.$ uzd.
+Dots šaurs leņķis. Starp tā malām doti divi punkti. Izmantojot cirkuli un lineālu, konstruēt vienādsānu trijstūri, kura pamats atrodas uz vienas leņķa malas, virsotne pieder pie otras leņķa malas, bet katrs no diviem dotajiem punktiem pieder pie savas trijstūra sānu malas.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1977.8.3
+* _questionType: QTY_ConstructProcedure
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. $4.8.$ uzdevuma atrisinājumu.
+Dots leņķis $\angle KOL=\alpha$ un punkti $N$ un $M$. Konstruēsim punktu $N_1$, kas simetrisks punktam $N$ pret taisni $OK$; $CH\perp OB$. Tad
+
+$$\angle N_1CM=2\angle OCH=2(90^{\circ}-\alpha)=180^{\circ}-2\alpha,$$
+
+un punktu $C$ atrod kā riņķa līnijas loka (tie ir punkti, no kuriem dotais nogrieznis $MN_1$ redzams dotajā leņķī $180^{\circ}-2\alpha$) un taisnes $OK$ krustpunktu. Velkot taisnes $CN$ un $CM$, atrodam to krustpunktus $A$ un $B$ ar taisni $OL$. $ABC$ ir meklētais trijstūris.
+
+![](LV.AMO.1977.8.3A.png){ width=250px }
 
 
 # <lo-sample/> LV.AMO.1977.9.3
@@ -274,6 +320,9 @@ Divas riņķa līnijas pieskaras viena otrai ārēji, un abas iekšēji pieskara
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -297,6 +346,9 @@ atrisinājumi veido uz skaitļu ass nogriezni, kas nav īsāks par $1$?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -316,6 +368,9 @@ Atbilde: $a=1$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -337,6 +392,9 @@ Dotas trīs riņķa līnijas, kas visas krustojas vienā punktā $A$. Otrās un 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -358,6 +416,9 @@ Atrisināt rēbusu sistēmu (zīm.), ja zināms, ka vienādiem burtiem atbilst v
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -377,6 +438,9 @@ Vai funkcijas $f=\frac{\sin x}{1+\sqrt{2}\sin^2 x}$ un $g=\frac{\sin x}{1+\sin^2
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -387,18 +451,30 @@ Funkcija $f$ ir periodiska ar periodu $2\pi$; funkcija $g$ nav periodiska.
 
 # <lo-sample/> LV.AMO.1977.10.4
 
-Skat. 4.9. uzdevumu.
+Plakne nokrāsota $3$ dažādās krāsās tā, ka katrs punkts nokrāsots vienā un tikai vienā krāsā. Pierādīt, ka šajā plaknē var atrast tādu taisnleņķa trijstūri, kura visas virsotnes ir nokrāsotas vienā un tajā pašā krāsā.
 
 <small>
 
 * questionType:
 * domain:
+* sameAs: LV.AMO.1977.8.4
+* _questionType: QTY_ProveUniversal
+* _questionTypeSource: questionTypes2-v2/prompt-v1
+* _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
 ## Atrisinājums-1
 
-Skat. 4.9. uzd. atrisinājumu.
+Izvēlēsimies $3$ punktus $A$, $B$, $C$, kas atrodas uz vienas taisnes un nokrāsoti vienā (teiksim $1$.) krāsā un vilksim trīs taisnes, kas iet caur šiem punktiem perpendikulāri $AB$. Ja uz kādas no šīm taisnēm atrodas punkts $D$, kas nokrāsots $1$. krāsā, tad veidojas taisnleņķa trijstūris ar $1$. krāsas virsotnēm.
+
+Pretējā gadījumā uz šīm taisnēm ir tikai $2$. un $3$. krāsas punkti. Uz vienas no šīm taisnēm (skat. $4.3$. zīm.) izvēlēsimies punktus $M$ un $N$, kas nokrāsoti vienā (teiksim $2$.) krāsā. Caur šiem punktiem vilksim taisnes paralēli $AB$; tās krusto pārējās taisnes punktos $P$, $Q$, $R$ un $S$. Ja kāds no punktiem $P$, $Q$, $R$, $S$ ir nokrāsots $2$. krāsā, tad veidojas taisnleņķa trijstūris ar $2$. krāsas virsotnēm. Pretējā gadījumā $PQR$ ir taisnleņķa trijstūris ar $3$. krāsas virsotnēm.
+
+![](LV.AMO.1977.8.4A.png){ width=200px }
+
 
 
 # <lo-sample/> LV.AMO.1977.10.5
@@ -412,6 +488,9 @@ Kāda valsts izveidota okeānā uz $1977$ salām. No dažām salām uz dažām c
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -432,6 +511,9 @@ $$\begin{cases}\sin x+\sin y=1,\\ \cos x+\cos y=\sqrt{3}.\end{cases}$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -458,6 +540,9 @@ Dota rindiņa, kas sastāv no $12$ rūtiņām (2. zīm.). Divi spēlētāji pēc
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -477,6 +562,9 @@ Trijstūra piramīdā divas šķērsas šķautnes ir savstarpēji perpendikulār
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -496,6 +584,9 @@ Dota koka lode, cirkulis un lineāls. Kā konstruēt uz papīra nogriezni, kura 
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -519,6 +610,9 @@ Dots, ka $a$, $b$ un $c$ ir nenegatīvi skaitļi un $a+b+c=1$. Pierādīt, ka $a
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

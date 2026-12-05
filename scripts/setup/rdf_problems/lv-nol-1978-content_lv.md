@@ -9,6 +9,9 @@ Divu trijstūru laukumi ir $50\ \mathrm{cm}^2$ katrs. Pirmā trijstūra pamats i
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -61,6 +64,9 @@ Trīs skaitļi veido ģeometrisko progresiju. Ja otro skaitli palielina par divi
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -113,6 +119,9 @@ Divas riņķa līnijas, kuru rādiusu garumi ir $13\ \mathrm{cm}$ un $14\ \mathr
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -150,6 +159,9 @@ Dots, ka $a+b+c<0$ un vienādojumam $ax^2+bx+c=0$ nav sakņu. Noteikt $c$ zīmi.
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -179,6 +191,9 @@ Vai kvadrātisku papīra loksni ar izmēriem $3\times 3$ var salocīt tādā vei
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -204,6 +219,9 @@ Pierādīt šādu apgalvojumu: ja $n$ ir naturāls skaitlis, tad $n^3+(n+1)^3+(n
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -229,6 +247,9 @@ Pilsētā ielas iet ziemeļu – dienvidu un austrumu – rietumu virzienos. Cik
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -257,6 +278,9 @@ Skaitļu virkne $(x_n)$ definēta ar vispārīgā locekļa formulu $x_n=\frac{2n
 * _questionType:B: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -284,6 +308,9 @@ Trīs vienādas riņķa līnijas krustojas vienā punktā. Jebkuru divu riņķa 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -313,6 +340,9 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -332,6 +362,9 @@ Atrast četrciparu skaitli, kas dalās ar $7$ un ir izsakāms kā kāda naturāl
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -351,6 +384,9 @@ Pārveidot par reizinājumu izteiksmi $2+\cos \alpha+\sqrt{3}\sin \alpha$.
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -370,6 +406,9 @@ Kādam jābūt skaitlim $a$, lai taisne $y=4-x$ būtu parabolas $y=ax-x^2$ piesk
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -397,6 +436,9 @@ Doti skaitļi $a$, $b$, $c$, $d$, $e$, $f$, $g$, $h$. Pierādīt, ka vismaz vien
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -422,6 +464,9 @@ Dotas divas plaknes $P$ un $Q$, kas šķeļas pa taisni $t$. Plaknē $P$ doti pu
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -443,6 +488,9 @@ $$8\sin^6 x+3\cos 2x+2\cos 4x+1>0.$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -487,6 +535,9 @@ Dotas divas koncentriskas riņķa līnijas. Iekšējā riņķa līnijā ievilkts
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -527,6 +578,9 @@ Redzam, ka šis lielums nav atkarīgs no punkta $M$ izvietojuma uz lielās riņ�
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -556,6 +610,9 @@ ja $n$ – naturāls skaitlis.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -594,6 +651,9 @@ $A$ un $B$ spēlē šādu spēli. $B$ iedomājas $16$ dažādus skaitļus $x_1, 
 * _questionType:B: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 

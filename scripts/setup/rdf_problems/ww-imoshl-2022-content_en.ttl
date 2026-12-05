@@ -2,6 +2,9 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:WW.IMOSHL.2022.A1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-real-numbers,
         eliozo:TRM-sequence ;
@@ -33,6 +36,9 @@ for all positive integers $n$. Show that $a_{2022}\\leq 1$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
@@ -59,6 +65,9 @@ sum of $k$ other distinct elements of the set.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-function,
         eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
@@ -89,6 +98,9 @@ $y \\in \\mathbb{R}^+$ satisfying $$xf(y)+yf(x) \\leq 2$$</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
@@ -119,6 +131,9 @@ Prove that there exist integers $i$ and $j$ with $1 \\leqslant i&lt;j \\leqslant
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
@@ -148,6 +163,9 @@ $r^1,r^2,\\ldots,r^{\\frac{1}{2}n(n-1)}$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A6 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-function,
         eliozo:TRM-rational-numbers,
         eliozo:TRM-real-numbers ;
@@ -183,6 +201,9 @@ for every function $f\\in\\mathcal F$, there exists some $z\\in\\mathbb R$ satis
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A7 a eliozo:Problem ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
@@ -213,6 +234,9 @@ and $s(P(k))$ have the same parity?</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.A8 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-real-numbers,
         eliozo:TRM-sequence ;
@@ -250,6 +274,9 @@ for all positive integers $n$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -279,6 +306,9 @@ and $$\\left| \\sum_{i = 1}^{k} a_{t_i} \\right| \\ge C.$$</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
@@ -322,6 +352,10 @@ at some moment during the process, the leftmost $n$ coins will all be of the sam
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructProcedure",
+        "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-game,
         eliozo:TRM-square-Alg ;
     eliozo:country "WW" ;
@@ -369,6 +403,9 @@ no matter how the lumberjack plays.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
@@ -404,6 +441,9 @@ each child has exactly one coin.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-function,
         eliozo:TRM-integer-numbers,
         eliozo:TRM-subset ;
@@ -439,6 +479,10 @@ Prove that the number of nice functions is at least $n^n$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C6 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ConstructProcedure",
+        "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-sequence ;
     eliozo:country "WW" ;
@@ -472,6 +516,9 @@ performing a finite sequence of moves of this form.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C7 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
@@ -524,6 +571,9 @@ What is the smallest possible number $s$ of tuples that she initially wrote?</p>
 
 eliozo:WW.IMOSHL.2022.C8 a eliozo:Problem ;
     eliozo:Author "Nikola Petrović" ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-function,
         eliozo:TRM-integer-numbers,
         eliozo:TRM-sequence ;
@@ -566,6 +616,9 @@ An uphill path is a sequence of one or more cells such that:</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.C9 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-pair ;
     eliozo:country "WW" ;
@@ -602,6 +655,9 @@ such that $f(x,y)$ is odd. Find the smallest and largest possible values of $N$.
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-angle,
         eliozo:TRM-line,
         eliozo:TRM-point ;
@@ -639,6 +695,9 @@ Prove that the points $P,S,Q,R$ lie on a circle.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-altitude,
         eliozo:TRM-angle,
         eliozo:TRM-circle,
@@ -678,6 +737,9 @@ respectively, such that $DA = DX$ and $EA = EY$.</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-circle,
         eliozo:TRM-point,
         eliozo:TRM-segments,
@@ -716,6 +778,9 @@ and the tangent to circle $BMP$ at point $B$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-circle,
         eliozo:TRM-line,
         eliozo:TRM-point,
@@ -752,6 +817,9 @@ The circumcircles of triangles $AXY$ and $ABC$ intersect again at $Z \\ne A$.</p
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-line,
         eliozo:TRM-triangle ;
     eliozo:country "WW" ;
@@ -786,6 +854,9 @@ Prove that the circumcircles of $\\Delta_1$ and $\\Delta_2$ are tangent.</p>"""@
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G6 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-altitude,
         eliozo:TRM-angle,
         eliozo:TRM-point,
@@ -821,6 +892,9 @@ line $PQ$ passes through a fixed point.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G7 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
@@ -847,6 +921,9 @@ $AA’, BB’, CC’$, prove that the circumcenter of $PQR$ lies on $OH$.</p>"""
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.G8 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-hexagon,
         eliozo:TRM-inscribed-circle,
         eliozo:TRM-line,
@@ -882,6 +959,9 @@ $X$ and let the lines $BC$ and $B'C'$ meet at $Y$.</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N1 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-divisors,
         eliozo:TRM-sum ;
     eliozo:country "WW" ;
@@ -911,6 +991,9 @@ is allowed to be larger than $3$.)</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N2 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
@@ -936,6 +1019,9 @@ $$n! \\mid \\prod_{ p<q \\leq n, p,q \\, \\text{primes}} (p+q).$$"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N3 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-coprimes,
         eliozo:TRM-divisibility,
         eliozo:TRM-integer-numbers ;
@@ -979,6 +1065,9 @@ for which there exists an index $k$ such that $x_k$ is divisible by $a^n$.</p>""
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N4 a eliozo:Problem ;
+    eliozo:_questionType "QTY_FindAll" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
@@ -1006,6 +1095,9 @@ $p$ prime and $a^p=b!+p$.</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N5 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-digit ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
@@ -1039,6 +1131,9 @@ precisely two distinct values among $d_1(T)$, $d_2(T)$, $\\dots$, $d_9(T)$.</p>"
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N6 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-primes ;
     eliozo:country "WW" ;
@@ -1083,6 +1178,9 @@ $q(63)=3$, $p(2022)=3$, $q(2022)=1$.)</p>"""@en ;
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N7 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-integer-numbers,
         eliozo:TRM-primes ;
     eliozo:country "WW" ;
@@ -1112,6 +1210,9 @@ of any two neighbors is of the form $x^2+x+k$ for some positive integer $x$.</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:WW.IMOSHL.2022.N8 a eliozo:Problem ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:concepts eliozo:TRM-divisibility,
         eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
@@ -2597,7 +2698,7 @@ Now, to show that $f(n)&gt;c_{1} \\lambda^{n}$ for some $c_{1}$, we note that
 
 $$f(n)&gt;g\\left(k+1,\\left\\lfloor\\frac{k+1}{3}\\right\\rfloor\\right) \\geqslant 3^{\\lfloor(k+1) / 3\\rfloor}&gt;3^{n / 6}-1$$
 
-To show that $f(n)&lt;c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
+To show that $f(n)<c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
 to show that there is a positive real number $c_{3}$ such that for all positive integers $x$,
 
 $$\\sum_{d=1}^{x} g(x, d) \\leqslant c_{3} 3^{x / 3}$$
@@ -2659,7 +2760,7 @@ from which the second claim follows.
 ### Common remarks
 
 The best possible value of $c_{1}$ is constrained by $n=1$: 
-in this case, $f(1)=2$, which means that $c_{1}&gt;2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
+in this case, $f(1)=2$, which means that $c_{1}>2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
 
 With a careful analysis one can show that the best possible value of $c_{2}$ is 
 $\\frac{236567}{4930} 3^{1 / 3} \\approx$ 69.20662$.</p>"""@en .
@@ -6771,7 +6872,7 @@ multiple of $m$, smaller than $m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|5 a^{2}-3 b^{2}\\right|$, then 
   $\\left|\\left(\\frac{5 a-3 b}{2}\\right)^{2}-15\\left(\\frac{a-b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|a^{2}-15 b^{2}\\right|$, then 
-  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
+  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}<m_{1}$.
 
 (The last two expressions can be obtained from 
 $(\\sqrt{5} a+\\sqrt{3} b)(\\sqrt{5}-\\sqrt{3})=(5 a-3 b)+\\sqrt{15}(b-a)$ and $(a+\\sqrt{15} b)(\\sqrt{5}-\\sqrt{3})=\\sqrt{5}(a-3 b)+\\sqrt{3}(5 b-a)$.)
@@ -6799,7 +6900,7 @@ We found a contradiction in all cases, that completes the solution.
 
 **Comment 1.** Part I is a standard application of Thue's lemma:
 
-**Lemma (Thue):** Suppose that $m&gt;1$ and $c$ are integers, and $X, Y$ are 
+**Lemma (Thue):** Suppose that $m>1$ and $c$ are integers, and $X, Y$ are 
 positive integers such that $X \\leqslant m&lt;X Y$. Then there exist some 
 integers $x, y$ with $|x|&lt;X$ and $0&lt;y<Y$, such that $x \\equiv c y(\\bmod m)$.
 
@@ -6807,7 +6908,7 @@ It is a well-known corollary that if $c, d$ are coprime to $m$, the congruence
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that $x, y$ are coprime 
 to $m$, and $X, Y$ are positive integers such that $X Y>m$, then 
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that at least one of 
-$x, y$ is nonzero, $|x|&lt;X$ and $|y|&lt;Y$.
+$x, y$ is nonzero, $|x|&lt;X$ and $|y|<Y$.
 
 In the solution we applied this corollary with $c=5, d=3, X=Y=\\lfloor\\sqrt{m}\\rfloor+1$.
 
@@ -6818,7 +6919,7 @@ In other words, if $m \\equiv 13$ or $37(\\bmod 60)$, then 15 is not a
 quadratic residue modulo $m$. Using the tools of quadratic reciprocity, 
 the solution can be significantly shortened.
 
-Suppose that $a$ and $b$ are coprime. For every prime divisor $p&gt;5$ of 
+Suppose that $a$ and $b$ are coprime. For every prime divisor $p>5$ of 
 $5 a^{2}-3 b^{2}$ or $a^{2}-15 b^{2}$, we have
 
 $$\\begin{equation*}

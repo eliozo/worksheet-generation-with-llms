@@ -13,6 +13,9 @@ Cik pavisam vārdu uzrakstīts?
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -32,6 +35,9 @@ Kvadrāts sastāv no $4 \cdot 4$ rūtiņām. Vai var katrā rūtiņā ierakstīt
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -51,6 +57,9 @@ Pierādīt, ka trīssimt divnieku reizinājums nesatur vairāk par $100$ ciparie
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -80,6 +89,9 @@ $1.$ zīm.
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -113,6 +125,9 @@ Aprēķināt vērtību $(a * b) \circ (c * d)$.
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -138,6 +153,9 @@ Izrakstīt neiekrāsotajās rūtiņās ($2.$ zīm.) skaitļus no $1$ līdz $24$ 
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -161,6 +179,9 @@ b) $7$ ?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -192,6 +213,9 @@ Nav pareiza.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -215,6 +239,9 @@ Vai trijstūra piramīdas (skat. $3.$ zīm.) šķautnes (trijstūru malas) var s
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -238,6 +265,9 @@ Salikt taisnstūri ar izmēriem $5\cdot 6$ rūtiņas no gabaliem ar izmēriem $1
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -265,6 +295,9 @@ $$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -300,6 +333,9 @@ Vai var katram no tiem priekšā pierakstīt "$+$" vai "$-$" zīmi tā, lai ieg�
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -329,6 +365,9 @@ Kādu mazāko skaitu rūtiņu jāiekrāso kvadrātā ar izmēriem $6\times 6$ r�
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -354,6 +393,9 @@ Kvadrāts sastāv no $4\times 4$ rūtiņām. Tajās ierakstīti naturāli skait�
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -379,6 +421,9 @@ Turnīrā piedalās $10$ komandas, katrai ar katru jāizspēlē viena spēle. Va
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -398,6 +443,9 @@ Slēgtā lauztā līnijā ir $10$ posmi. Cik posmi var krustoties vienā punktā
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -427,6 +475,9 @@ devītniekiem.
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -456,6 +507,9 @@ Kvadrāts sastāv no $6\times 6$ rūtiņām. Kādu mazāko skaitu rūtiņu jāie
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -485,6 +539,9 @@ Vai var katram no tiem priekšā pierakstīt "$+$" vai "$-$" zīmi tā, lai ieg�
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -506,6 +563,9 @@ Pierādīt, ka ar šādiem gājieniem var panākt, lai konfekšu skaits visos š
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -527,6 +587,9 @@ Aprēķināt trešās malas garumu.
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -556,6 +619,9 @@ Dots, ka $\sqrt{x}+\sqrt{y}<x+y$. Pierādīt, ka $x+y>1$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -581,6 +647,9 @@ b) Vai noteikti visi šie skaitļi ir veseli?
 * _questionType: QTY_ProveUniversal,QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -604,6 +673,9 @@ Pierādīt, ka no skaitļiem $a,b,c,d$ var izvēlēties divus, kuru reizinājums
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -645,6 +717,9 @@ Figūra (skat. $5.$ zīm.) sastāv no $6$ vienādiem vienādmalu trijstūriem. K
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -668,6 +743,9 @@ Vai var uzzīmēt $5$ riņķa līnijas tā, ka katra no tām pieskaras tieši tr
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -687,6 +765,9 @@ Dots, ka $x^2+y^2=1$. Pierādīt, ka $x^4+y^4\ge 2x^3y^3$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -712,6 +793,9 @@ Dots, ka $n$ – naturāls skaitlis. Pierādīt, ka $3^n+2\cdot17^n$ nav nekāda
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -740,6 +824,9 @@ Diagonāles sadala izliektu četrstūri $4$ trijstūros. Šo trijstūru laukumie
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -765,6 +852,9 @@ Doti sviras svari. To pleci ir dažāda garuma un svaru kausiem ir dažādas mas
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -802,6 +892,9 @@ $$(a+1)(b+1)(c+1)=2+a+b+c+\frac{1}{a}+\frac{1}{b}+\frac{1}{c}.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -835,6 +928,9 @@ dalās ar $3$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -858,6 +954,9 @@ Izliekta sešstūra $ABCDEF$ visu malu garumi mazāki par $1$ cm. Pierādīt, ka
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -893,6 +992,9 @@ $$\frac{x_1^2}{x_1+x_2}+\frac{x_2^2}{x_2+x_3}+\cdots+\frac{x_n^2}{x_n+x_1}\ge \f
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -944,6 +1046,9 @@ Pierādīt, ka $9$ sargi var noķert pilī ielavījušos zagli. (Zaglis skaitās
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -973,6 +1078,9 @@ $$\cos x = 1 + x^2$$
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -1000,6 +1108,9 @@ Tātad, ja $x \ne 0$, $\cos x < 1+x^2$. Atliek pārbaudīt vērtību $x=0$; tā 
 * _questionType: QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -1035,6 +1146,9 @@ Uz trijstūra malas $AB$ ņemts tās iekšējs punkts $M$. Zināms, ka $\dfrac{A
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -1062,6 +1176,9 @@ Katram no skaitļiem $m$ un $n$ aprēķināja tā visu pozitīvo dalītāju reiz
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -1095,6 +1212,9 @@ Rūķīšu ziemassvētku ballē katri divi rūķīši sasveicinās, vai nu pamā
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 

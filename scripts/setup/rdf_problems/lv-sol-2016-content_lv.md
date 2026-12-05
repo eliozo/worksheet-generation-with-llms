@@ -11,6 +11,9 @@ $$64 \square 32 \square 16 \square 8 \square 4 \square 2 \square 1 = 81$$
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -34,6 +37,9 @@ Nosaki izmērus visiem tādiem taisnstūriem, kuru malas iet pa rūtiņu līnij�
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -68,6 +74,9 @@ Atrodi lielāko piecciparu skaitli, kas dalās ar $3$ un kam visi cipari ir daž
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -87,6 +96,9 @@ Vai astoņstūra virsotnēs var ierakstīt naturālus skaitļus no $1$ līdz $8$
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -106,6 +118,9 @@ Kādā mēnesī trīs trešdienas bija pāra datumos. Kāda nedēļas diena bija
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -125,6 +140,9 @@ Atrodi tādu skaitli, kas dalot ar $11$, dod atlikumu $5$, bet, dalot ar $13$, d
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -144,6 +162,9 @@ Kādā valstī ir tikai $15$-solāru un $20$-solāru monētas. Makvīnam bija da
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -175,6 +196,9 @@ Uz rūtiņu lapas, rūtiņu virsotnēs atzīmēti $49$ punkti (skat. $2.$ att.).
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -204,6 +228,9 @@ Kāds ir lielākais iespējamais svētdienu skaits gadā?
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -223,6 +250,9 @@ Vai kubu var sagriezt $20$ mazākos kubos?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -250,6 +280,9 @@ b) Cik starp šiem vienādojumiem ir tādu, kuriem nav sakņu?
 * _questionType: QTY_ConstructExample,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -271,6 +304,9 @@ Pierādi, ka blakusleņķu bisektrises ir perpendikulāras!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -299,6 +335,9 @@ Atrodi visus tādus trīsciparu skaitļus, kuriem vienlaicīgi izpildās šādas
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -328,6 +367,9 @@ Vai kubu var sagriezt $148$ mazākos kubos?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -363,6 +405,9 @@ b) Vai to var izdarīt, izmantojot tikai $4$ gājienus?
 * _questionType: QTY_ConstructProcedure,QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -388,6 +433,9 @@ Doti astoņi skaitļi: $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$. Sadali tos divās
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -407,6 +455,9 @@ Vienādojumam $ax=b$, kur $a$ un $b$ – kaut kādi doti skaitļi, $x$ – main�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -426,6 +477,9 @@ Cik virsotņu ir izliektam daudzstūrim, kuram diagonāļu ir $14$ reizes vairā
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -455,6 +509,9 @@ $5.$ att.
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -480,6 +537,9 @@ Uz lapas uzrakstīti vairāki naturāli skaitļi, kas katrs dalās ar $3$. Visi 
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -499,6 +559,9 @@ Kvadrātvienādojuma $3x^2+3ax+(x-1)b=0$ saknes ir $1$ un $2$. Noteikt skaitļus
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -520,6 +583,9 @@ Vai kvadrātu var sadalīt piecās daļās, no kurām viena ir trijstūris, otra
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -546,6 +612,9 @@ Atrast naturālu skaitli $n$, kam vienlaicīgi izpildās šādas divas īpašīb
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -577,6 +646,9 @@ Tātad der skaitlis $n=2521$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -606,6 +678,9 @@ Futbola turnīrā piedalījās piecas komandas: $A, B, C, D, E$. Katra ar katru 
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -635,6 +710,9 @@ Tā kā $B$ ar $E$ spēlēja neizšķirti, tad, lai savāktu $6$ punktus, $B$ ar
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -654,6 +732,9 @@ Sacensībās piedalās sešas komandas. Katrai komandai ar katru citu komandu j�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -675,6 +756,9 @@ Izliekta četrstūra diagonāļu garumi ir $d_1$ un $d_2$, bet šaurais leņķis
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -710,6 +794,9 @@ Vai eksistē tāds naturāls skaitlis $n$, ka gan skaitļa $n$, gan skaitļa $n+
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -729,6 +816,9 @@ Pa apli stāv $24$ cilvēki; katrs no tiem vai nu vienmēr runā patiesību, vai
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -752,6 +842,9 @@ ir divas dažādas saknes!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -779,6 +872,9 @@ Dots izliekts četrstūris $ABCD$. Zināms, ka $\angle BAD = \angle CDA$. Malu $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -808,6 +904,9 @@ Cik dažādos veidos skaitli $40$ var izteikt kā trīs naturālu skaitļu summu
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -827,6 +926,9 @@ Uzrakstīti visi desmitciparu skaitļi, kas katrs satur visus ciparus. Kāds ir 
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -852,6 +954,9 @@ $7.$ att.
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -877,6 +982,9 @@ $$x^6y+xy^6 \geq x^5y^2+x^2y^5.$$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -913,6 +1021,9 @@ Trijstūrī $ABC$ punkts $A_1$ ir malas $BC$ iekšējs punkts, $B_1$ ir malas $A
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -945,6 +1056,9 @@ Pa apli stāv $100$ bērni: $50$ zēni un $50$ meitenes. Divi zēni stāv blakus
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -964,6 +1078,9 @@ Dots naturāls skaitlis $n$. Pierādīt, ka abi skaitļi $2n+5$ un $3n+8$ vienla
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -983,6 +1100,9 @@ Kvadrāts sadalīts $10 \times 10$ vienādās kvadrātiskās rūtiņās. Katrā 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 

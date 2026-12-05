@@ -9,6 +9,9 @@ Atrast naturālu skaitli, kura ciparu summa dalās ar $27$, bet pats ar $27$ ned
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -28,6 +31,9 @@ Parādi vienu piemēru, kā rūtiņu burtnīcas lapā nokrāsot dažas rūtiņas
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -51,6 +57,9 @@ Zināms, ka katrs klases skolēns nodarbojas ar vismaz vienu no trim aktivitāt�
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -84,6 +93,9 @@ Uzzīmē divpadsmitstūri, kura visas malas novietotas uz $6$ taisnēm! Piemēra
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -107,6 +119,9 @@ Sniedzei ir $54$ piparkūkas un $10$ dāvanu maisiņi. Vai viņa var salikt pipa
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -126,6 +141,9 @@ Vai naturāla skaitļa ciparu reizinājums var būt $6930$?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -145,6 +163,9 @@ Skaitļa $n$ pierakstā izmantoti tikai cipari $1$ un $2$. Vieninieku ir $7$ rei
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -164,6 +185,9 @@ Ekskursijā piedalījās $15$ skolēni. Visiem kopā līdzi bija ne mazāk kā $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -183,6 +207,9 @@ Vai var uzzīmēt sešas taisnes tā, lai tām būtu tieši a) $6$ krustpunkti, 
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -206,6 +233,9 @@ Atrast mazāko naturālo skaitli, kura ciparu reizinājums ir $210$ un kas dalā
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -225,6 +255,9 @@ Ekskursijā piedalījās $15$ skolēni. Visiem kopā līdzi bija ne mazāk kā $
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -244,6 +277,9 @@ Trijstūrī $ABC$ no virsotnēm novilkti nogriežņi $AM$, $BN$ un $CK$, kas kru
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -304,6 +340,9 @@ a) Vai noteikti visiem reāliem skaitļiem $x$ izpildās $3x^2 - 0{,}25x + 0{,}0
 * _questionType: QTY_DecideUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -337,6 +376,9 @@ Par kādu vismazāko skaitli, veicot tikai atļautās operācijas, var pārveido
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb,NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -363,6 +405,9 @@ Izliektā četrstūrī $ABCD$ punkts $M$ ir malas $BC$ viduspunkts un punkts $N$
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -387,6 +432,9 @@ Pierādīt, ka $a^2 + b^2 + \frac{1}{2} \ge a + b$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -409,6 +457,9 @@ Trīs no aritmētiskās progresijas locekļiem ir $41$; $113$; $193$. Atrast lie
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -428,6 +479,9 @@ Taisnstūra $ABCD$ iekšpusē atlikts punkts $P$. Pierādīt, ka $PA^2 + PC^2 = 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -457,6 +511,9 @@ Pierādīt, ka $(a^2 + b^2)(a^4 + b^4) \ge (a^3 + b^3)^2$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -491,6 +548,9 @@ No sākuma uz papīra lapas uzrakstīts skaitlis $16$. Ja uz lapas uzrakstīts s
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -516,6 +576,9 @@ Izliektā četrstūrī $ABCD$ diagonāles ir savstarpēji perpendikulāras. Pier
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -539,6 +602,9 @@ Pierādīt, ka $\frac{a+b}{a^2+b^2} \ge \frac{a^2+b^2}{a^3+b^3}$, ja $a$ un $b$ 
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -572,6 +638,9 @@ Kādu lielāko daudzumu skaitļu var izvēlēties no kopas $\{1; 2; 3; \ldots; 2
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 
@@ -601,6 +670,9 @@ Dots izliekts četrstūris $ABCD$. Zināms, ka $AC \perp BD$ un $AB = 10$, $BC =
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
    
 </small>
 

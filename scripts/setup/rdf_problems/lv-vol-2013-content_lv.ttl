@@ -2,6 +2,8 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.VOL.2013.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -33,6 +35,8 @@ naturālos skaitļos.</p>"""@lv ;
         eliozo:NumTheoryInequalityLargeIntervals .
 
 eliozo:LV.VOL.2013.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -62,6 +66,8 @@ Pierādīt, ka $EF \\perp CD$.</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2013.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -88,6 +94,8 @@ mazāko iespējamo $f(x)$ vērtību.</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2013.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -123,6 +131,8 @@ kvadrāti.</p>"""@lv ;
         eliozo:PeriodicRemainders .
 
 eliozo:LV.VOL.2013.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -159,6 +169,8 @@ kad - otrais (spēli vienmēr sāk pirmais spēlētājs)?</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.2013.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -183,6 +195,8 @@ eliozo:LV.VOL.2013.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2013.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -211,6 +225,8 @@ punktā $D$. Pierādīt, ka $AD+BD=BC$.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2013.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -241,6 +257,8 @@ garumi, kas izteikti centimetros.</p>
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2013.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -271,6 +289,8 @@ $1250~\\mathrm{cm}^{2}$, <strong>(B)</strong> $1300~\\mathrm{cm}^{2}$?</p>"""@lv
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2013.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -316,6 +336,8 @@ skaitlis.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.2013.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -347,6 +369,8 @@ $AD \\perp MN$.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2013.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -373,6 +397,8 @@ $\\left\\{\\begin{array}{l}\\sin x+\\cos y=\\frac{3}{2} \\mbox{tg}\\ z \\\\ \\si
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2013.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -414,6 +440,8 @@ Atrast visas šādas funkcijas $f$ un pierādīt, ka citu nav.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2013.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -445,6 +473,8 @@ visas iespējamās $n$ vērtības.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2013.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -491,6 +521,8 @@ ir uzrakstīta virkne <strong>(A)</strong> $abba$; <strong>(B)</strong> $aabbcab
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.VOL.2013.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -522,6 +554,8 @@ $y$ simti, $z$ desmiti un $t$ vieni.)</p>"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2013.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -552,6 +586,8 @@ Pierādīt, ka $\\triangle ACE=\\triangle BDF$.</p>"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2013.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -592,6 +628,8 @@ piemēram, $[3]=3,[4,6]=4,[0,2]=0$ u.tml.)</p>"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2013.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -625,6 +663,8 @@ kopsummā ieguva $92$ punktus. Cik punktus ieguva otra komanda?</p>"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.2013.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;

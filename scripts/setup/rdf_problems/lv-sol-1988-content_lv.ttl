@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.SOL.1988.4.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -44,10 +47,13 @@ $$</p>
     eliozo:suggestedGrade 4 .
 
 eliozo:LV.SOL.1988.4.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -66,10 +72,13 @@ eliozo:LV.SOL.1988.4.2 a eliozo:Problem ;
     eliozo:suggestedGrade 4 .
 
 eliozo:LV.SOL.1988.4.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -88,10 +97,13 @@ eliozo:LV.SOL.1988.4.3 a eliozo:Problem ;
     eliozo:suggestedGrade 4 .
 
 eliozo:LV.SOL.1988.4.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -110,10 +122,13 @@ eliozo:LV.SOL.1988.4.4 a eliozo:Problem ;
     eliozo:suggestedGrade 4 .
 
 eliozo:LV.SOL.1988.4.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructProcedure" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -138,10 +153,13 @@ $2$) Plauktā stāv septiņas grāmatas. Kā ar robota palīdzību pārlikt tās
     eliozo:suggestedGrade 4 .
 
 eliozo:LV.SOL.1988.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -167,10 +185,13 @@ $$</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.1988.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -198,10 +219,13 @@ Piezīme. Rūtiņu malu punktus un virsotnes varam vienlaicīgi uzskatīt gan pa
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.1988.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -223,10 +247,13 @@ Vai sienāzis var lēkāt tā, lai beigās atkal atrastos punktā $O$?"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.1988.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -253,10 +280,13 @@ eliozo:LV.SOL.1988.5.4 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.1988.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -275,10 +305,13 @@ eliozo:LV.SOL.1988.5.5 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.SOL.1988.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -316,10 +349,13 @@ $$</p>
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.SOL.1988.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -341,11 +377,15 @@ Piezīme. Dotajā laika periodā trijstūri $ABC$ un $BCA$ tika uzskatīti par d
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.SOL.1988.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -374,10 +414,14 @@ eliozo:LV.SOL.1988.6.3 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.SOL.1988.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "NT" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -407,10 +451,13 @@ Cik saskaitāmo paliks?</p>
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.SOL.1988.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -437,10 +484,13 @@ ja $x$ un $y$ – veseli pozitīvi skaitļi?</p>"""@lv ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.SOL.1988.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -467,10 +517,13 @@ būtu identitāte.</p>"""@lv ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.1988.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -489,10 +542,13 @@ eliozo:LV.SOL.1988.7.2 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.1988.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -522,10 +578,13 @@ $$
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.1988.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;
@@ -544,10 +603,13 @@ eliozo:LV.SOL.1988.7.4 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.SOL.1988.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.SOL.1988" ;
     eliozo:olympiad "LV.SOL" ;
     eliozo:olympiadCode "SOL" ;

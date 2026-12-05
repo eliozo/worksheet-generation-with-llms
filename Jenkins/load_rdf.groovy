@@ -56,9 +56,10 @@ pipeline {
             }
         }
 
-        // Problems come from the Git repositories listed in
-        // qualification-project/eliozoapp/problem_repositories.json -- no longer
-        // from the published Google Sheet. The importer fails the build if any
+        // Problems come from the directories listed in
+        // worksheet-generation-with-llms/scripts/setup/rdf_problems.yaml (checked
+        // out above) -- no longer from the published Google Sheet. The same list
+        // decides which images are copied. The importer fails the build if any
         // content file yields no problems, so a bad file cannot silently empty
         // an olympiad year. It also refreshes the Nginx image directory.
         stage('Import problem repositories') {

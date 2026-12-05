@@ -2,6 +2,8 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.NOL.2005.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -34,10 +36,14 @@ divi skaitļi; viens no tiem bija $8$. Kāds varēja būt otrs skaitlis?</p>"""@
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.NOL.2005.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg",
+        "Geom" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -64,10 +70,13 @@ malu garumi. Dots, ka $f(a)=f(b+c+d+e)$.</p>
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.NOL.2005.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -94,10 +103,13 @@ $B,\\ B$ - pret $C$, bet $C$ - pret $A$.</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.NOL.2005.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -123,6 +135,8 @@ $BC \\parallel MN$.</p>
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.NOL.2005.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -162,6 +176,8 @@ nepārsniedz $100$. Zināms, ka:</p>
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.NOL.2005.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -185,10 +201,13 @@ eliozo:LV.NOL.2005.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.NOL.2005.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -211,6 +230,8 @@ apgabalu uz skaitļu ass aizpilda visu šo kvadrātvienādojumu visas saknes?</p
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.NOL.2005.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -245,10 +266,13 @@ eliozo:LV.NOL.2005.11.3 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.NOL.2005.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -269,10 +293,13 @@ $\\sphericalangle ABC=60^{\\circ}$ un $BC=CD$. Pierādīt, ka $AB=BC+DA$.</p>"""
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.NOL.2005.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -305,10 +332,13 @@ neizdodas.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.NOL.2005.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -330,10 +360,13 @@ $$\\frac{1}{x+\\frac{1}{x^{2}+\\frac{1}{x^{3}+\\frac{1}{x^{4}}}}}=\\frac{1}{1+\\
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.NOL.2005.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -364,6 +397,8 @@ $a_{n} \\neq 0$. Pierādīt:</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.NOL.2005.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -397,10 +432,13 @@ atradīsies vieninieks.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.NOL.2005.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.NOL.2005" ;
     eliozo:olympiad "LV.NOL" ;
     eliozo:olympiadCode "NOL" ;
@@ -431,6 +469,8 @@ punkts, ka $NL \\perp MN$ (skat. 3.zīm.).</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.NOL.2005.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -457,6 +497,8 @@ skaitlis? (Malas mēra metros, laukumu - kvadrātmetros.)</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.NOL.2005.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ContradictionForImpossibility" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
@@ -503,6 +545,8 @@ vienu reizi</p>
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.NOL.2005.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "DoubleCountingSameQuantityTwoWays" ;
     eliozo:_hasReasoningMistake "DoubleCountingTheSameObject",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
@@ -545,6 +589,8 @@ $22$-jam, bet $60$-ais vagoniņš - pretī $86$-jam (skat. 1.zīm.). Atrast $n$.
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.NOL.2005.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundPlusMatchingConstructionForOptimum",
         "ConstructiveExampleForExistence",
         "FixedInvariantNumeric" ;
@@ -588,6 +634,8 @@ atkārtojot šādus gājienus?</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.NOL.2005.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ProofByContradiction" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
@@ -632,6 +680,8 @@ krāsā $a$, bet otra krāsā $b$.</p>
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.NOL.2005.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "FixedInvariantNumeric" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
@@ -684,6 +734,8 @@ pilsētā $A$ un kura kopgarums ir tieši $863~\\mathrm{km}$?</p>
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.NOL.2005.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundPlusMatchingConstructionForOptimum",
         "ConstructiveExampleForExistence",
         "DoubleCountingSameQuantityTwoWays",
@@ -725,6 +777,8 @@ tabulā ierakstīto skaitļu summa?</p>"""@lv ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.NOL.2005.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ContradictionForImpossibility" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
@@ -769,6 +823,8 @@ runā patiesību, vai vienmēr melo. Katrs no viņiem pasaka savam kaimiņam pa 
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.NOL.2005.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CaseAnalysis" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim" ;
@@ -814,6 +870,8 @@ Gabali var būt novietoti arī citādi.</p>
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.NOL.2005.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
         "MissingBoundOrExample" ;
@@ -850,6 +908,8 @@ uzrakstītajiem var izvēlēties tādus divus, kuru reizinājums dalās ar $21$.
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.NOL.2005.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ContradictionForImpossibility" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
@@ -911,6 +971,8 @@ Pierādīt, ka
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.NOL.2005.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteEnumeration",
         "ParityArgument" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
@@ -948,6 +1010,8 @@ lai katru divu atlikušo summa būtu salikts skaitlis?</p>"""@lv ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.NOL.2005.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities",
         "UseFunctionGraphForRootsAndComparisons" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap" ;
@@ -982,6 +1046,8 @@ vienā punktā?</p>"""@lv ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.NOL.2005.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ParityInvariant" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim" ;
@@ -1027,6 +1093,8 @@ veselu malu.</p>"""@lv ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.NOL.2005.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument",
         "NumberConstruction",
         "ParityArgument" ;
@@ -1079,6 +1147,8 @@ dalītāju summu.</p>
         eliozo:NumTheoryExtremeElement .
 
 eliozo:LV.NOL.2005.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ExhaustiveEnumerationOfCases" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
@@ -1120,6 +1190,8 @@ no iespējām pastāv īstenībā?</p>"""@lv ;
         eliozo:WeighingReducedGoal .
 
 eliozo:LV.NOL.2005.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument" ;
     eliozo:_hasSolutionConcept "CountingSumRule",
         "DigitRepresentation",
@@ -1156,6 +1228,8 @@ decimālais pieraksts sākas ar ciparu $1$?</p>"""@lv ;
         eliozo:DefiningRecurrentSequences .
 
 eliozo:LV.NOL.2005.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundPlusMatchingConstructionForOptimum",
         "ConstructiveExampleForExistence",
         "ContradictionForImpossibility" ;
@@ -1201,6 +1275,8 @@ daudzums rūtiņu var būt izcilas?</p>"""@lv ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.NOL.2005.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumberConstruction",
         "PrimePropertiesAndUniqueness" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
@@ -1254,6 +1330,8 @@ skaitļiem $nx_{1},\\ nx_{2},\\ nx_{3},\\ nx_{4},\\ nx_{5}$ (bet nepaskaidros,
         eliozo:ProblemsWithHiddenInformation .
 
 eliozo:LV.NOL.2005.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CaseAnalysis",
         "IsoscelesTriangleProperties",
         "PerpendicularBisector" ;
@@ -1292,6 +1370,8 @@ tādu punktu $C$, ka $A,\\ B$ un $C$ ir vienādsānu trijstūra virsotnes?</p>""
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.NOL.2005.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities",
         "FactorAndUseZeroProductRule",
         "SubstitutionForSimplification" ;
@@ -1329,6 +1409,8 @@ $$x^{3}\\left(x^{2}-7\\right)^{2}-36x=0$$"""@lv ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.NOL.2005.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteTheSquareForNonNegativity",
         "EquivalentTransformationsOfEquationsAndInequalities",
         "UseStandardIdentities" ;
@@ -1366,6 +1448,8 @@ $$a^{2}-ab+b^{2} \\geq 5a+5b-25$$"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.NOL.2005.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "DivisibilityRules",
         "NumberConstruction",
         "PositionalNotation" ;
@@ -1402,6 +1486,8 @@ $1;\\ 2;\\ 3;\\ 4;\\ 5;\\ 6;\\ 7;\\ 9$, izmantojot katru no tiem tieši vienu re
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.NOL.2005.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "PythagoreanTheorem" ;
     eliozo:_hasReasoningMistake "ConcludingFromZeroOrEdgeCase",
         "RelyingOnDiagramAppearance",
@@ -1454,6 +1540,8 @@ $A$. Taisne $t$ pieskaras abām riņķa līnijām punktā $A$ un krusto to kopē
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.NOL.2005.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ContradictionForImpossibility",
         "ExtremalElementArgument" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
@@ -1490,6 +1578,8 @@ diviem, iegūst visus naturālos skaitļus no $1$ līdz $15$ ieskaitot?</p>"""@l
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.NOL.2005.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ParityArgument",
         "PeriodicSequence",
         "PigeonholeInNT",

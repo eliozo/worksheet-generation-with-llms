@@ -1,4 +1,9 @@
-# Problem collections converted to Turtle by problems_to_turtle.py.
+# Problem collections to publish -- the ONE list of problem directories. It is read
+# (through problem_collections.py) by
+#   * problems_to_turtle.py here (downloads the Markdown from GitHub, writes rdf_problems/), and
+#   * qualification-project: python -m eliozo_dao.import_problems -- converts the same
+#     directories to Turtle for Oxigraph (Jenkins load_rdf) and copies their images
+#     (top level of each directory) to Flask static / Nginx (/var/www/html/eliozo/images).
 #
 # Every collection expands into a list of problem directories. For each directory
 # the script downloads <dir>/content_<lang>.md and writes
@@ -59,3 +64,7 @@ collections:
 
   LV.VOL:
     years: 1976-2026
+
+  LV.TST:
+    years: 2015-2021
+    skip: [2019,2020]

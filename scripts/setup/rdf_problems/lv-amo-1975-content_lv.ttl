@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.AMO.1975.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -24,10 +27,13 @@ eliozo:LV.AMO.1975.10.1 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1975.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -46,7 +52,13 @@ eliozo:LV.AMO.1975.10.2 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1975.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ConstructProcedure" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -54,20 +66,25 @@ eliozo:LV.AMO.1975.10.3 a eliozo:Problem ;
     eliozo:problemGrade 10 ;
     eliozo:problemID "LV.AMO.1975.10.3" ;
     eliozo:problemSolution eliozo:SOLN.LV.AMO.1975.10.3.SUB1 ;
-    eliozo:problemText "Skat. 2.11. uzd."@lv ;
-    eliozo:problemTextHtml "<p>Skat. 2.11. uzd.</p>"@lv ;
+    eliozo:problemText "Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri."@lv ;
+    eliozo:problemTextHtml "<p>Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri.</p>"@lv ;
     eliozo:problemTimeID "1975" ;
     eliozo:problemYear 1975 ;
     eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructProcedure" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:sameAs "LV.AMO.1975.9.1" ;
     eliozo:suffix "LV.AMO.1975.10" ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1975.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -86,10 +103,13 @@ eliozo:LV.AMO.1975.10.4 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1975.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -108,10 +128,13 @@ eliozo:LV.AMO.1975.10.5 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1975.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -130,7 +153,13 @@ eliozo:LV.AMO.1975.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1975.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ConstructProcedure" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -138,17 +167,25 @@ eliozo:LV.AMO.1975.11.2 a eliozo:Problem ;
     eliozo:problemGrade 11 ;
     eliozo:problemID "LV.AMO.1975.11.2" ;
     eliozo:problemSolution eliozo:SOLN.LV.AMO.1975.11.2.SUB1 ;
-    eliozo:problemText "Skat. 2.11. uzd."@lv ;
-    eliozo:problemTextHtml "<p>Skat. 2.11. uzd.</p>"@lv ;
+    eliozo:problemText "Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri."@lv ;
+    eliozo:problemTextHtml "<p>Konstruēt trijstūri, ja dota tā virsotne un apvilktās un ievilktās riņķa līniju centri.</p>"@lv ;
     eliozo:problemTimeID "1975" ;
     eliozo:problemYear 1975 ;
     eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ConstructProcedure" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:sameAs "LV.AMO.1975.9.1A" ;
     eliozo:suffix "LV.AMO.1975.11" ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1975.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -156,20 +193,25 @@ eliozo:LV.AMO.1975.11.3 a eliozo:Problem ;
     eliozo:problemGrade 11 ;
     eliozo:problemID "LV.AMO.1975.11.3" ;
     eliozo:problemSolution eliozo:SOLN.LV.AMO.1975.11.3.SUB1 ;
-    eliozo:problemText "Skat. 2.17. uzd."@lv ;
-    eliozo:problemTextHtml "<p>Skat. 2.17. uzd.</p>"@lv ;
+    eliozo:problemText "Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skaitlis."@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka $11^{n+2} + 12^{2n+1}$ dalās ar $133$, ja $n$ ir naturāls skaitlis.</p>"@lv ;
     eliozo:problemTimeID "1975" ;
     eliozo:problemYear 1975 ;
     eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:sameAs "LV.AMO.1975.10.2" ;
     eliozo:suffix "LV.AMO.1975.11" ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1975.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -188,11 +230,14 @@ eliozo:LV.AMO.1975.11.4 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1975.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal",
         "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -212,10 +257,13 @@ eliozo:LV.AMO.1975.11.5 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1975.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -234,10 +282,13 @@ eliozo:LV.AMO.1975.7.1 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1975.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -256,10 +307,13 @@ eliozo:LV.AMO.1975.7.2 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1975.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -278,10 +332,13 @@ eliozo:LV.AMO.1975.7.3 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1975.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -300,10 +357,13 @@ eliozo:LV.AMO.1975.7.4 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1975.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -322,10 +382,13 @@ eliozo:LV.AMO.1975.7.5 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1975.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -344,10 +407,13 @@ eliozo:LV.AMO.1975.8.1 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1975.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -366,10 +432,13 @@ eliozo:LV.AMO.1975.8.2 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1975.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -391,10 +460,13 @@ $$\\begin{cases}x^2+2xy+y^2+7z=0,\\\\(x-y-6)^2-4z=0.\\end{cases}$$"""@lv ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1975.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -413,10 +485,13 @@ eliozo:LV.AMO.1975.8.4 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1975.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -435,10 +510,13 @@ eliozo:LV.AMO.1975.8.5 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1975.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructProcedure" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -457,10 +535,13 @@ eliozo:LV.AMO.1975.9.1 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1975.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -479,10 +560,13 @@ eliozo:LV.AMO.1975.9.2 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1975.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -501,10 +585,13 @@ eliozo:LV.AMO.1975.9.3 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1975.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -523,10 +610,13 @@ eliozo:LV.AMO.1975.9.4 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1975.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1975" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -580,9 +670,26 @@ eliozo:SOLN.LV.AMO.1975.10.3.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-Skat. 2.11. uzd. atrisinājumu."""@lv ;
+Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).
+
+![](LV.AMO.1975.9.1A.png){ width=150px }
+
+$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad
+
+$$\\angle AOE=\\angle ABE+\\angle BAD=\\angle EBC+\\angle DAC=\\angle EAC+\\angle DAC=\\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>Skat. 2.11. uzd. atrisinājumu.</p>"""@lv .
+<p>Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).</p>
+<p><img alt="" src="LV.AMO.1975.9.1A.png" />{ width=150px }</p>
+<p>$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad</p>
+<p>$$\\angle AOE=\\angle ABE+\\angle BAD=\\angle EBC+\\angle DAC=\\angle EAC+\\angle DAC=\\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1975.10.4.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1975.10.4.SUB1" ;
@@ -630,18 +737,48 @@ eliozo:SOLN.LV.AMO.1975.11.2.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-Skat. 2.11. uzd. atrisinājumu."""@lv ;
+Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).
+
+![](LV.AMO.1975.9.1A.png){ width=150px }
+
+$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad
+
+$$\\angle AOE=\\angle ABE+\\angle BAD=\\angle EBC+\\angle DAC=\\angle EAC+\\angle DAC=\\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>Skat. 2.11. uzd. atrisinājumu.</p>"""@lv .
+<p>Pieņemsim, ka dotais trijstūris $ABC$ konstruēts (skat. 2.2. zīm.).</p>
+<p><img alt="" src="LV.AMO.1975.9.1A.png" />{ width=150px }</p>
+<p>$O$ ir ievilktās riņķa līnijas centrs, $AD$ un $BE$ bisektrises. Tad</p>
+<p>$$\\angle AOE=\\angle ABE+\\angle BAD=\\angle EBC+\\angle DAC=\\angle EAC+\\angle DAC=\\angle EAO.$$
+
+Tātad $AEO$ ir vienādsānu trijstūris. No šejienes seko konstrukcijas gaita.
+
+Konstruējam apvilkto riņķa līniju un velkam bisektrisi $AO$ līdz tās krustpunktam $D$ ar riņķa līniju. Punktu $E$ konstruējam kā nogriežņa $AO$ vidusperpendikula krustpunktu ar riņķa līniju. Velkam taisni $EO$ līdz tās krustpunktam $B$ ar riņķa līniju. Līdzīgi konstruē punktu $C$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1975.11.3.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1975.11.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-Skat. 2.17. uzd. atrisinājumu."""@lv ;
+Apgalvojumu pierādīsim ar indukciju.
+
+Ja $n=0$, tad $11^2 + 12 = 133$ dalās ar $133$.
+
+Pieņemsim, ka $11^{k+2} + 12^{2k+1}$ dalās ar $133$. Tad
+
+$$11^{k+3} + 12^{2k+3} = 11\\left(11^{k+2} + 12^{2k+1}\\right) - 11 \\cdot 12^{2k+1} + 12^{2k+3} = 11\\left(11^{k+2} + 12^{2k+1}\\right) + 133 \\cdot 12^{2k+1}$$
+
+arī dalās ar $133$. Apgalvojums pierādīts."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>Skat. 2.17. uzd. atrisinājumu.</p>"""@lv .
+<p>Apgalvojumu pierādīsim ar indukciju.</p>
+<p>Ja $n=0$, tad $11^2 + 12 = 133$ dalās ar $133$.</p>
+<p>Pieņemsim, ka $11^{k+2} + 12^{2k+1}$ dalās ar $133$. Tad</p>
+<p>$$11^{k+3} + 12^{2k+3} = 11\\left(11^{k+2} + 12^{2k+1}\\right) - 11 \\cdot 12^{2k+1} + 12^{2k+3} = 11\\left(11^{k+2} + 12^{2k+1}\\right) + 133 \\cdot 12^{2k+1}$$
+
+arī dalās ar $133$. Apgalvojums pierādīts.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1975.11.4.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1975.11.4.SUB1" ;

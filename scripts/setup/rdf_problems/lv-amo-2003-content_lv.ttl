@@ -2,6 +2,8 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.AMO.2003.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -32,6 +34,8 @@ eliozo:LV.AMO.2003.10.1 a eliozo:Problem ;
     eliozo:topic eliozo:InequalitiesEquivalentTransformations .
 
 eliozo:LV.AMO.2003.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -65,6 +69,8 @@ līdzīgi savā starpā.</p>"""@lv ;
     eliozo:topic eliozo:CircleInscribedAngles .
 
 eliozo:LV.AMO.2003.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -103,6 +109,8 @@ skaitļu kvadrāti.</p>
     eliozo:topic eliozo:AlgebraicTransformations .
 
 eliozo:LV.AMO.2003.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -135,6 +143,8 @@ vai nu iepriekšējā vietā, vai tieši blakus iepriekšējai vietai.</p>
     eliozo:topic eliozo:LinearRecurrencesVariable .
 
 eliozo:LV.AMO.2003.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -165,6 +175,8 @@ $m+n \\geq 3$).</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.2003.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -197,6 +209,8 @@ Kāda ir lielākā iespējamā $z$ vērtība?</p>"""@lv ;
     eliozo:topic eliozo:ModulusFunctionProperties .
 
 eliozo:LV.AMO.2003.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -229,6 +243,8 @@ $B$ pieder nogrieznim $YZ$ un $XB \\perp YZ$.</p>
     eliozo:topic eliozo:CircleInscribedAngles .
 
 eliozo:LV.AMO.2003.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -253,6 +269,8 @@ eliozo:LV.AMO.2003.11.3 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2003.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -287,6 +305,8 @@ vienlaicīgi izpildītos divas prasības:</p>
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2003.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -318,6 +338,8 @@ pārējām zaudējusi vismaz vienai no izvēlētajām $n$.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2003.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -345,6 +367,8 @@ ar veselu skaitu centimetru.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2003.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -372,6 +396,8 @@ dalītāju, kas dod atlikumu $2$, dalot ar $3$?</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2003.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -401,6 +427,8 @@ viduspunkts. Pierādīt, ka $\\sphericalangle MKN=90^{\\circ}$.</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2003.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -426,6 +454,8 @@ $y+z=u^{2},\\ z+u=v^{2},\\ u+v=x^{2},\\ v+x=y^{2}$ pozitīvos skaitļos.</p>"""@
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2003.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructProcedure",
         "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -461,6 +491,8 @@ viņam traucēt.</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2003.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument",
         "NumberConstruction" ;
     eliozo:_hasReasoningMistake "MissingBoundOrExample",
@@ -506,6 +538,8 @@ pirmais cipars par $1$ mazāks nekā visu citu ciparu summa.</p>
     eliozo:topic eliozo:DecimalNotationDigits .
 
 eliozo:LV.AMO.2003.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
@@ -554,6 +588,8 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?</p>"""@lv ;
         eliozo:WeighingToFindAuthenticObject .
 
 eliozo:LV.AMO.2003.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AreaInvarianceAndDecomposition" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
@@ -596,6 +632,8 @@ mazākais iespējamais).</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2003.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumberConstruction",
         "ParityArgument" ;
     eliozo:_hasSolutionConcept "ChessboardColoring",
@@ -635,6 +673,8 @@ ne ar vienu citu naturālu skaitli kā $1$?</p>"""@lv ;
     eliozo:topic eliozo:GraphColoringAndLabeling .
 
 eliozo:LV.AMO.2003.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "FixedInvariantNumeric" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
@@ -679,6 +719,8 @@ trešās krāsas lodīti. <strong>(A)</strong> Vai var panākt, lai kastē palie
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2003.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumericalEstimation" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem",
         "UncheckedConsistencyOfFoundValues" ;
@@ -718,6 +760,8 @@ pulkst. $12^{00}$ abi pulksteņi atkal rādīs pareizu laiku?</p>"""@lv ;
     eliozo:topic eliozo:GcdAndLcm .
 
 eliozo:LV.AMO.2003.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ColoringInvariant",
         "ParityInvariant",
         "ProofByContradiction" ;
@@ -763,6 +807,8 @@ otrā. Vai to var izdarīt, ja <strong>(A)</strong> $n=5$, <strong>(B)</strong> 
     eliozo:topic eliozo:RemaindersInCombinatorics .
 
 eliozo:LV.AMO.2003.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
         "ConfusingNecessaryWithSufficientCondition" ;
@@ -802,6 +848,8 @@ pēdējo, būtu vienāds ar savu abu kaimiņu summu vai starpību?</p>"""@lv ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2003.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AveragingArgumentForExistenceOfElement",
         "ConstructiveExampleForExistence",
         "ContradictionForImpossibility",
@@ -850,6 +898,8 @@ un cik punktus viņi ieguva?</p>"""@lv ;
     eliozo:topic eliozo:GraphVertexDegree .
 
 eliozo:LV.AMO.2003.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ExhaustiveEnumerationOfCases",
         "FixedInvariantNumeric",
         "RuleOfSumDisjointCases" ;
@@ -893,6 +943,8 @@ svēršanām var noteikt katra atsvara masu?</p>"""@lv ;
         eliozo:WeighingWithNumericReadout .
 
 eliozo:LV.AMO.2003.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CaseAnalysisBySignOrInterval",
         "NumericalEstimation",
         "ProofByContradictionInAlgebra" ;
@@ -929,6 +981,8 @@ eliozo:LV.AMO.2003.7.1 a eliozo:Problem ;
     eliozo:topic eliozo:CaseAnalysis .
 
 eliozo:LV.AMO.2003.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CountingByDoubleCounting",
         "ProofByContradiction" ;
     eliozo:_hasReasoningMistake "ConcludingFromZeroOrEdgeCase",
@@ -974,6 +1028,8 @@ kā minēts iepriekš?</p>"""@lv ;
     eliozo:topic eliozo:CuttingShapesSpecial .
 
 eliozo:LV.AMO.2003.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteEnumeration",
         "GameInvariantsInNT" ;
     eliozo:_hasReasoningMistake "ConfusingDivisorAndMultiple",
@@ -1016,6 +1072,8 @@ uzrakstīts skaitlis. Kas nevar izdarīt gājienu, zaudē.</p>
     eliozo:topic eliozo:GamesSymmetry .
 
 eliozo:LV.AMO.2003.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "IsoscelesTriangleProperties" ;
     eliozo:_hasReasoningMistake "ConflatingPropertyAndCriterion",
         "RelyingOnDiagramAppearance" ;
@@ -1057,6 +1115,8 @@ Pierādiet, ka $EE_{1} \\perp BC$.</p>"""@lv ;
     eliozo:topic eliozo:TrianglesIsosceles .
 
 eliozo:LV.AMO.2003.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ExhaustiveEnumerationOfCases",
         "FixedInvariantNumeric" ;
@@ -1104,6 +1164,8 @@ var būt $0$, ja <strong>(A)</strong> $n=8$, <strong>(B)</strong> $n=9$?</p>"""@
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.2003.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities",
         "VietasFormulas" ;
     eliozo:_hasReasoningMistake "CircularReasoningOrAssumingTheConclusion",
@@ -1147,6 +1209,8 @@ $x_{0},\\ x_{1},\\ x_{2}$ un $x_{3}$, nelietojot kvadrātsaknes zīmi.</p>"""@lv
     eliozo:topic eliozo:VietaFormulas .
 
 eliozo:LV.AMO.2003.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument",
         "CompleteEnumeration",
         "DiophantineEquations",
@@ -1190,6 +1254,8 @@ vajadzēja iegūt. Kādu sešciparu skaitli Andris uzrakstīja?</p>"""@lv ;
     eliozo:topic eliozo:NotationShift .
 
 eliozo:LV.AMO.2003.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument",
         "NumberConstruction",
         "PrimePropertiesAndUniqueness" ;
@@ -1232,6 +1298,8 @@ dalītājs būtu $1$?</p>"""@lv ;
     eliozo:topic eliozo:GcdAndLcm .
 
 eliozo:LV.AMO.2003.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CountingByDoubleCounting" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim" ;
@@ -1277,6 +1345,8 @@ kopgarumu. (Tika novilktas <strong>tikai</strong> līnijas, kas dala kvadrātus 
     eliozo:topic eliozo:PolygonPerimeter .
 
 eliozo:LV.AMO.2003.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AlgebraicManipulationForInteger",
         "NumberConstruction" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof" ;
@@ -1323,6 +1393,8 @@ kvadrātu summām arī jābūt vienādām savā starpā.</p>
     eliozo:topic eliozo:StandardIdentities .
 
 eliozo:LV.AMO.2003.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CaseAnalysisBySignOrInterval" ;
     eliozo:_hasSolutionConcept "ExistenceVsUniversal",
         "PositiveAndNegative",
@@ -1356,6 +1428,8 @@ divas dažādas saknes.</p>"""@lv ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.2003.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CountTheSameQuantityInTwoWays",
         "NumericalEstimation" ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
@@ -1399,6 +1473,8 @@ $8$?</p>"""@lv ;
     eliozo:topic eliozo:DoubleCounting .
 
 eliozo:LV.AMO.2003.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AlgebraicManipulationForInteger",
         "CompleteEnumeration",
         "ParityArgument",
@@ -1440,6 +1516,8 @@ $\\left(p_{1}-1\\right)\\left(p_{2}-1\\right) \\ldots \\left(p_{n}-1\\right)$.</
     eliozo:topic eliozo:DivisibilityProperties .
 
 eliozo:LV.AMO.2003.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AngleChasing",
         "CongruentTriangles",
         "IsoscelesTriangleProperties",
@@ -1483,6 +1561,8 @@ $\\sphericalangle BAC=2 \\sphericalangle CBA$.</p>"""@lv ;
         eliozo:TriangleCongruence .
 
 eliozo:LV.AMO.2003.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ExhaustiveEnumerationOfCases" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",

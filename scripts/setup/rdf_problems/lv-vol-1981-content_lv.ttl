@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.TST.1981.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -43,11 +46,14 @@ $$|b_{n+1}-a_{n+1}| \\leq \\frac{|b-a|}{2^n}.$$</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.TST.1981.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -81,10 +87,13 @@ Vai izliekta $1980$-stūra piramīda, kurai piemīt īpašības **(A)** un **(B)
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.TST.1981.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -124,10 +133,14 @@ Aprēķināt $f(x)$, ja
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.TST.1981.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -157,10 +170,14 @@ var tā izvēlēties “$+$” un “$-$” zīmes, ka $|s|\\le \\sqrt{2}$.</p>"
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.TST.1981.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -191,10 +208,13 @@ Pierādīt, ka vismaz vienam no četrstūriem, kuros sadalīts kvadrāts, virsot
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.TST.1981.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -235,10 +255,13 @@ $$</p>
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.TST.1981.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -268,10 +291,13 @@ Pierādīt, ka plakne $ABC$ visu laiku iet caur vienu fiksētu taisni.</p>"""@lv
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.TST.1981.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -293,11 +319,14 @@ Atrast $a$ un $b$."""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.TST.1981.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -320,10 +349,13 @@ Vai var uzrakstīt tādu formulu, neizmantojot simbolu $[\\,]$?"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.TST.1981.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -345,10 +377,13 @@ Pierādīt, ka, izmantojot tikai gaisa satiksmi, ceļotājs var apmeklēt katru 
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.TST.1981.8_9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -372,11 +407,15 @@ Pierādīt, ka riņķa līnijas, kas apvilktas ap trijstūriem $AMB$, $BNC$ un $
         12 .
 
 eliozo:LV.TST.1981.8_9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -404,10 +443,13 @@ Vai to noteikti var apgalvot, ja tiek izvēlēti $1\\ 000\\ 000$ skaitļi?"""@lv
         12 .
 
 eliozo:LV.TST.1981.8_9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -439,10 +481,13 @@ Trapeces nedrīkst pārklāties; taisnstūra iekšpusē nedrīkst palikt tukšas
         12 .
 
 eliozo:LV.TST.1981.8_9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -466,10 +511,13 @@ Pieņemsim, ka dota kaut kāda tabula, kurā citu pēc cita sāk izdarīt gājie
         12 .
 
 eliozo:LV.TST.1981.8_9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.TST.1981" ;
     eliozo:olympiad "LV.TST" ;
     eliozo:olympiadCode "TST" ;
@@ -508,10 +556,13 @@ Atbildiet uz šo jautājumu, ja
         12 .
 
 eliozo:LV.VOL.1981.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -538,10 +589,13 @@ eliozo:LV.VOL.1981.10.1 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.1981.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -560,10 +614,13 @@ eliozo:LV.VOL.1981.10.2 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.1981.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -585,10 +642,13 @@ Vai var gadīties tā, ka abos četrstūros ierakstīti vieni un tie paši skait
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.1981.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -610,10 +670,13 @@ Pierādīt, ka starpība nevarēja būt $123451$."""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.1981.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -640,10 +703,13 @@ eliozo:LV.VOL.1981.10.5 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.VOL.1981.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -662,10 +728,13 @@ eliozo:LV.VOL.1981.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.1981.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -687,10 +756,13 @@ $AB=CD=10\\ \\mathrm{cm}$, $AC=BD=11\\ \\mathrm{cm}$, $AD=BC=15\\ \\mathrm{cm}$?
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.1981.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -712,10 +784,13 @@ Pierādīt, ka $abc\\ge 2R$."""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.1981.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -741,7 +816,13 @@ $$</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.1981.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -749,40 +830,42 @@ eliozo:LV.VOL.1981.11.5 a eliozo:Problem ;
     eliozo:problemGrade 11 ;
     eliozo:problemID "LV.VOL.1981.11.5" ;
     eliozo:problemPart eliozo:PART.LV.VOL.1981.11.5.A,
-        eliozo:PART.LV.VOL.1981.11.5.B,
-        eliozo:PART.LV.VOL.1981.11.5.C,
-        eliozo:PART.LV.VOL.1981.11.5.D ;
+        eliozo:PART.LV.VOL.1981.11.5.B ;
     eliozo:problemSolution eliozo:SOLN.LV.VOL.1981.11.5.SUB1 ;
     eliozo:problemText """Naturālu skaitļu virkni $(a_n)$ definē šādi:
 
-**(A)** $a_1$ -- patvaļīgs naturāls skaitlis,
-
-**(B)** $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.
+1. $a_1$ -- patvaļīgs naturāls skaitlis,
+2. $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.
 
 Pierādīt, ka šajā virknē
 
-**(C)** bezgalīgi daudzi locekļi nedalās ar $3$,
-
-**(D)** bezgalīgi daudzi locekļi dalās ar $3$."""@lv ;
+**(A)** bezgalīgi daudzi locekļi nedalās ar $3$,
+**(B)** bezgalīgi daudzi locekļi dalās ar $3$."""@lv ;
     eliozo:problemTextHtml """<p>Naturālu skaitļu virkni $(a_n)$ definē šādi:</p>
-<p><strong>(A)</strong> $a_1$ -- patvaļīgs naturāls skaitlis,</p>
-<p><strong>(B)</strong> $a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.</p>
+<ol>
+<li>$a_1$ -- patvaļīgs naturāls skaitlis,</li>
+<li>$a_{n+1}=a_n+2^{a_n}$, ja $n=1,2,\\ldots$.</li>
+</ol>
 <p>Pierādīt, ka šajā virknē</p>
-<p><strong>(C)</strong> bezgalīgi daudzi locekļi nedalās ar $3$,</p>
-<p><strong>(D)</strong> bezgalīgi daudzi locekļi dalās ar $3$.</p>"""@lv ;
+<p><strong>(A)</strong> bezgalīgi daudzi locekļi nedalās ar $3$,
+<strong>(B)</strong> bezgalīgi daudzi locekļi dalās ar $3$.</p>"""@lv ;
     eliozo:problemTimeID "1981" ;
     eliozo:problemYear 1981 ;
     eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:suffix "LV.VOL.1981.11" ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.VOL.1981.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -810,10 +893,13 @@ eliozo:LV.VOL.1981.8.1 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.VOL.1981.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -832,10 +918,13 @@ eliozo:LV.VOL.1981.8.2 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.VOL.1981.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -860,10 +949,13 @@ eliozo:LV.VOL.1981.8.3 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.VOL.1981.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -882,10 +974,13 @@ eliozo:LV.VOL.1981.8.4 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.VOL.1981.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -904,10 +999,13 @@ eliozo:LV.VOL.1981.8.5 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.VOL.1981.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -934,10 +1032,13 @@ eliozo:LV.VOL.1981.9.1 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.1981.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -959,10 +1060,13 @@ Vai var būt, ka plkst. $9^{00}$ attālums starp tām bija $36$ km, plkst. $10^{
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.1981.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -992,10 +1096,13 @@ kur “$+$” vai “$-$” zīmi katram konkrētam $n$ var brīvi izvēlēties.
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.1981.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -1017,10 +1124,13 @@ Pierādīt, ka no nokrāsotajiem nogriežņiem var izvēlēties trīs, kas nokr�
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.VOL.1981.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.VOL.1981" ;
     eliozo:olympiad "LV.VOL" ;
     eliozo:olympiadCode "VOL" ;
@@ -1146,20 +1256,20 @@ eliozo:PART.LV.VOL.1981.10.5.B a eliozo:ProblemPart ;
     eliozo:questionType "QTY_DecideExistence" .
 
 eliozo:PART.LV.VOL.1981.11.5.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:partLabel "A" ;
-    eliozo:partNumber 1 .
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_ProveUniversal" .
 
 eliozo:PART.LV.VOL.1981.11.5.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:partLabel "B" ;
-    eliozo:partNumber 2 .
-
-eliozo:PART.LV.VOL.1981.11.5.C a eliozo:ProblemPart ;
-    eliozo:partLabel "C" ;
-    eliozo:partNumber 3 .
-
-eliozo:PART.LV.VOL.1981.11.5.D a eliozo:ProblemPart ;
-    eliozo:partLabel "D" ;
-    eliozo:partNumber 4 .
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_ProveUniversal" .
 
 eliozo:PART.LV.VOL.1981.8.1.A a eliozo:ProblemPart ;
     eliozo:_questionType "QTY_ProveUniversal" ;
@@ -1917,29 +2027,26 @@ eliozo:SOLN.LV.VOL.1981.11.5.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-**(C)** Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.
-
+**(A)** Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.
 Bet tad $a_{m+2}=a_{m+1}+2^{a_{m+1}}$ nedalās ar $3$, jo $a_{m+1}$ dalās ar $3$, bet $2^{a_{m+1}}$ nedalās ar $3$.
-
 Iegūta pretruna, kas pierāda, ka virknē ir bezgalīgi daudz locekļu, kas nedalās ar $3$.
 
-**(D)** Aplūkosim divus gadījumus:
+**(B)** Aplūkosim divus gadījumus:
 
-**(A)** $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.
-
+1) $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.
 Ievērosim, ka $2^{2k}=4^k\\equiv 1^k\\equiv 1 \\pmod{3}$. Tātad $a_{m+1}\\equiv a_m+1 \\pmod{3}$; virknes locekļi pēc kārtas pieņems vērtības $0$, $1$, $2$ pēc moduļa $3$; tas nozīmē, ka katrs trešais loceklis dalīsies ar $3$.
 
-**(B)** $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\\cdot 4^k\\equiv 2\\cdot 1^k\\equiv 2 \\pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.
+2) $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\\cdot 4^k\\equiv 2\\cdot 1^k\\equiv 2 \\pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.
 
 Apgalvojums pierādīts."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p><strong>(C)</strong> Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.</p>
-<p>Bet tad $a_{m+2}=a_{m+1}+2^{a_{m+1}}$ nedalās ar $3$, jo $a_{m+1}$ dalās ar $3$, bet $2^{a_{m+1}}$ nedalās ar $3$.</p>
-<p>Iegūta pretruna, kas pierāda, ka virknē ir bezgalīgi daudz locekļu, kas nedalās ar $3$.</p>
-<p><strong>(D)</strong> Aplūkosim divus gadījumus:</p>
-<p><strong>(A)</strong> $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.</p>
-<p>Ievērosim, ka $2^{2k}=4^k\\equiv 1^k\\equiv 1 \\pmod{3}$. Tātad $a_{m+1}\\equiv a_m+1 \\pmod{3}$; virknes locekļi pēc kārtas pieņems vērtības $0$, $1$, $2$ pēc moduļa $3$; tas nozīmē, ka katrs trešais loceklis dalīsies ar $3$.</p>
-<p><strong>(B)</strong> $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\\cdot 4^k\\equiv 2\\cdot 1^k\\equiv 2 \\pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.</p>
+<p><strong>(A)</strong> Pieņemsim, ka virknē ir tikai galīgs skaits locekļu, kas nedalās ar $3$. Tad eksistē pēdējais loceklis $a_m$, kas nedalās ar $3$.
+Bet tad $a_{m+2}=a_{m+1}+2^{a_{m+1}}$ nedalās ar $3$, jo $a_{m+1}$ dalās ar $3$, bet $2^{a_{m+1}}$ nedalās ar $3$.
+Iegūta pretruna, kas pierāda, ka virknē ir bezgalīgi daudz locekļu, kas nedalās ar $3$.</p>
+<p><strong>(B)</strong> Aplūkosim divus gadījumus:</p>
+<p>1) $a_1$ ir pāra skaitlis; tad arī visi virknes locekļi ir pāra skaitļi.
+Ievērosim, ka $2^{2k}=4^k\\equiv 1^k\\equiv 1 \\pmod{3}$. Tātad $a_{m+1}\\equiv a_m+1 \\pmod{3}$; virknes locekļi pēc kārtas pieņems vērtības $0$, $1$, $2$ pēc moduļa $3$; tas nozīmē, ka katrs trešais loceklis dalīsies ar $3$.</p>
+<p>2) $a_1$ ir nepāra skaitlis; tad arī visi virknes locekļi ir nepāra skaitļi. Šajā gadījumā $2^{2k+1}=2\\cdot 4^k\\equiv 2\\cdot 1^k\\equiv 2 \\pmod{3}$, un virknes locekļi pēc moduļa $3$ mainīsies šādi: $0$, $2$, $1$, $0$, $\\ldots$. Arī šajā gadījumā katrs trešais virknes loceklis dalīsies ar $3$.</p>
 <p>Apgalvojums pierādīts.</p>"""@lv .
 
 eliozo:SOLN.LV.VOL.1981.8.1.SUB1 a eliozo:Solution ;

@@ -2,10 +2,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.AMO.1998.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -32,10 +35,13 @@ eliozo:LV.AMO.1998.10.1 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1998.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -54,10 +60,13 @@ eliozo:LV.AMO.1998.10.2 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1998.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -79,10 +88,13 @@ $$(x^2+x+1)^3+(x^2-2x-2)^3=(2x^2-x-1)^3.$$"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1998.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -101,10 +113,13 @@ eliozo:LV.AMO.1998.10.4 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1998.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -131,10 +146,13 @@ eliozo:LV.AMO.1998.10.5 a eliozo:Problem ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.1998.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -153,11 +171,14 @@ eliozo:LV.AMO.1998.11.1 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1998.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -188,10 +209,13 @@ $$x^2-y=\\sqrt{x-y}-\\frac{1}{2};$$
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1998.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -213,10 +237,13 @@ Pierādīt, ka $\\angle BAK=\\angle ACB$."""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1998.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -238,10 +265,13 @@ ja skaitļi $x$ un $y$ pieder dažādām daļām, tad skaitlis $x+y+xy$ neatroda
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1998.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -271,10 +301,13 @@ Cik dažādos veidos var sarīkot paaugstināšanu dienesta pakāpē un ordeņa 
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.1998.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -296,10 +329,13 @@ $$x^2+y^2=z^2.$$"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1998.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -321,10 +357,13 @@ $$1<\\frac{a}{d+a+b}+\\frac{b}{a+b+c}+\\frac{c}{b+c+d}+\\frac{d}{c+d+a}<2.$$"""@
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1998.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -343,10 +382,13 @@ eliozo:LV.AMO.1998.12.3 a eliozo:Problem ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1998.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -385,10 +427,13 @@ Vai, izpildot šādus gājienus, var panākt, lai
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1998.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -410,10 +455,13 @@ Atrodiet šo lielāko nepāra dalītāju summu!"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.1998.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -432,10 +480,13 @@ eliozo:LV.AMO.1998.5.1 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1998.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -462,10 +513,13 @@ eliozo:LV.AMO.1998.5.2 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1998.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -484,10 +538,14 @@ eliozo:LV.AMO.1998.5.3 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1998.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -506,10 +564,14 @@ eliozo:LV.AMO.1998.5.4 a eliozo:Problem ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1998.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -554,10 +616,13 @@ ja rūtiņas malas garums ir $1$? Kāsīši drīkst krustoties, bet nedrīkst da
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.1998.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -576,10 +641,14 @@ eliozo:LV.AMO.1998.6.1 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1998.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -606,10 +675,13 @@ eliozo:LV.AMO.1998.6.2 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1998.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -628,10 +700,13 @@ eliozo:LV.AMO.1998.6.3 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1998.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -655,10 +730,14 @@ eliozo:LV.AMO.1998.6.4 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1998.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -677,10 +756,13 @@ eliozo:LV.AMO.1998.6.5 a eliozo:Problem ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.1998.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -699,10 +781,13 @@ eliozo:LV.AMO.1998.7.1 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1998.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -712,14 +797,15 @@ eliozo:LV.AMO.1998.7.2 a eliozo:Problem ;
     eliozo:problemPart eliozo:PART.LV.AMO.1998.7.2.A,
         eliozo:PART.LV.AMO.1998.7.2.B ;
     eliozo:problemSolution eliozo:SOLN.LV.AMO.1998.7.2.SUB1 ;
-    eliozo:problemText """Rindā stāv $n$ dažāda auguma skolnieki. Pats kreisais no tiem ir īsāks par pašu labējo. Vai noteikti atradīsies tāds skolnieks, kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdevumu, ja
+    eliozo:problemText """Rindā stāv $n$ dažāda auguma skolnieki. Pats kreisais no tiem ir īsāks par pašu labējo. Vai noteikti atradīsies tāds skolnieks, 
+kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdevumu, ja
 
-**(A)** $n=10$,
-
+**(A)** $n=10$,  
 **(B)** $n=11$."""@lv ;
-    eliozo:problemTextHtml """<p>Rindā stāv $n$ dažāda auguma skolnieki. Pats kreisais no tiem ir īsāks par pašu labējo. Vai noteikti atradīsies tāds skolnieks, kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdevumu, ja</p>
-<p><strong>(A)</strong> $n=10$,</p>
-<p><strong>(B)</strong> $n=11$.</p>"""@lv ;
+    eliozo:problemTextHtml """<p>Rindā stāv $n$ dažāda auguma skolnieki. Pats kreisais no tiem ir īsāks par pašu labējo. Vai noteikti atradīsies tāds skolnieks, 
+kura kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi? Atrisināt uzdevumu, ja</p>
+<p><strong>(A)</strong> $n=10$,<br />
+<strong>(B)</strong> $n=11$.</p>"""@lv ;
     eliozo:problemTimeID "1998" ;
     eliozo:problemYear 1998 ;
     eliozo:problem_number "None" ;
@@ -729,10 +815,13 @@ eliozo:LV.AMO.1998.7.2 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1998.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -751,10 +840,13 @@ eliozo:LV.AMO.1998.7.3 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1998.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -773,10 +865,13 @@ eliozo:LV.AMO.1998.7.4 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1998.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -803,10 +898,13 @@ eliozo:LV.AMO.1998.7.5 a eliozo:Problem ;
     eliozo:suggestedGrade 7 .
 
 eliozo:LV.AMO.1998.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -825,10 +923,14 @@ eliozo:LV.AMO.1998.8.1 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1998.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "NT" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -847,10 +949,13 @@ eliozo:LV.AMO.1998.8.2 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1998.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -869,10 +974,13 @@ eliozo:LV.AMO.1998.8.3 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1998.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -891,10 +999,14 @@ eliozo:LV.AMO.1998.8.4 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1998.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb",
+        "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -913,10 +1025,13 @@ eliozo:LV.AMO.1998.8.5 a eliozo:Problem ;
     eliozo:suggestedGrade 8 .
 
 eliozo:LV.AMO.1998.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -935,10 +1050,13 @@ eliozo:LV.AMO.1998.9.1 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1998.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -957,10 +1075,13 @@ eliozo:LV.AMO.1998.9.2 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1998.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -979,10 +1100,13 @@ eliozo:LV.AMO.1998.9.3 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1998.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -1001,10 +1125,13 @@ eliozo:LV.AMO.1998.9.4 a eliozo:Problem ;
     eliozo:suggestedGrade 9 .
 
 eliozo:LV.AMO.1998.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.1998" ;
     eliozo:olympiad "LV.AMO" ;
     eliozo:olympiadCode "AMO" ;
@@ -1332,9 +1459,11 @@ eliozo:SOLN.LV.AMO.1998.5.1.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+Ja divu naturālu skaitļu summa ir $1001$, tad viens no tiem ir pāra un otrs nepāra skaitlis. 
+Tādēļ to reizinājums būs pāra skaitlis un tas nevar būt $8991$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p>Ja divu naturālu skaitļu summa ir $1001$, tad viens no tiem ir pāra un otrs nepāra skaitlis. 
+Tādēļ to reizinājums būs pāra skaitlis un tas nevar būt $8991$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.5.2.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.5.2.SUB1" ;
@@ -1350,9 +1479,30 @@ eliozo:SOLN.LV.AMO.1998.5.3.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+Izrakstīsim dažus pirmos skaitļus, kam ciparu summa dalās ar $5$: 
+
+$$5;\\, 14;\\, 19;\\, 23;\\, 28;\\, 32;\\, 37;\\, 41;\\, 46;\\, 50;\\, 55;\\, 64;\\, 69; \\ldots$$
+
+Šos skaitļus var sadalīt pa pāriem tā, ka katrā desmitā 
+(intervālā $[10;19]$, $[20; 29]$, $[30; 39]$ utt.) ir tieši divi skaitļi ar vajadzīgo 
+ciparu summu: $(14;19)$, $(23; 28)$ utt. Ja viens no tiem beidzas ar ciparu $0,1,2,3,4$, 
+tad otrs beidzas attiecīgi ar ciparu $5,6,7,8,9$. 
+Pēdējais šāds pāris būs $(1991; 1996)$. 
+
+Pavisam ir $199$ pāri un vēl arī pats pirmais skaitlis ar ciparu summu $=5$, kuram pāra nav ($5$). 
+Tadēļ ir pavisam $2 \\cdot 199 + 1 = 399$ skaitļi, kam ciparu summa dalās ar $5$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p>Izrakstīsim dažus pirmos skaitļus, kam ciparu summa dalās ar $5$: </p>
+<p>$$5;\\, 14;\\, 19;\\, 23;\\, 28;\\, 32;\\, 37;\\, 41;\\, 46;\\, 50;\\, 55;\\, 64;\\, 69; \\ldots$$
+
+Šos skaitļus var sadalīt pa pāriem tā, ka katrā desmitā 
+(intervālā $[10;19]$, $[20; 29]$, $[30; 39]$ utt.) ir tieši divi skaitļi ar vajadzīgo 
+ciparu summu: $(14;19)$, $(23; 28)$ utt. Ja viens no tiem beidzas ar ciparu $0,1,2,3,4$, 
+tad otrs beidzas attiecīgi ar ciparu $5,6,7,8,9$. 
+Pēdējais šāds pāris būs $(1991; 1996)$. 
+
+Pavisam ir $199$ pāri un vēl arī pats pirmais skaitlis ar ciparu summu $=5$, kuram pāra nav ($5$). 
+Tadēļ ir pavisam $2 \\cdot 199 + 1 = 399$ skaitļi, kam ciparu summa dalās ar $5$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.5.4.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.5.4.SUB1" ;
@@ -1377,9 +1527,15 @@ eliozo:SOLN.LV.AMO.1998.6.1.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+Pamatosim, ka šī reizinājuma beigās nav nevienas nulles. 
+Lai skaitlis beigtos ar vienu (divām, trim utt.) nullēm, tam jādalās ar $10$ jeb jābūt pāra skaitlim. 
+Toties, reizinot tikai nepāra skaitļus, rezultāts vienmēr ir nepāra skaitlis, kas vienmēr beidzas 
+ar kādu nepāra ciparu $1,3,5,7,9$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p>Pamatosim, ka šī reizinājuma beigās nav nevienas nulles. 
+Lai skaitlis beigtos ar vienu (divām, trim utt.) nullēm, tam jādalās ar $10$ jeb jābūt pāra skaitlim. 
+Toties, reizinot tikai nepāra skaitļus, rezultāts vienmēr ir nepāra skaitlis, kas vienmēr beidzas 
+ar kādu nepāra ciparu $1,3,5,7,9$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.6.2.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.6.2.SUB1" ;
@@ -1395,9 +1551,32 @@ eliozo:SOLN.LV.AMO.1998.6.3.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+Aplūkojam tortes daudzumu, ko var apēst viens, divi, utt. rīmas tieši $1$ dienā - un pirmkārt 
+izvēlēsimies tos, kuri ēd visātrāk. 
+Iegūstam $1/3$, $1/3+1/4$, $1/3 + 1/4 + 1/5$, utt. 
+Ievērojam, ka 
+
+$$\\frac{1}{3} + \\frac{1}{4} + \\frac{1}{5} + \\frac{1}{6} = \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{5} = \\frac{3}{4} + \\frac{1}{5} = \\frac{19}{20}.$$
+
+Jau nākamais rīma, kurš 1 dienā apēstu $1/7$ no tortes pārsniegs trūkstošo $1/20$ - un 
+pirmie pieci rīmas $1$ pilnā dienā apēstu vairāk nekā $1$ torti. Tāpēc vienai tortei viņiem vajadzēs 
+mazāk nekā $1$ pilnu dienu. 
+
+Secinām, ka mazākais skaits ir pieci, bet ar četriem nepietiek, jo pat, izvēloties ātrākos, 
+viņi 1 dienā apēstu tikai $19/20 = 0.95$ no tortes."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p>Aplūkojam tortes daudzumu, ko var apēst viens, divi, utt. rīmas tieši $1$ dienā - un pirmkārt 
+izvēlēsimies tos, kuri ēd visātrāk. 
+Iegūstam $1/3$, $1/3+1/4$, $1/3 + 1/4 + 1/5$, utt. 
+Ievērojam, ka </p>
+<p>$$\\frac{1}{3} + \\frac{1}{4} + \\frac{1}{5} + \\frac{1}{6} = \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{5} = \\frac{3}{4} + \\frac{1}{5} = \\frac{19}{20}.$$
+
+Jau nākamais rīma, kurš 1 dienā apēstu $1/7$ no tortes pārsniegs trūkstošo $1/20$ - un 
+pirmie pieci rīmas $1$ pilnā dienā apēstu vairāk nekā $1$ torti. Tāpēc vienai tortei viņiem vajadzēs 
+mazāk nekā $1$ pilnu dienu. 
+
+Secinām, ka mazākais skaits ir pieci, bet ar četriem nepietiek, jo pat, izvēloties ātrākos, 
+viņi 1 dienā apēstu tikai $19/20 = 0.95$ no tortes.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.6.4.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.6.4.SUB1" ;
@@ -1422,18 +1601,85 @@ eliozo:SOLN.LV.AMO.1998.7.1.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+Pamatosim šādu apgalvojumu: Ja divi skaitļi $m$ un $n$ abi dod atlikumu $1$, dalot ar $6$, tad arī to reizinājums $mn$ dod atlikumu $1$, dalot ar $6$. 
+
+Pierādījums: Izteiksim skaitļus $m = 6p+1$ un $n = 6q + 1$, kur $p,q$ ir veseli skaitļi. Tā var izteikt, jo abi tie ir par $1$ lielāki nekā skaitļi, kas dalās ar $6$. 
+Reizinājums $mn = (6p+1)(6q+1) = 36pq + 6p + 6q + 1$. Šajā izteiksmē $36pq + 6p + 6q = 6(6pq + p + q)$ dalās ar $6$. Tāpēc reizinājums $mn$ ir skaitlis, 
+kas dalās ar $6$ plus $1$ (tātad dod atlikumu $1$). 
+
+No šī apgalvojuma seko, ka $(6 \\cdot a+1)(6 \\cdot b+1)$ un $(6 \\cdot c+1)(6 \\cdot d+1)$ arī dod atlikumu $1$, dalot ar $6$. 
+Arī to reizinājums $(6 \\cdot a+1)(6 \\cdot b+1)(6 \\cdot c+1)(6 \\cdot d+1)$ dod atlikumu $1$. Atņemot $1$ no šāda skaitļa dod 
+rezultātu, kas dalās ar $6$ bez atlikuma."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p>Pamatosim šādu apgalvojumu: Ja divi skaitļi $m$ un $n$ abi dod atlikumu $1$, dalot ar $6$, tad arī to reizinājums $mn$ dod atlikumu $1$, dalot ar $6$. </p>
+<p>Pierādījums: Izteiksim skaitļus $m = 6p+1$ un $n = 6q + 1$, kur $p,q$ ir veseli skaitļi. Tā var izteikt, jo abi tie ir par $1$ lielāki nekā skaitļi, kas dalās ar $6$. 
+Reizinājums $mn = (6p+1)(6q+1) = 36pq + 6p + 6q + 1$. Šajā izteiksmē $36pq + 6p + 6q = 6(6pq + p + q)$ dalās ar $6$. Tāpēc reizinājums $mn$ ir skaitlis, 
+kas dalās ar $6$ plus $1$ (tātad dod atlikumu $1$). </p>
+<p>No šī apgalvojuma seko, ka $(6 \\cdot a+1)(6 \\cdot b+1)$ un $(6 \\cdot c+1)(6 \\cdot d+1)$ arī dod atlikumu $1$, dalot ar $6$. 
+Arī to reizinājums $(6 \\cdot a+1)(6 \\cdot b+1)(6 \\cdot c+1)(6 \\cdot d+1)$ dod atlikumu $1$. Atņemot $1$ no šāda skaitļa dod 
+rezultātu, kas dalās ar $6$ bez atlikuma.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.7.2.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.7.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-TBD (atrisinājums nav pieejams)"""@lv ;
+**(A)** Izveidosim tādu skolēnu garumu virkni tā, lai katriem trim skolēniem $a, b, c$, kuri stāv 
+šajā virknē pēc kārtas, izpildītos nevienādība $a > c$.
+
+$$5;\\; 10;\\; 4;\\; 9;\\; 3;\\; 8;\\; 2;\\; 7;\\; 1;\\; 6.$$
+
+Šeit svarīga ir tikai skaitļu secība; ja vēlamies reālus skolēnu garumus centimetros, var visiem skaitļiem 
+pieskaitīt, piemēram, $160$. 
+Esam pamatojuši, ka ir iespējami $10$ skolēni ar dažādiem garumiem, starp kuriem neatrodas skolēns, kura
+kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi, bet pats kreisais skolēns ($5$ vienības garš) ir īsāks nekā pats 
+labējais skolēns ($6$ vienības garš).
+
+
+**(B)** Jā, noteikti atradīsies skolnieks, kura kreisais kaimiņš ir īsāks par labo kaimiņu. 
+Pamatosim no pretējā un pieņemsim, ka vienmēr kreisais kaimiņš ir garāks par labo kaimiņu, jo viņu garumi visi ir dažādi. 
+Apzīmēsim skolnieku garumus ar $a_1,a_2,a_3,\\ldots,a_{10},a_{11}$. 
+
+* Skolnieka $a_2$ kreisais kaimiņš $a_1$ ir garāks par labo kaimiņu $a_3$ ($a_1 > a_3$),
+* Skolnieka $a_4$ kreisais kaimiņš $a_3$ ir garāks par labo kaimiņu $a_5$ ($a_3 > a_5$),
+* Skolnieka $a_6$ kreisais kaimiņš $a_5$ ir garāks par labo kaimiņu $a_7$ ($a_5 > a_7$),
+* Skolnieka $a_8$ kreisais kaimiņš $a_7$ ir garāks par labo kaimiņu $a_9$ ($a_7 > a_9$),
+* Skolnieka $a_{10}$ kreisais kaimiņš $a_9$ ir garāks par labo kaimiņu $a_{11}$ ($a_9 > a_{11}$). 
+
+Izrakstām visas nevienādības starp skolēniem nepāra vietās: 
+
+$$a_1 > a_3 > a_5 > a_7 > a_9 > a_{11}.$$ 
+
+Šajā gadījumā iegūstam $a_1 > a_{11}$, kas ir pretruna ar to, ka pats kreisais ir īsāks par pašu labējo. 
+Tādēļ nevarēja pieņemt, ka katram skolēnam kreisais kaimiņš ir garāks par labo kaimiņu."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>TBD (atrisinājums nav pieejams)</p>"""@lv .
+<p><strong>(A)</strong> Izveidosim tādu skolēnu garumu virkni tā, lai katriem trim skolēniem $a, b, c$, kuri stāv 
+šajā virknē pēc kārtas, izpildītos nevienādība $a &gt; c$.</p>
+<p>$$5;\\; 10;\\; 4;\\; 9;\\; 3;\\; 8;\\; 2;\\; 7;\\; 1;\\; 6.$$
+
+Šeit svarīga ir tikai skaitļu secība; ja vēlamies reālus skolēnu garumus centimetros, var visiem skaitļiem 
+pieskaitīt, piemēram, $160$. 
+Esam pamatojuši, ka ir iespējami $10$ skolēni ar dažādiem garumiem, starp kuriem neatrodas skolēns, kura
+kaimiņš pa kreisi īsāks nekā viņa kaimiņš pa labi, bet pats kreisais skolēns ($5$ vienības garš) ir īsāks nekā pats 
+labējais skolēns ($6$ vienības garš).
+
+
+**(B)** Jā, noteikti atradīsies skolnieks, kura kreisais kaimiņš ir īsāks par labo kaimiņu. 
+Pamatosim no pretējā un pieņemsim, ka vienmēr kreisais kaimiņš ir garāks par labo kaimiņu, jo viņu garumi visi ir dažādi. 
+Apzīmēsim skolnieku garumus ar $a_1,a_2,a_3,\\ldots,a_{10},a_{11}$. 
+
+* Skolnieka $a_2$ kreisais kaimiņš $a_1$ ir garāks par labo kaimiņu $a_3$ ($a_1 &gt; a_3$),
+* Skolnieka $a_4$ kreisais kaimiņš $a_3$ ir garāks par labo kaimiņu $a_5$ ($a_3 &gt; a_5$),
+* Skolnieka $a_6$ kreisais kaimiņš $a_5$ ir garāks par labo kaimiņu $a_7$ ($a_5 &gt; a_7$),
+* Skolnieka $a_8$ kreisais kaimiņš $a_7$ ir garāks par labo kaimiņu $a_9$ ($a_7 &gt; a_9$),
+* Skolnieka $a_{10}$ kreisais kaimiņš $a_9$ ir garāks par labo kaimiņu $a_{11}$ ($a_9 &gt; a_{11}$). 
+
+Izrakstām visas nevienādības starp skolēniem nepāra vietās: 
+
+$$a_1 &gt; a_3 &gt; a_5 &gt; a_7 &gt; a_9 &gt; a_{11}.$$ 
+
+Šajā gadījumā iegūstam $a_1 &gt; a_{11}$, kas ir pretruna ar to, ka pats kreisais ir īsāks par pašu labējo. 
+Tādēļ nevarēja pieņemt, ka katram skolēnam kreisais kaimiņš ir garāks par labo kaimiņu.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.1998.7.3.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.AMO.1998.7.3.SUB1" ;

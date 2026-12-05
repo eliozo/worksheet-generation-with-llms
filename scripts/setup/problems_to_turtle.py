@@ -5,13 +5,13 @@ Usage:
 
 The defaults are relative to this script's directory; paths given on the
 command line are relative to the current working directory.
-See rdf_problems.yaml for the config format.
+See rdf_problems.yaml for the config format; problem_collections.py expands it
+(the same expansion is used by eliozo_dao.import_problems in qualification-project).
 """
 import argparse
 import csv
 import glob
 import os
-import re
 import sys
 
 import yaml
@@ -21,6 +21,8 @@ project_root = os.path.abspath(os.path.join(current_dir, '../..'))
 sys.path.insert(0, project_root)
 
 from scripts.eliozo_client import EliozoClient
+sys.path.insert(0, current_dir)
+import problem_collections  # noqa: E402  (the single reader of rdf_problems.yaml)
 
 DEFAULT_CONFIG = os.path.join(current_dir, 'rdf_problems.yaml')
 DEFAULT_OUTPUT = os.path.join(current_dir, 'rdf_problems')
@@ -29,67 +31,15 @@ CSV_HEADER = ['Repo', 'Source URL', 'ContentFile', 'Migration type',
               'Olimpiādes/krājumi', 'Publish']
 
 
-def parse_years(spec):
-    """Accept 2022, "1974-2026" or a list of years/ranges; return sorted ints."""
-    items = spec if isinstance(spec, list) else [spec]
-    years = set()
-    for item in items:
-        m = re.fullmatch(r'\s*(\d{4})\s*(?:-\s*(\d{4})\s*)?', str(item))
-        if not m:
-            raise ValueError(f'Invalid year specification: {item!r}')
-        start = int(m.group(1))
-        end = int(m.group(2) or start)
-        if end < start:
-            raise ValueError(f'Year range runs backwards: {item!r}')
-        years.update(range(start, end + 1))
-    return sorted(years)
-
-
-def collection_items(name, coll):
-    """Return a list of (key, dir_name) for a collection."""
-    if 'dirs' in coll:
-        return [(str(d), str(d)) for d in coll['dirs']]
-    if 'years' not in coll:
-        raise ValueError(f'Collection {name} needs either "dirs" or "years"')
-    pattern = coll.get('pattern', name.lower().replace('.', '-') + '-{year}')
-    skip = {int(y) for y in coll.get('skip', [])}
-    split = {int(y): [str(s) for s in parts] for y, parts in (coll.get('split') or {}).items()}
-    items = []
-    for year in parse_years(coll['years']):
-        if year in skip:
-            continue
-        for suffix in split.get(year, ['']):
-            key = f'{year}{suffix}'
-            items.append((key, pattern.format(year=key)))
-    return items
-
-
 def expand_config(config):
     """Expand the YAML config into rows matching the old spreadsheet columns."""
-    defaults = config.get('defaults') or {}
     rows = []
-    for name, coll in (config.get('collections') or {}).items():
-        coll = coll or {}
-        repo = coll.get('repo', defaults.get('repo', '')).rstrip('/')
-        if repo.endswith('.git'):
-            repo = repo[:-4]
-        branch = coll.get('branch', defaults.get('branch', 'master'))
-        path = coll.get('path', f"{defaults.get('base_path', '').strip('/')}/{name}").strip('/')
-        coll_publish = coll.get('publish', True)
-        overrides = {str(k): v or {} for k, v in (coll.get('overrides') or {}).items()}
-
-        for key, dir_name in collection_items(name, coll):
-            opts = {'master': coll.get('master', defaults.get('master', 'lv')),
-                    'markdown': coll.get('markdown', []),
-                    'publish': coll_publish}
-            opts.update(overrides.get(dir_name, {}))
-            opts.update(overrides.get(key, {}))
-
-            source_url = f'{repo}/tree/{branch}/{path}/{dir_name}'
-            publish = 'Yes' if opts['publish'] else 'No'
-            files = [(opts['master'], 'Master')] + [(lang, 'Markdown') for lang in opts['markdown']]
-            for lang, migration in files:
-                rows.append([repo + '.git', source_url, f'content_{lang}', migration, dir_name, publish])
+    for d in problem_collections.expand_config(config):
+        source_url = f'{d.repo}/tree/{d.branch}/{d.rel_path}'
+        publish = 'Yes' if d.publish else 'No'
+        for lang, is_master in d.languages:
+            rows.append([d.repo + '.git', source_url, f'content_{lang}',
+                         'Master' if is_master else 'Markdown', d.dir_name, publish])
     return rows
 
 

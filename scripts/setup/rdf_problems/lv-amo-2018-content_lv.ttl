@@ -2,6 +2,8 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eliozo:LV.AMO.2018.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -29,6 +31,8 @@ laukums ir naturāls skaitlis!</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.2018.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -58,6 +62,8 @@ atšķiras izdarīto lēcienu secība.)</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.2018.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -85,6 +91,8 @@ $MN$ garums ir vienāds ar pusi no trijstūra $ABC$ perimetra!</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.2018.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -114,6 +122,8 @@ eliozo:LV.AMO.2018.10.4 a eliozo:Problem ;
         eliozo:PolynomialDifferenceDivisibility .
 
 eliozo:LV.AMO.2018.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -145,6 +155,8 @@ vienu šādu četru naudaszīmju komplektu!</p>"""@lv ;
     eliozo:suggestedGrade 10 .
 
 eliozo:LV.AMO.2018.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -171,6 +183,8 @@ $1^{3}+2^{3}+3^{3}+\\cdots+n^{3}=(1+2+3+\\cdots+n)^{2}$.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2018.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -203,6 +217,8 @@ $1 \\times 4$.</p>
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2018.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -232,6 +248,8 @@ $\\sphericalangle QAR=2 \\sphericalangle XAY$.</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2018.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -256,6 +274,8 @@ eliozo:LV.AMO.2018.11.4 a eliozo:Problem ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2018.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -282,6 +302,8 @@ Aprēķināt šī trijstūra laukumu!</p>"""@lv ;
     eliozo:suggestedGrade 11 .
 
 eliozo:LV.AMO.2018.12.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -308,6 +330,8 @@ $$\\log _{81} 96=\\frac{14-\\log _{48} 54}{16 \\log _{48} 54-4}$$"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2018.12.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -337,6 +361,8 @@ dažādi.)</p>"""@lv ;
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2018.12.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -371,6 +397,8 @@ $EBD^{\\prime}$ ievilktās riņķa līnijas rādiusu!</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2018.12.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -397,6 +425,8 @@ ciparus. Zināms, ka $A+B=10^{45}$. Pierādīt, ka gan $A$, gan $B$ dalās ar $5
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2018.12.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_questionType "QTY_DecideExistence",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -436,6 +466,8 @@ trijstūris?</p>
     eliozo:suggestedGrade 12 .
 
 eliozo:LV.AMO.2018.5.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumericalEstimation" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem" ;
     eliozo:_hasSolutionConcept "DirectProportion",
@@ -473,6 +505,8 @@ burkā, ja Artūrs apēdīs visus atlikušos gurķīšus? (Artūrs ēda tikai gu
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2018.5.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteEnumeration",
         "PeriodicSequence" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof" ;
@@ -521,6 +555,8 @@ Kāds ir $999.$ loceklis Raimonda virknē un kāds - Laines virknē?</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2018.5.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim" ;
     eliozo:_hasSolutionConcept "Coloring",
         "ExistenceVsUniversal",
@@ -554,6 +590,8 @@ vertikāli) būtu vismaz viena iekrāsota rūtiņa?</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2018.5.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteEnumeration",
         "NumberConstruction",
         "ParityArgument",
@@ -614,6 +652,8 @@ skaitlis?</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2018.5.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ExhaustiveEnumerationOfCases" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
@@ -655,6 +695,8 @@ naudaszīmju komplektu!</p>"""@lv ;
     eliozo:suggestedGrade 5 .
 
 eliozo:LV.AMO.2018.6.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ParallelogramProperties",
         "ScalingByLinearRatio" ;
     eliozo:_hasReasoningMistake "WrongAreaProportionality" ;
@@ -693,6 +735,8 @@ $25~\\mathrm{cm^{2}}$.</p>"""@lv ;
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2018.6.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ParityArgument",
         "PeriodicSequence" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof" ;
@@ -740,6 +784,8 @@ Kāds ir $1000.$ loceklis Viļņa virknē un kāds - Armanda virknē?</p>"""@lv 
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2018.6.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "PackingDisjointShapes",
         "ProofByContradiction" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
@@ -778,6 +824,8 @@ nevarētu izgriezt $2 \\times 3$ rūtiņu taisnstūri, kam visas rūtiņas ir ba
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2018.6.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumberConstruction" ;
     eliozo:_hasSolutionConcept "DigitRepresentation",
         "ExistenceVsUniversal",
@@ -811,6 +859,8 @@ burti apzīmē vienādus ciparus, dažādi -- dažādus, turklāt $A$ nav $0$.</
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2018.6.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "ExhaustiveEnumerationOfCases" ;
     eliozo:_hasReasoningMistake "ConfusingOrderedVsUnorderedSelections",
@@ -871,6 +921,8 @@ iegūt tieši tikpat dažādos veidos, kā metot divus parastus metamos kauliņu
     eliozo:suggestedGrade 6 .
 
 eliozo:LV.AMO.2018.7.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "RuleOfProductIndependentChoices",
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConfusingOrderedVsUnorderedSelections",
@@ -910,6 +962,8 @@ cipariem $2,\\ 0,\\ 1,\\ 8$ ?</p>"""@lv ;
         eliozo:RuleOfSum .
 
 eliozo:LV.AMO.2018.7.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "DetectPeriodInRecursiveSequence",
         "EquivalentTransformationsOfEquationsAndInequalities" ;
     eliozo:_hasReasoningMistake "CircularReasoningOrAssumingTheConclusion",
@@ -951,6 +1005,8 @@ locekļu summu!</p>"""@lv ;
     eliozo:topic eliozo:SequencePeriodicity .
 
 eliozo:LV.AMO.2018.7.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "TriangleInequality" ;
     eliozo:_hasSolutionConcept "Triangle",
         "TriangleInequality" ;
@@ -984,6 +1040,8 @@ ka $CD&gt;\\frac{1}{2}(CA+CB-AB)$.</p>"""@lv ;
     eliozo:topic eliozo:TriangleInequality .
 
 eliozo:LV.AMO.2018.7.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "NumberConstruction" ;
     eliozo:_hasReasoningMistake "FactoringWithoutIntegerCondition",
         "UnstatedNumberSetAssumption" ;
@@ -1019,6 +1077,8 @@ $(n-2021)(n-2018)(n-2017)(n-2016)=2016$ būtu patiesa!</p>"""@lv ;
     eliozo:topic eliozo:NumTheoryEqualityToConstant .
 
 eliozo:LV.AMO.2018.7.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AreaCounting" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
@@ -1064,6 +1124,8 @@ spoguļattēlā.</p>
     eliozo:topic eliozo:SquareGridCutting .
 
 eliozo:LV.AMO.2018.8.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "UseStandardIdentities" ;
     eliozo:_hasReasoningMistake "UnjustifiedCancellationOrCombination" ;
     eliozo:_hasSolutionConcept "DiffOfSquaresFactoring",
@@ -1098,6 +1160,8 @@ $\\left(x^{2}-2 x+1\\right)\\left(x^{4}+1\\right)^{2}\\left(x^{2}+2x+1\\right)\\
     eliozo:topic eliozo:StandardIdentities .
 
 eliozo:LV.AMO.2018.8.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CompleteEnumeration",
         "PeriodicSequence" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof" ;
@@ -1139,6 +1203,8 @@ Kāds ir šīs virknes $2018.$ loceklis?</p>"""@lv ;
     eliozo:topic eliozo:SequencePeriodicity .
 
 eliozo:LV.AMO.2018.8.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AreaInvarianceAndDecomposition",
         "AuxiliaryLines",
         "ParallelogramProperties" ;
@@ -1180,6 +1246,8 @@ zināms, ka $ABCD$ laukums ir $100$.</p>"""@lv ;
         eliozo:ParallelogramArea .
 
 eliozo:LV.AMO.2018.8.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ConstructiveExampleForExistence",
         "FixedInvariantNumeric" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
@@ -1229,6 +1297,8 @@ centrālajā rūtiņā ir ierakstīts skaitlis $\\frac{n^{2}+1}{2}$, ja <strong>
         eliozo:ExpressionRegrouping .
 
 eliozo:LV.AMO.2018.8.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "PackingDisjointShapes",
         "ProofByContradiction" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
@@ -1281,6 +1351,8 @@ neiekrāsotas?</p>"""@lv ;
     eliozo:topic eliozo:SquareGrid .
 
 eliozo:LV.AMO.2018.9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "CaseAnalysisBySignOrInterval",
         "EquivalentTransformationsOfEquationsAndInequalities" ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
@@ -1325,6 +1397,8 @@ reālas saknes?</p>"""@lv ;
     eliozo:topic eliozo:QuadraticEquationRootConditions .
 
 eliozo:LV.AMO.2018.9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "ExhaustiveEnumerationOfCases",
         "RecursiveSequenceForCounting",
         "RuleOfSumDisjointCases" ;
@@ -1368,6 +1442,8 @@ trīs dažādos veidos: $4=1+1+1+1=1+3=3+1$.</p>"""@lv ;
     eliozo:topic eliozo:DefiningRecurrentSequences .
 
 eliozo:LV.AMO.2018.9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AngleChasing",
         "CyclicQuadrilateral",
         "IsoscelesTriangleProperties",
@@ -1413,6 +1489,8 @@ ir līdzīgi!</p>"""@lv ;
         eliozo:TriangleSimilarityAAA .
 
 eliozo:LV.AMO.2018.9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument",
         "CompleteEnumeration",
         "NumberConstruction" ;
@@ -1456,6 +1534,8 @@ un kuram neviens cipars nav $0$.</p>"""@lv ;
         eliozo:TotalOrderRelations .
 
 eliozo:LV.AMO.2018.9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "AreaInvarianceAndDecomposition",
         "ProofByContradiction" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
@@ -2593,8 +2673,8 @@ $\\log _{a} b=\\frac{\\log _{c} b}{\\log _{c} a}$. Ņemam $c=3$ un apzīmējam
 $\\log _{3} 2=x$. Tad</p>
 <p>$$\\log _{48} 54=\\frac{\\log _{3} 54}{\\log _{3} 48}=\\frac{\\log _{3}\\left(2 \\cdot 3^{3}\\right)}{\\log _{3}\\left(2^{4} \\cdot 3\\right)}=\\frac{\\log _{3} 2+3 \\log _{3} 3}{4 \\log _{3} 2+\\log _{3} 3}=\\frac{x+3}{4x+1}$$
 
-Izsakot $x$, iegūstam $4x \\log _{48} 54+\\log _{48} 54=x+3$ jeb 
-$x=\\frac{3-\\log _{48} 54}{4 \\log _{48} 54-1}$.
+Izsakot $x$, iegūstam $4x \\log <em>{48} 54+\\log </em>{48} 54=x+3$ jeb 
+$x=\\frac{3-\\log <em>{48} 54}{4 \\log </em>{48} 54-1}$.
 
 Līdz ar to
 

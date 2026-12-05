@@ -16,6 +16,9 @@ skaitlis $20112012$?
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -42,6 +45,9 @@ $4~\mathrm{cm}$, $7~\mathrm{cm}$ un $10~\mathrm{cm}$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -70,6 +76,9 @@ $q_{1} \leq q_{2} \leq q_{3} \leq 0$. Kādas ir iespējamās $q_{2}$ vērtības?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -99,6 +108,9 @@ $AB^{2}-BE^{2}+EC^{2}=AC^{2}$. Pierādīt, ka $AE \perp BC$!
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -141,6 +153,9 @@ figūras? Griezuma līnijām jāiet pa rūtiņu malām.
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom,Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -176,6 +191,9 @@ ir atrisinājums reālos skaitļos?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -207,6 +225,9 @@ Pierādīt, ka $S_{A_{1}B_{1}C_{1}}+S_{A_{2}B_{2}C_{2}}>S_{ABC}$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -249,6 +270,9 @@ ka skaitļa $N^{2}$ decimālajā pierakstā nav cipara $0$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -299,6 +323,9 @@ kauliņi $B$ un $C$ būtu samainīušies vietām?
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -332,6 +359,9 @@ rūtiņas, skat. 4.zīm.)
 * _questionType:B: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -366,6 +396,9 @@ $n^{4}+a$ ir salikts skaitlis visiem naturāliem skaitļiem $n>1$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -392,6 +425,9 @@ rūtiņas tabulā var būt iekrāsotas?
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -459,6 +495,9 @@ Kāda ir maksimālā šo daļu laukumu attiecība?
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -507,6 +546,9 @@ spēkā sakarība $a_{n}-\sqrt{a_{n+1}}=2$.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -552,6 +594,9 @@ Kurš no zēniem uzvarēs, pareizi spēlējot?
 * _questionType: QTY_DecideWinner
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -586,6 +631,9 @@ Atrast vienu šādu virkņu piemēru.
 * _questionType: QTY_ConstructExample
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Alg
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -610,6 +658,9 @@ centrs atrodas uz trijstūrim $ABC$ apvilktās riņķa līnijas.
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -656,6 +707,9 @@ $\lfloor 0.2 \rfloor =0$ utml.)
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: NT
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -693,6 +747,9 @@ Rūtiņas sauc par kaimiņu rūtiņām, ja tām ir kopīga mala.
 * _questionType:B: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Comb
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -736,6 +793,9 @@ uzzīmētos riņķus.
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
+* _domain: Geom
+* _domainSource: domains/prompt-v1
+* _domainModel: gpt-6.1-terra
 
 </small>
 
@@ -755,85 +815,3 @@ vismaz deviņus uzzīmētos riņķus.
 
 ![](LV.VOL.2012.12.5A.png)
 
-
-# <lo-sample/> LV.TST.2012.12.1
-
-Ar $S(x)$ apzīmēsim skaitļa $x$ ciparu summu. 
-Aprēķināt $S(S(S(2012^{2012})))$.
-
-<small>
-
-* topic:DivisibilityRulesForRemainders
-* topic:NumTheoryInequalityMethod
-* questionType:FindExample
-* _questionType: QTY_FindValue
-* _questionTypeSource: questionTypes2-v2/prompt-v1
-* _questionTypeModel: gpt-5.5
-
-</small>
-
-
-## Atrisinājums-1
-**Apgalvojums 1 (Vispārināta dalāmības pazīme ar 9):**  
-Katram naturālam $n$ ir spēkā sakarība
-$$n \equiv S(n)\;(\operatorname{mod} 9)$$
-($n$ ir kongruents ar savu ciparu summu $(\operatorname{mod} 9)$.)
-
-Noskaidrosim, kādai kongruences klasei pieder $2012^{2012}$, jeb
-kāds ir šī skaitļa atlikums, to dalot ar $9$. Iegūstam:  
-$$2012^{2012} \equiv 5^{2012} \equiv 5^2 5^{2010} \equiv 25 \cdot (5^6)^{335} \equiv 25 \equiv 7 \pmod {9}$$
-Izmantojām Eilera teorēmu: ja $\operatorname{gcd}(a,9) = 1$, tad $a^{\varphi(9)} \equiv 1\ \pmod {9}$,
-kur $\varphi(9) = 6$ ir Eilera funkcijas vērtība.
-
-Tā kā $2012^{2012} \equiv 7 \pmod 9$, tad arī $s_1 = S(2012^{2012})$, $s_2 = S(S(2012^{2012}))$
-un $s_3 = S(S(S(2012^{2012})))$ ir kongruenti ar $7$ -- . Citiem vārdiem,
-skaitlis $s_3 = S(S(S(2012^{2012})))$ dod atlikumu $7$, dalot ar $9$ jeb
-$s_3$ ciparu summa dod atlikumu $7$, dalot ar $9$.
-Pamatosim, ka $s_3 = S(S(S(2012^{2012})))$ vienāds ar $7$.
-
-Lai par to pārliecinātos, izrakstīsim virkni apgalvojumu:
-
-**Apgalvojums 2:**  
-Mazākais naturālais skaitlis $n \equiv 7\ \pmod 9$, kam
-$S(n) > 7$, ir $79$.  
-*Pierādījums:* Izrakstām dažus mazākos naturālos skaitļus, kuri dod atlikumu $7$,
-dalot ar $9$:  
-$$7, 16, 25, 34, 43, 52, 61, 70, 79, \ldots$$
-Viegli redzēt, ka $79$ ir pirmais skaitlis šajā virknē, kuram ciparu summa ir nevis $7$,
-bet $16$. $\square$
-
-**Apgalvojums 3:**  
-Mazākais naturālais skaitlis $n \equiv 7\ \pmod 9$, kam
-$S(S(n)) > 7$ ir $799999999$.  
-*Pierādījums:* Jāatrod mazākais $n$, kuram $S(n) \equiv 7 \pmod 9$,
-bet $S(n) > 7$. Saskaņā ar iepriekšējo apgalvojumu, mazākā ciparu summa $S(n)$ ar šādu
-īpašību ir $79$. Mazākais ciparu skaits skaitlī, kura ciparu summa ir $79$ ir deviņi cipari.
-Summu $79$ var iegūt divos veidos:
-$79 = 9+9+9+9+9+9+9+9+7$ vai arī $79 = 9+9+9+9+9+9+9+8+8$. 
-Mazākais deviņciparu skaitlis ir tas, kura pirmais cipars ir mazākais iespējamais,
-t.i. "7".
-
-Tā kā, skaitlim pieaugot par $1$, tā ciparu summa var palielināties ne vairāk kā par $1$,
-nevarēs gadīties tā, ka mazākais naturālais skaitlis $n$
-(kam $n \equiv 7\;(\operatorname{mod} 9)$ un $S(S(n)) > 7$)
-būs ar ciparu summu, kas lielāka par $79$, jo ciparu summa $79$ tiks sasniegta pirms
-lielākas ciparu summas. $\square$
-
-**Apgalvojums 4:**   
-Ir spēkā nevienādība $S(2012^{2012}) < 8 \cdot 10^8 - 1$.  
-*Pierādījums:* Novērtēsim skaitli $2012^{2012}$ no augšas:
-$$\begin{array}{l}
-2012^{2012} < 2100^{2012} = 2100^2 2100^{2010} = 2100^2 (2100^3)^{670} = \\
-= 441 \cdot 100^2 \cdot (9261 \cdot 10^6)^{670} < 441 \cdot 10^4 \cdot (10^{10})^{670} = \\
-= 441 \cdot 10^4 \cdot 10^{6700} < 1000 \cdot 10^{6704} = 10^{6707}.\\
-\end{array}$$
-Esam ieguvuši, ka skaitļa $2012^{2012}$ decimālpierakstā ir ne vairāk kā $6707$ cipari,
-jo šis skaitlis ir mazāks par $10^{6707}$. Tādēļ šī skaitļa ciparu summa
-nevar pārsniegt $9 	\cdot 6707 = 60363$, jo neviens cipars nav lielāks par $9$.
-Šis ciparu summas novērtējums ir daudz mazāks nekā $8 \cdot 10^8 - 1$. $\square$
-
-* Saskaņā ar Apgalvojumu 3, $S(2012^{2012}) < 799999999$.
-* Saskaņā ar Apgalvojumu 2, $S(S(2012^{2012})) < 79$.
-* Saskaņā ar Apgalvojumu 1, $S(S(S(2012^{2012}))) = 7$.
-
-*Atbilde.* $S(S(S(2012^{2012}))) = 7$.
