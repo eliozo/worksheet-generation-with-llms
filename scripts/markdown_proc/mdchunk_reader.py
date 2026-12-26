@@ -328,6 +328,26 @@ def add_question_types(g, title, problem_node, section, problem_text_md):
     add_types(problem_node, '')
 
 
+# Former concept keys, replaced by "statementConcept" and "solutionConcept:{num}:"
+OBSOLETE_CONCEPT_KEYS = {'concepts', '_hasSolutionConcept'}
+
+
+def add_solution_concepts(g, title, section, solution_nums):
+    """Link solutions to the concepts they use.
+
+    "* solutionConcept:2:TRM_PrimeNumbers,TRM_GCD" in the metadata of a problem adds
+    eliozo:solutionConcept from eliozo:SOLN.<problemID>.SUB2 to both concepts.
+    solution_nums are the numbers of the solutions found in the problem's text.
+    """
+    for num, concepts in ProblemMarkdownParser.extract_part_values(section, 'solutionConcept').items():
+        if not num.isdigit() or int(num) not in solution_nums:
+            print(f"***** WARNING: ***** {title}: solutionConcept '{num}' does not match any solution; ignored {concepts}")
+            continue
+        solution_node = rdflib.URIRef(eliozo_ns + f"SOLN.{title}.SUB{int(num)}")
+        for concept in concepts:
+            add_problem_topiclike_prop(g, solution_node, 'solutionConcept', concept)
+
+
 def process_metadata(g, problem_node, meta_dict):
     # Handle _subdomain logic
     subdomains = meta_dict.get('subdomain', [])
@@ -350,8 +370,12 @@ def process_metadata(g, problem_node, meta_dict):
                 add_problem_topiclike_prop(g, problem_node, 'subdomain', vv)
 
     for k, vvv in meta_dict.items():
-        # Skip _subdomain as it is handled above, question types in add_question_types()
-        if k == '_subdomain' or k in QUESTION_TYPE_KEYS:
+        # Skip _subdomain as it is handled above, question types in add_question_types(),
+        # solution concepts in add_solution_concepts()
+        if k == '_subdomain' or k in QUESTION_TYPE_KEYS or k == 'solutionConcept':
+            continue
+        if k in OBSOLETE_CONCEPT_KEYS:
+            print(f"***** WARNING: ***** Obsolete metadata '{k}' ignored for {problem_node}")
             continue
 
         for vv in vvv:
@@ -364,8 +388,8 @@ def process_metadata(g, problem_node, meta_dict):
                 add_problem_topiclike_prop(g, problem_node, 'subdomain', vv)
             elif k == 'method':
                 add_problem_topiclike_prop(g, problem_node, 'method', vv)                  
-            elif k == 'concepts':
-                add_problem_topiclike_prop(g, problem_node, 'concepts', "TRM-"+vv)
+            elif k == 'statementConcept':
+                add_problem_topiclike_prop(g, problem_node, 'statementConcept', vv)
             else:
                 add_problem_literal_prop(g, problem_node, k, vv)
 
@@ -507,10 +531,15 @@ def markdown_md_to_turtle(md_file_path, ttl_file_path, lang_code, is_master):
 
         solutions = get_solutions(solution_part)
 
+        solution_nums = set()
         for i, soln_text in enumerate(solutions, start=1):
             soln_text = soln_text.strip()
             soln_num = get_solution_number(soln_text) or i
             addSolutionToRdfProblem(g, title, soln_num, soln_text, lang_code)
+            solution_nums.add(int(soln_num))
+
+        if is_master:
+            add_solution_concepts(g, title, section, solution_nums)
 
         # solutions = extract_solutions(title,solution_part)
 
