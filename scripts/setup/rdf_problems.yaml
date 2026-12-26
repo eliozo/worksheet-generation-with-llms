@@ -66,5 +66,5 @@ collections:
     years: 1976-2026
 
   LV.TST:
-    years: 2015-2021
+    years: [1976-1999, 2015-2021]
     skip: [2019,2020]
