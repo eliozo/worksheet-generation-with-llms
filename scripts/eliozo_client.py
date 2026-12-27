@@ -35,7 +35,6 @@ from scripts.markdown_proc.merge_directories import try_merge_directory, resolve
 from scripts.markdown_proc.clean_metadata import clean_metadata
 
 from scripts.rdfgen.csv_to_skos import CsvToSkos
-from scripts.rdfgen.csv_to_question_types import CsvToQuestionTypes
 from scripts.rdfgen.csv_to_table import CsvToTable
 from scripts.rdfgen.csv_to_nested_table import CsvToNestedTable
 from scripts.rdfgen.csv_to_problemsru import CsvToProblemsru
@@ -277,7 +276,7 @@ class EliozoClient:
 
     def metadata_to_turtle(self, url, property, output):
         print(f"called metadata_to_turtle({url, property, output})")
-        if property in ['topics', 'methods', 'domains', 'questionTypes', 'concepts']:
+        if property in ['topics', 'methods', 'domains', 'questionTypes', 'responseTypes', 'concepts']:
             exporter = CsvToSkos(url, property)
             exporter.export_to_turtle(output)
         elif property in ['olympiads', 'sources']:
@@ -288,10 +287,6 @@ class EliozoClient:
             exporter.export_to_turtle(output)
         elif property in ['problemsru']:
             exporter = CsvToProblemsru(url)
-            exporter.export_to_turtle(output)
-        elif property in ['responseTypes']:
-            # Response formats (flat, L1 only); a local CSV file or a published CSV URL
-            exporter = CsvToQuestionTypes(url, property)
             exporter.export_to_turtle(output)
         else:
             print(f"Unknown metadata property '{property}'", file=sys.stderr)

@@ -19,8 +19,8 @@ Two published tabs of the "Eliozo metadata" workbook feed this exporter:
         skos:related eliozo:QTY_FindValue .
 
 * responseTypes (columns L1, Label, ...; no L2): flat list. Every row becomes an
-  eliozo:ResponseFormat with the same properties named responseFormat...
-  (responseFormatNumber "3", eliozo:sorter_L1 3, no sorter_L2, no hierarchy).
+  eliozo:ResponseType with the same properties named responseType...
+  (responseTypeNumber "3", eliozo:sorter_L1 3, no sorter_L2, no hierarchy).
 
 The kind is passed by the caller; there is no Axis column. SeeAlso is free text
 (notes, URLs): only tokens that look like vocabulary labels (QTY_..., RSP_...,
@@ -41,7 +41,7 @@ ELIOZO = Namespace("http://www.dudajevagatve.lv/eliozo#")
 # kind -> (RDF class, property name prefix)
 KINDS = {
     'questionTypes': ('Question', 'question'),
-    'responseTypes': ('ResponseFormat', 'responseFormat'),
+    'responseTypes': ('ResponseType', 'responseType'),
 }
 
 # Property suffix -> CSV column prefix; each column exists as ...Lv and ...En
@@ -109,14 +109,3 @@ def question_types_graph(rows, kind='questionTypes'):
             if related != label:
                 g.add((node, SKOS.related, ELIOZO[related]))
     return g
-
-
-class CsvToQuestionTypes:
-    def __init__(self, source, kind='questionTypes'):
-        if kind not in KINDS:
-            raise ValueError(f"kind must be one of {sorted(KINDS)}, got {kind!r}")
-        self.source = source
-        self.kind = kind
-
-    def export_to_turtle(self, output):
-        question_types_graph(read_rows(self.source), self.kind).serialize(destination=output)

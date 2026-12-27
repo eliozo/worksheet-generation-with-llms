@@ -237,8 +237,8 @@ def addToRdfGraph(g, class_name, numeric_id, topicID, topicDescription, prefLabe
 
 def produceCSVtoRDF(csv_file_name, out_file, class_name): # Pārveido CSV failu par RDF failu
     global SKOS
-    if class_name == 'questionTypes':
-        # This sheet has texts in two languages and more columns than the others
+    if class_name in ('questionTypes', 'responseTypes'):
+        # These sheets have texts in two languages and more columns than the others
         question_types_graph(read_rows(csv_file_name), class_name).serialize(destination=out_file)
         return
     g = rdflib.Graph()
