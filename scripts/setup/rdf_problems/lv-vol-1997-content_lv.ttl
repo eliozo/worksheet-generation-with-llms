@@ -1037,7 +1037,7 @@ x^2y^2-a^2b^2&amp;=(m^2+l^2)(n^2+k^2)-(m^2+n^2)(l^2+k^2)=\\\\
 \\end{aligned}
 $$
 
-Trijstūri pie trapeces paralēlajām malām ir līdzīgi, tāpēc vai nu $m&gt;k$ un $n&gt;l$, vai arī $m&lt;k$ un $n<l$. Abos gadījumos $\\left(m^2-k^2\\right)\\cdot\\left(n^2-l^2\\right)>0$. Tātad $x^2y^2&gt;a^2b^2$, un $xy&gt;ab$.</p>"""@lv .
+Trijstūri pie trapeces paralēlajām malām ir līdzīgi, tāpēc vai nu $m&gt;k$ un $n&gt;l$, vai arī $m<k$ un $n\\<l$. Abos gadījumos $\\left(m^2-k^2\\right)\\cdot\\left(n^2-l^2\\right)>0$. Tātad $x^2y^2>a^2b^2$, un $xy&gt;ab$.</p>"""@lv .
 
 eliozo:SOLN.LV.VOL.1997.12.4.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.VOL.1997.12.4.SUB1" ;

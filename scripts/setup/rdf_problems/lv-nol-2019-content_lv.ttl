@@ -3047,7 +3047,7 @@ $31$ dalās šādi trīsciparu skaitļi:
 $124;\\ 155;\\ 186;\\ 217;\\ 248;\\ 279;\\ 310;\\ 341;\\ 372;\\ 403;\\ 434;\\ 465;\\ 496;\\ 527;\\ 558;\\ 589;\\ 620;\\ 651;\\ 682;\\ 713;\\ 744;\\ 775;\\ 806;\\ 837;\\ 868;\\ 899;\\ 930;\\ 961;\\ 992$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
 <p>Pamatosim, ka Rihards vienmēr var uzvarēt.</p>
-<p>Sadalām visus ciparus grupās pa trim cipariem katrā (* * <em>)(</em> * <em>)(</em> * *). 
+<p>Sadalām visus ciparus grupās pa trim cipariem katrā (<em> * </em>)(<em> * </em>)(<em> * </em>). 
 Tad deviņciparu skaitli varam izteikt kā $A \\cdot 10^{6}+B \\cdot 10^{3}+C$, kur
 $A, B$ un $C$ ir trīsciparu skaitļi, kas izveidojas attiecīgi pirmajā, otrajā 
 un trešajā grupā. Ja Rihardam izdosies panākt, ka katrā grupā izveidotais 

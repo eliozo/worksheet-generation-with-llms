@@ -2328,12 +2328,12 @@ Iegūstam divus gadījumus:
 
 1) $x-2=0$ jeb $x=2$ - šī vētība neder, jo nepieder definīcijas kopai;
 2) $\\log <em>{\\sqrt{6}}\\left(x^{2}-5x\\right)-2=0$ jeb 
-   $\\log <em>{\\sqrt{6}}\\left(x^{2}-5x\\right)=2$. Izmantojot logaritma definīciju, 
+   $\\log </em>{\\sqrt{6}}\\left(x^{2}-5x\\right)=2$. Izmantojot logaritma definīciju, 
    iegūstam
 
 $x^{2}-5x=(\\sqrt{6})^{2}$ jeb $x^{2}-5x-6=0$
 
-Tad pēc Vjeta teorēmas $x</em>{1}=6$ un $x</em>{2}=-1$. Abas iegūtās $x$ vērtības 
+Tad pēc Vjeta teorēmas $x_{1}=6$ un $x_{2}=-1$. Abas iegūtās $x$ vērtības 
 pieder vienādojuma definīcijas kopai. Atbilde: $x=6$ vai $x=-1$.
 
 *Piezīme.* Vienādojuma (*) abas puses var izdalīt ar $x-2 \\neq 0$ (jo $x$ 

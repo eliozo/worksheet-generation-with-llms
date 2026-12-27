@@ -1725,12 +1725,12 @@ iespējas."""@lv ;
 <p>$(*)\\ \\ \\quad f(f(x))=x+f(2008)$</p>
 <p>$\\ \\ \\ \\ \\ \\ \\quad f(f(x)+1)=x+f(2009)$, no kurienes seko</p>
 <p>$(**)\\ \\quad f(f(x)+1)-f(f(x))=f(2009)-f(2008)$</p>
-<p>No (*) seko, ka $f$ vērtību apgabals ir visa kopa $Z$. Tāpēc no (**) seko, ka 
-<strong>katram</strong> $x \\in Z$ </p>
+<p>No (<em>) seko, ka $f$ vērtību apgabals ir visa kopa $Z$. Tāpēc no (</em><em>) seko, ka 
+</em><em>katram</em>* $x \\in Z$ </p>
 <p>$(***) \\quad f(z+1)-f(z)=f(2009)-f(2008)=const.$</p>
-<p>No (***) standartceļā seko, ka $f$ ir "uz abiem galiem bezgalīga" aritmētiska 
+<p>No (<strong><em>) standartceļā seko, ka $f$ ir "uz abiem galiem bezgalīga" aritmētiska 
 progresija: $f(x)=ax+b,\\ a$ un $b$ - konstantes. No dotās vienādības iegūstam, 
-ka pastāv <strong>identitāte</strong> attiecībā uz $x$ un $y$:</p>
+ka pastāv </em>*identitāte</strong> attiecībā uz $x$ un $y$:</p>
 <p>$a(ax+b+y)+b \\equiv x+a(y+2008)+b$</p>
 <p>$\\left(a^{2}-1\\right) x+ab \\equiv 2008a$</p>
 <p>Tāpēc $a^{2}-1=0$ un $ab=2008a$. No šejienes iegūstam abas augšminētās 

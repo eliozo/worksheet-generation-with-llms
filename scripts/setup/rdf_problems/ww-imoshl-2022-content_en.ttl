@@ -2692,7 +2692,7 @@ Now, to show that $f(n)&gt;c_{1} \\lambda^{n}$ for some $c_{1}$, we note that
 
 $$f(n)&gt;g\\left(k+1,\\left\\lfloor\\frac{k+1}{3}\\right\\rfloor\\right) \\geqslant 3^{\\lfloor(k+1) / 3\\rfloor}&gt;3^{n / 6}-1$$
 
-To show that $f(n)&lt;c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
+To show that $f(n)<c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
 to show that there is a positive real number $c_{3}$ such that for all positive integers $x$,
 
 $$\\sum_{d=1}^{x} g(x, d) \\leqslant c_{3} 3^{x / 3}$$
@@ -2754,7 +2754,7 @@ from which the second claim follows.
 ### Common remarks
 
 The best possible value of $c_{1}$ is constrained by $n=1$: 
-in this case, $f(1)=2$, which means that $c_{1}&gt;2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
+in this case, $f(1)=2$, which means that $c_{1}>2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
 
 With a careful analysis one can show that the best possible value of $c_{2}$ is 
 $\\frac{236567}{4930} 3^{1 / 3} \\approx$ 69.20662$.</p>"""@en .
@@ -6866,7 +6866,7 @@ multiple of $m$, smaller than $m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|5 a^{2}-3 b^{2}\\right|$, then 
   $\\left|\\left(\\frac{5 a-3 b}{2}\\right)^{2}-15\\left(\\frac{a-b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|a^{2}-15 b^{2}\\right|$, then 
-  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
+  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}<m_{1}$.
 
 (The last two expressions can be obtained from 
 $(\\sqrt{5} a+\\sqrt{3} b)(\\sqrt{5}-\\sqrt{3})=(5 a-3 b)+\\sqrt{15}(b-a)$ and $(a+\\sqrt{15} b)(\\sqrt{5}-\\sqrt{3})=\\sqrt{5}(a-3 b)+\\sqrt{3}(5 b-a)$.)
@@ -6894,7 +6894,7 @@ We found a contradiction in all cases, that completes the solution.
 
 **Comment 1.** Part I is a standard application of Thue's lemma:
 
-**Lemma (Thue):** Suppose that $m&gt;1$ and $c$ are integers, and $X, Y$ are 
+**Lemma (Thue):** Suppose that $m>1$ and $c$ are integers, and $X, Y$ are 
 positive integers such that $X \\leqslant m&lt;X Y$. Then there exist some 
 integers $x, y$ with $|x|&lt;X$ and $0&lt;y<Y$, such that $x \\equiv c y(\\bmod m)$.
 
@@ -6902,7 +6902,7 @@ It is a well-known corollary that if $c, d$ are coprime to $m$, the congruence
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that $x, y$ are coprime 
 to $m$, and $X, Y$ are positive integers such that $X Y>m$, then 
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that at least one of 
-$x, y$ is nonzero, $|x|&lt;X$ and $|y|&lt;Y$.
+$x, y$ is nonzero, $|x|&lt;X$ and $|y|<Y$.
 
 In the solution we applied this corollary with $c=5, d=3, X=Y=\\lfloor\\sqrt{m}\\rfloor+1$.
 
@@ -6913,7 +6913,7 @@ In other words, if $m \\equiv 13$ or $37(\\bmod 60)$, then 15 is not a
 quadratic residue modulo $m$. Using the tools of quadratic reciprocity, 
 the solution can be significantly shortened.
 
-Suppose that $a$ and $b$ are coprime. For every prime divisor $p&gt;5$ of 
+Suppose that $a$ and $b$ are coprime. For every prime divisor $p>5$ of 
 $5 a^{2}-3 b^{2}$ or $a^{2}-15 b^{2}$, we have
 
 $$\\begin{equation*}
