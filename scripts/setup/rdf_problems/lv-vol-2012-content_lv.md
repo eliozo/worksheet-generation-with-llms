@@ -265,7 +265,7 @@ ka skaitļa $N^{2}$ decimālajā pierakstā nav cipara $0$.
 * domain:NT
 * topic:SeriesMembersSumsClosedFormulas
 * topic:PeriodicDigitGroups
-* concepts:full-square
+* statementConcept:TRM_PerfectSquares
 * _subdomain: DOM_NumeralSystems
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

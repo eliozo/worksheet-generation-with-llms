@@ -11,7 +11,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -49,7 +49,7 @@ pārklāties un saliktā kvadrāta iekšpusē nedrīkst palikt tukšumi.
 * questionType:
 * domain: Geom,Comb
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LatticeGrid, Polygon, ExistenceVsUniversal
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Polygon,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -89,7 +89,7 @@ vienai reizei ciparus $0;\ 1;\ 2;\ 3;\ 4;\ 5$?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, LastDigit, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_LastDigit,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -125,7 +125,7 @@ būtu lielāks par visās savās kaimiņu rūtiņās ierakstītajiem?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: ChessboardColoring, Coloring, PositiveIntegers
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier
@@ -158,7 +158,7 @@ sistēmā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -192,7 +192,7 @@ $3 \times 3$ rūtiņām sastāvošā kvadrātā būtu tieši viena melna rūtiņ
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample, FromSpecialToGeneral
@@ -229,7 +229,7 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, LatticeGrid, FiniteSet, ExistenceVsUniversal
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -265,7 +265,7 @@ Vai tas varētu notikt, ja kastu nešanā piedalītos tieši četri rūķīši?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -303,7 +303,7 @@ nepāra?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, EvenOddParity, CaseAnalysis, ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_CaseAnalysis,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -344,7 +344,7 @@ mazākais iespējamais.)
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: ProofByContradiction, DivisibilityRelation, WholeIntegers, OptimumProofStructure
+* solutionConcept:1:TRM_ProofByContradiction,TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -399,7 +399,7 @@ $x=a^{3}, y=b^{5}$, $a$ un $b$ naturāli skaitļi?
 * topic:StandardIdentities
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, RationalNumbers, CoprimeIntegers, GCD
+* solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_CoprimeIntegers,TRM_GCD
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, AlgebraicManipulationForInteger
 * _newReasoningMethodLabel: BezoutIdentity
@@ -446,7 +446,7 @@ skaitļu summu. Šādus gājienus atkārto, līdz rindā paliek tikai viens skai
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: Invariant, FiniteSequenceArrangement
+* solutionConcept:1:TRM_Invariant,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: FixedInvariantNumeric, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: 
@@ -487,7 +487,8 @@ skaitļa dalītājiem pieskaita gan viņu pašu, gan vieninieku.)
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisorsSet, DivisibilityRelation, PrimeFactorization, PrimeNumbers, CaseAnalysis
+* solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_DivisorsSet,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberOfDivisors, PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, ConfusingDivisorAndMultiple
@@ -548,7 +549,7 @@ virzieniem, nebūtu perpendikulāri viens otram?
 
 * questionType:
 * domain: Comb,Geom
-* _hasSolutionConcept: LatticeGrid, Coloring, ParallelPerpendicular, OptimumProofStructure, CaseAnalysis
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_ParallelPerpendicular,TRM_OptimumProofStructure,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction, PigeonholePrinciple
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -608,7 +609,7 @@ Jūsu atrastajiem plāniem.)
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: TruthTellersAndLiars, CaseAnalysis, DecisionTree
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_DecisionTree
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -660,7 +661,7 @@ ierakstīto skaitļu summa būs $64$.
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
-* _hasSolutionConcept: Invariant, LatticeGrid, Permutation, ExhaustiveCheck
+* solutionConcept:1:TRM_Invariant,TRM_LatticeGrid,TRM_Permutation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -727,7 +728,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, SquareOfSumIdentity, LinearInequality
+* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseTrivialInequalitiesAndAddThem, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -758,7 +759,7 @@ Atrodiet skaitļa $113^{113}-19^{19}$ pēdējo ciparu.
 * topic:CongruenceClasses
 * questionType: NT
 * domain:
-* _hasSolutionConcept: LastDigit, DigitRepresentation, PeriodicSequence
+* solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PeriodicSequence
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases
@@ -799,7 +800,7 @@ iepriekšējās reizēs. Pierādiet, ka svari atkal nostāsies līdzsvarā.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: EquationSystem, VariableExpression, SetIntersection, SetDifference
+* solutionConcept:1:TRM_EquationSystem,TRM_VariableExpression,TRM_SetIntersection,TRM_SetDifference
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, SystemOfEquationsAdditionOrSubstitution, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CircularReasoningOrAssumingTheConclusion
@@ -839,7 +840,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādiet, ka $3 \cdot AC>AB$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleInequality, CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleInequality,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, EquilateralTriangleConstruction, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnjustifiedAuxiliaryLineExists
@@ -889,7 +890,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, OptimumProofStructure
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting
 * _newReasoningMethodLabel: PerpendicularShortestDistance
@@ -927,7 +928,7 @@ naturālā skaitļa kvadrātu?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, PerfectSquares, DivisibilityRelation, GCD, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_GCD,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, CompleteEnumeration, DivisibilityRules, CoprimeFactorsDivisibility
 * _hasReasoningMistake: UnstatedNumberSetAssumption, WrongDivisibilityDirection
@@ -963,7 +964,7 @@ un tikai tad, ja $R^{2}+r^{2}=d^{2}$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, ParallelPerpendicular, PythagoreanTheorem, NecessarySufficient
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_ParallelPerpendicular,TRM_PythagoreanTheorem,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: PythagoreanTheorem, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1012,7 +1013,7 @@ nevienādība $x^{2}+px+q \geq-1$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticEquation, PolynomialAndRoots, QuadraticFunction, PositiveAndNegative
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_QuadraticFunction,TRM_PositiveAndNegative
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, WeightedAMGMOrTwoVariableAMGM, FactorAndUseZeroProductRule, NumericalEstimation
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1059,7 +1060,7 @@ pazīst $Y$, tad arī $Y$ pazīst $X$.
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, VertexDegree, PigeonholePrinciple, EvenOddParity, Counterexample
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PigeonholePrinciple,TRM_EvenOddParity,TRM_Counterexample
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition

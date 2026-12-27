@@ -14,7 +14,7 @@ pirmais cipars par $1$ mazāks nekā visu citu ciparu summa.
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DecimalNotationDigits
-* _hasSolutionConcept: DigitRepresentation, DigitSum, PositiveIntegers, OptimumProofStructure
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_PositiveIntegers,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDigitSumRange
@@ -53,7 +53,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_ExhaustiveAlgorithms
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -104,7 +104,7 @@ mazākais iespējamais).
 * domain:Geom
 * subdomain:DOM_GridReorder
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LatticeGrid, FiniteSet
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -141,7 +141,7 @@ ne ar vienu citu naturālu skaitli kā $1$?
 * domain:NT
 * topic:GraphColoringAndLabeling
 * subdomain:DOM_CombinatorialStructures
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, EvenOddParity, ChessboardColoring
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_EvenOddParity,TRM_ChessboardColoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, ParityArgument
 * _hasReasoningMistake: 
@@ -179,7 +179,7 @@ trešās krāsas lodīti. **(A)** Vai var panākt, lai kastē paliek tikai viena
 * domain:Comb
 * method:MTH_PeriodicInvariant
 * subdomain:DOM_CombinatorialAlgorithms
-* _hasSolutionConcept: FiniteSet, StateSpaceProcess, Invariant, EvenOddParity
+* solutionConcept:1:TRM_FiniteSet,TRM_StateSpaceProcess,TRM_Invariant,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -219,7 +219,7 @@ pulkst. $12^{00}$ abi pulksteņi atkal rādīs pareizu laiku?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:GcdAndLcm
-* _hasSolutionConcept: LCM, DivisibilityRelation, PositiveIntegers
+* solutionConcept:1:TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -257,7 +257,7 @@ otrā. Vai to var izdarīt, ja **(A)** $n=5$, **(B)** $n=7$?
 * method:MTH_FixedInvariant
 * subdomain:DOM_GridCut
 * topic:RemaindersInCombinatorics
-* _hasSolutionConcept: Tiling, ChessboardColoring, ParityInvariant, ProofByContradiction
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -299,7 +299,7 @@ pēdējo, būtu vienāds ar savu abu kaimiņu summu vai starpību?
 * domain:Comb,Alg
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_ExhaustiveAlgorithms
-* _hasSolutionConcept: FiniteSequenceArrangement, FiniteSet, CaseAnalysis, EvenOddParity
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_FiniteSet,TRM_CaseAnalysis,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -335,7 +335,7 @@ un cik punktus viņi ieguva?
 * domain:Comb
 * topic:GraphVertexDegree
 * subdomain:DOM_Graphs
-* _hasSolutionConcept: RationalNumbers, GraphConcept, FiniteSet, CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_GraphConcept,TRM_FiniteSet,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, AveragingArgumentForExistenceOfElement, ConstructiveExampleForExistence, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, MisusingPigeonholeWithWrongCounts
@@ -397,7 +397,7 @@ svēršanām var noteikt katra atsvara masu?
 * domain:Comb
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_ExhaustiveAlgorithms
-* _hasSolutionConcept: CaseAnalysis, EvenOddParity, DecisionTree
+* solutionConcept:1:TRM_CaseAnalysis,TRM_EvenOddParity,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -443,7 +443,7 @@ Dots, ka $|x+y|+|x-y|=10$. Kāda ir lielākā iespējamā $x$ vērtība?
 * domain:Alg
 * subdomain:DOM_MultivariableEquations
 * topic:CaseAnalysis
-* _hasSolutionConcept: PositiveAndNegative, VariableExpression, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_VariableExpression,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, ProofByContradictionInAlgebra, NumericalEstimation
 * _hasReasoningMistake: CaseAnalysisIncomplete, ExtraneousRootsAfterSquaring, ConcreteToGeneralLeap
@@ -481,7 +481,7 @@ kā minēts iepriekš?
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * topic:CuttingShapesSpecial
-* _hasSolutionConcept: PointLineSegmentRay, Polygon, Invariant, CaseAnalysis
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_Invariant,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountingByDoubleCounting, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
@@ -528,7 +528,7 @@ Parādiet, kā tas, kas izdara pirmo gājienu, var uzvarēt.
 * subdomain:DOM_NumericGamesAndAlgorithms
 * method:MTH_ContradictionForNonExistence
 * topic:GamesSymmetry
-* _hasSolutionConcept: DivisibilityRelation, GamePosition, WinningLosingPositions
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_GamePosition,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, CompleteEnumeration
 * _hasReasoningMistake: ConfusingDivisorAndMultiple, ExampleInsteadOfProof
@@ -568,7 +568,7 @@ Pierādiet, ka $EE_{1} \perp BC$.
 * domain:Geom
 * subdomain:DOM_Polygons
 * topic:TrianglesIsosceles
-* _hasSolutionConcept: Polygon, Triangle, TriangleSpecialLines, ParallelPerpendicular, TriangleCongruence
+* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: IsoscelesTriangleProperties
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
@@ -606,7 +606,7 @@ var būt $0$, ja **(A)** $n=8$, **(B)** $n=9$?
 * domain:Comb
 * method:MTH_Monovariant
 * subdomain:DOM_CombinatorialAlgorithms
-* _hasSolutionConcept: PositiveIntegers, ParityInvariant, DiffOfSquaresFactoring, Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -653,7 +653,7 @@ $x_{0},\ x_{1},\ x_{2}$ un $x_{3}$, nelietojot kvadrātsaknes zīmi.
 * domain:Alg
 * subdomain:DOM_Equations
 * topic:VietaFormulas
-* _hasSolutionConcept: QuadraticEquation, PolynomialAndRoots, VietasFormulas, ArithmeticMean
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_VietasFormulas,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: VietasFormulas, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -693,7 +693,7 @@ vajadzēja iegūt. Kādu sešciparu skaitli Andris uzrakstīja?
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:NotationShift
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, DiophantineEquations, BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityDirection, ConfusingDivisorAndMultiple, ExampleInsteadOfProof
@@ -731,7 +731,7 @@ dalītājs būtu $1$?
 * domain:NT
 * subdomain:DOM_NumberRepresentation
 * topic:GcdAndLcm
-* _hasSolutionConcept: PositiveIntegers, PrimeNumbers, GCD, NumberPartitions, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_GCD,TRM_NumberPartitions,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -772,7 +772,7 @@ kopgarumu. (Tika novilktas **tikai** līnijas, kas dala kvadrātus taisnstūros.
 * domain:Geom
 * subdomain:DOM_GridCut
 * topic:PolygonPerimeter
-* _hasSolutionConcept: Tiling, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: CountingByDoubleCounting
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -812,7 +812,7 @@ Vai tas iespējams, ja **(A)** $n=3$, **(B)** $n=4$, **(C)** $n=2003$?
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:StandardIdentities
-* _hasSolutionConcept: PositiveIntegers, SetPartition, PerfectSquares, Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_SetPartition,TRM_PerfectSquares,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, AlgebraicManipulationForInteger
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -852,7 +852,7 @@ divas dažādas saknes.
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: QuadraticEquation, PositiveAndNegative, ExistenceVsUniversal
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PositiveAndNegative,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: 
@@ -886,7 +886,7 @@ $8$?
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, FiniteSequenceArrangement, Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -928,7 +928,7 @@ $\left(p_{1}-1\right)\left(p_{2}-1\right) \ldots \left(p_{n}-1\right)$.
 * domain:NT
 * subdomain:DOM_PrimeFactors
 * topic:DivisibilityProperties
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, EvenOddParity
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, CompleteEnumeration, AlgebraicManipulationForInteger, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: PrimeOnePointConfusion, WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -972,7 +972,7 @@ $\sphericalangle BAC=2 \sphericalangle CBA$.
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:BisectorDividingArcInTwo,TriangleCongruence
-* _hasSolutionConcept: Triangle, CircleAndDisk, TriangleSpecialLines, TriangleCongruence, Angle
+* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: PointOnSegmentConstruction, CongruentTriangles, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -1018,7 +1018,7 @@ Kurš uzvar, pareizi spēlējot, ja **(A)** $k=8$, **(B)** $k=64$?
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
 * topic:GameInvariant
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, Invariant, PerfectSquares
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_Invariant,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition

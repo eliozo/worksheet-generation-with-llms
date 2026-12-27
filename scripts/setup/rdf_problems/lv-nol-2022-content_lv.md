@@ -7,7 +7,7 @@ sadalīts ne vairāk kā $3$ daļās?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: RationalNumbers, ArithmeticMean, NumberPartitions
+* solutionConcept:1:TRM_RationalNumbers,TRM_ArithmeticMean,TRM_NumberPartitions
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitAssumptionAboutObjectsBeingDistinct
@@ -44,7 +44,7 @@ trīs citi cipari?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, ExhaustiveCheck, DigitRepresentation
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -77,7 +77,7 @@ pretējās virsotnes.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: LatticeGrid, QuadrilateralFamilies, GCD, CoprimeIntegers
+* solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_GCD,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: SimilarTriangles
 * _hasReasoningMistake: FromSpecialToGeneral, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -113,7 +113,7 @@ $x$ un $y$, ja zināms, ka skaitlis $4x7yx3y31x$ dalās ar $45$.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, DigitSum, CaseAnalysis, CoprimeIntegers
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_CaseAnalysis,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange, NonCoprimeFactorDivisibility
@@ -162,7 +162,7 @@ klases biedri nav atsūtīujši vienādu skaitu jauno ziņu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: PigeonholePrinciple, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -198,7 +198,7 @@ $$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, PositiveIntegers, TotalOrder, ExistenceVsUniversal
+* solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_TotalOrder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -238,7 +238,7 @@ citi cipari?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, DigitRepresentation, ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_DigitRepresentation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -270,7 +270,7 @@ $Piezīme.$ Taisnstūra diagonāle ir nogrieznis, kas savieno taisnstūra pretē
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: LatticeGrid, GCD, CoprimeIntegers, QuadrilateralFamilies
+* solutionConcept:1:TRM_LatticeGrid,TRM_GCD,TRM_CoprimeIntegers,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _newReasoningMethodLabel: GridDecompositionByGCD
@@ -307,7 +307,7 @@ procentu atlaidi piešķīra, ja zināms, ka tā nepārsniedz $50 \%$?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, DivisorsSet, RationalNumbers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisorsSet,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -349,7 +349,7 @@ noskaidrot, kurā paraugā ir vīruss?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, FiniteSet, SetPartition
+* solutionConcept:1:TRM_DecisionTree,TRM_FiniteSet,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, EncodingForBijectionOrInvariant
 * _hasReasoningMistake: ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -393,7 +393,7 @@ Aprēķināt laukumu četrstūrim, kuru ierobežo taisnes
 
 * questionType:
 * domain: Geom,Alg
-* _hasSolutionConcept: CoordinatePlane, LinearFunction, PointLineSegmentRay, Triangle, QuadrilateralFamilies
+* solutionConcept:1:TRM_CoordinatePlane,TRM_LinearFunction,TRM_PointLineSegmentRay,TRM_Triangle,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition
@@ -430,7 +430,7 @@ Vai visi naturāli skaitļi, kuru ciparu summa dalās ar $27$ , arī paši dalā
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DigitSum, Counterexample, DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_Counterexample,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -460,7 +460,7 @@ $MA+MB+MC > \frac{1}{2} P_{ABC}$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: TriangleInequality, Triangle, PointLineSegmentRay
+* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -508,7 +508,7 @@ var nokļūt jebkurā citā stāvā bez pārkāpšanas citā liftā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, ConnectedGraph, FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_ConnectedGraph,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -543,7 +543,7 @@ pavisam tika izspēlētas? Kas uzvarēja un kas zaudēja septītajā spēlē?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: StateSpaceProcess, Invariant, FiniteSequenceArrangement
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: MonovariantStrictlyChangingQuantity, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -579,7 +579,7 @@ lielāks?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: PrimeNumbers, PrimeFactorization
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, ConcreteToGeneralLeap
@@ -618,7 +618,7 @@ Vai no taisnstūra ar izmēriem $6 \times 12$ rūtiņas var izgriezt astoņas
 * questionType:
 * domain: Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LatticeGrid, Polygon
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: 
@@ -649,7 +649,7 @@ $\sphericalangle ABC=20^{\circ}$. Pierādīt, ka $3AC>AB$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleInequality, CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleInequality,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, TriangleInequality, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -684,7 +684,7 @@ Vai piecu secīgu veselu skaitļu summa var būt **(A)** $2022$, **(B)** $2025$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, WholeIntegers, VariableExpression
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: AlgebraicManipulationForInteger, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: 
@@ -724,7 +724,7 @@ vienmēr var uzvarēt!
 
 * questionType:
 * domain: Comb,NT
-* _hasSolutionConcept: SymmetryStrategy, GCD, CoprimeIntegers, SetPartition, GamePosition
+* solutionConcept:1:TRM_SymmetryStrategy,TRM_GCD,TRM_CoprimeIntegers,TRM_SetPartition,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -762,7 +762,7 @@ vismaz viena vesela sakne?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticEquation, WholeIntegers, PolynomialAndRoots, VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_WholeIntegers,TRM_PolynomialAndRoots,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities, CaseAnalysisBySignOrInterval, FactorAndUseZeroProductRule
 * _hasReasoningMistake: MissedSolutionsWhenSquareRootOfSquare, CaseAnalysisIncomplete
@@ -809,7 +809,7 @@ laukums ir $60$ ?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Polygon, LatticeGrid, PointLineSegmentRay, ExistenceVsUniversal
+* solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: 
@@ -842,7 +842,7 @@ krustojas punktā $A$. Aprēķināt $\sphericalangle RAO$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Angle, PointLineSegmentRay, Triangle, TriangleSpecialLines
+* solutionConcept:1:TRM_Angle,TRM_PointLineSegmentRay,TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -882,7 +882,7 @@ dalās ar $12^{4}$.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, EvenOddParity, MultiplesSet
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_EvenOddParity,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityByConsecutive, PrimeFactorization, CoprimeFactorsDivisibility
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, ExampleInsteadOfProof
@@ -926,7 +926,7 @@ rūtiņās, kurām ir kopīga mala, ierakstīto skaitļu starpība nepārsniedz
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, GraphConcept, VertexDegree, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_LatticeGrid,TRM_GraphConcept,TRM_VertexDegree,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition

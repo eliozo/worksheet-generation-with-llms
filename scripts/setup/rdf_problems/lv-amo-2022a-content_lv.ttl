@@ -515,9 +515,6 @@ eliozo:LV.AMO.2022A.5.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
         "ConcreteToGeneralLeap",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "FiniteSequenceArrangement",
-        "MagicConfiguration",
-        "PositiveIntegers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -559,8 +556,6 @@ eliozo:LV.AMO.2022A.5.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ParityOrModularArgumentForEquations" ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
         "ConcreteToGeneralLeap" ;
-    eliozo:_hasSolutionConcept "Invariant",
-        "ParityInvariant" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -597,10 +592,6 @@ eliozo:LV.AMO.2022A.5.3 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AuxiliaryLines" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "CentralSymmetry",
-        "DissectionIntoCongruent",
-        "LatticeGrid",
-        "Tiling" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -639,9 +630,6 @@ eliozo:LV.AMO.2022A.5.4 a eliozo:Problem ;
         "PrimePropertiesAndUniqueness" ;
     eliozo:_hasReasoningMistake "MissingBoundOrExample",
         "PrimeOnePointConfusion" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "ExhaustiveCheck",
-        "PrimeNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -677,9 +665,6 @@ eliozo:LV.AMO.2022A.5.5 a eliozo:Problem ;
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "ExhaustiveCheck",
-        "FiniteSequenceArrangement" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -717,8 +702,6 @@ eliozo:LV.AMO.2022A.6.1 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities",
         "IntroduceVariablesAndFormEquation" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "LinearEquation",
-        "RationalNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -755,9 +738,6 @@ eliozo:LV.AMO.2022A.6.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ParityOrModularArgumentForEquations" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap",
         "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "EvenOddParity",
-        "Invariant",
-        "PositiveIntegers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -796,10 +776,6 @@ eliozo:LV.AMO.2022A.6.3 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AuxiliaryLines" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
         "UpperBoundWithoutExample" ;
-    eliozo:_hasSolutionConcept "ChessboardColoring",
-        "DissectionIntoCongruent",
-        "LatticeGrid",
-        "Tiling" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -839,9 +815,6 @@ eliozo:LV.AMO.2022A.6.4 a eliozo:Problem ;
         "PrimePropertiesAndUniqueness" ;
     eliozo:_hasReasoningMistake "MissingBoundOrExample",
         "PrimeOnePointConfusion" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "ExhaustiveCheck",
-        "PrimeNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -877,9 +850,6 @@ eliozo:LV.AMO.2022A.6.5 a eliozo:Problem ;
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "DigitRepresentation",
-        "FiniteSequenceArrangement" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -916,8 +886,6 @@ eliozo:LV.AMO.2022A.7.1 a eliozo:Problem ;
     eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "DirectProportion",
-        "RationalNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -960,10 +928,6 @@ eliozo:LV.AMO.2022A.7.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ParityOrModularArgumentForEquations" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap",
         "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "DigitSum",
-        "DivisibilityRelation",
-        "Invariant",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1008,10 +972,6 @@ eliozo:LV.AMO.2022A.7.3 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AreaInvarianceAndDecomposition" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "DivisionWithRemainder",
-        "Invariant",
-        "PositiveIntegers",
-        "Tiling" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1054,10 +1014,6 @@ eliozo:LV.AMO.2022A.7.4 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "CompleteEnumeration" ;
     eliozo:_hasReasoningMistake "CarelessModularComputation",
         "IncompleteResidueCases" ;
-    eliozo:_hasSolutionConcept "CountingProductRule",
-        "DivisibilityRelation",
-        "DivisionWithRemainder",
-        "FiniteSet" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1099,10 +1055,6 @@ eliozo:LV.AMO.2022A.7.5 a eliozo:Problem ;
         "FixedInvariantNumeric" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "ExhaustiveCheck",
-        "NumberPartitions",
-        "ParityInvariant" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1141,9 +1093,6 @@ eliozo:LV.AMO.2022A.8.1 a eliozo:Problem ;
     eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "CoordinatePlane",
-        "PointLineSegmentRay",
-        "Triangle" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1179,8 +1128,6 @@ eliozo:LV.AMO.2022A.8.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ParityOrModularArgumentForEquations" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap",
         "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "DivisibilityRelation",
-        "Invariant" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1228,10 +1175,6 @@ eliozo:LV.AMO.2022A.8.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "RelyingOnDiagramAppearance",
         "WrongAngleDecomposition",
         "WrongTriangleSimilarityOrCongruence" ;
-    eliozo:_hasSolutionConcept "Angle",
-        "QuadrilateralFamilies",
-        "Triangle",
-        "TriangleCongruence" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1272,11 +1215,6 @@ eliozo:LV.AMO.2022A.8.4 a eliozo:Problem ;
         "PrimePropertiesAndUniqueness" ;
     eliozo:_hasReasoningMistake "ConfusingDivisorAndMultiple",
         "UnstatedNumberSetAssumption" ;
-    eliozo:_hasSolutionConcept "DivisibilityRelation",
-        "DivisorsSet",
-        "ExhaustiveCheck",
-        "PositiveIntegers",
-        "PrimeNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1315,9 +1253,6 @@ eliozo:LV.AMO.2022A.8.5 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CountingSumRule",
-        "DigitRepresentation",
-        "NumberSequence" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1362,9 +1297,6 @@ eliozo:LV.AMO.2022A.9.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
         "IncorrectTranslationOfWordProblem",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "EquationSystem",
-        "FiniteSet" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1404,10 +1336,6 @@ eliozo:LV.AMO.2022A.9.2 a eliozo:Problem ;
         "InvariantMethod" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRules",
-        "Invariant" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1462,10 +1390,6 @@ eliozo:LV.AMO.2022A.9.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConflatingPropertyAndCriterion",
         "WrongAngleDecomposition",
         "WrongTriangleSimilarityOrCongruence" ;
-    eliozo:_hasSolutionConcept "ParallelPerpendicular",
-        "ParallelogramProperties",
-        "Polygon",
-        "TriangleCongruence" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1506,8 +1430,6 @@ eliozo:LV.AMO.2022A.9.4 a eliozo:Problem ;
         "UseStandardIdentities" ;
     eliozo:_hasReasoningMistake "CircularReasoningOrAssumingTheConclusion",
         "UnjustifiedCancellationOrCombination" ;
-    eliozo:_hasSolutionConcept "ArithmeticProgression",
-        "VariableExpression" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1545,10 +1467,6 @@ eliozo:LV.AMO.2022A.9.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
         "UpperBoundWithoutExample" ;
-    eliozo:_hasSolutionConcept "Coloring",
-        "LatticeGrid",
-        "OptimumProofStructure",
-        "PigeonholePrinciple" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -2379,6 +2297,9 @@ Pēc induktīvā pieņēmuma šīs izteiksmes vērtība ir $1$, tātad skaitļu 
 ir derīgs, un prasītais pierādīts.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.5.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_MagicConfiguration,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.5.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2394,6 +2315,8 @@ ierakstīto trīs skaitļu summa ir $21$.</p>
 <p><img alt="" src="LV.AMO.2022A.5.1A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.5.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EvenOddParity,
+        eliozo:TRM_Invariant ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.5.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2428,6 +2351,10 @@ tortes gabali - nepāra skaitlis.</p>
 pāra skaitlis, tad tieši $2022$ gabalus iegūt nevar.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.5.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CentralSymmetry,
+        eliozo:TRM_DissectionIntoCongruent,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Tiling ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.5.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2440,6 +2367,9 @@ Skat., piemēram, 4.att. un 5.att.
 <p><img alt="" src="LV.AMO.2022A.5.3.A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.5.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_PrimeNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.5.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2489,6 +2419,9 @@ pirmskaitļi:</p>
 <p>Līdz ar to abu uzrakstīto skaitļu starpība ir $73-23=50$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.5.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_FiniteSequenceArrangement ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.5.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2555,6 +2488,8 @@ vertikālu svītru, ar $x$ un $y$ apzīmēsim nezināmos ciparus):</p>
 <p>Tātad rindā cipari $2,0,2,2$ tieši šādā secībā ir uzrakstīti divās vietās.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.6.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_LinearEquation,
+        eliozo:TRM_RationalNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.6.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2572,6 +2507,9 @@ $x=\\frac{1200 \\cdot 100}{60}=2000$. Līdz ar to no Laines mājām līdz skolai
 ir $2000$ metri jeb $2$ kilometri.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.6.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EvenOddParity,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.6.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2600,6 +2538,10 @@ vienādu skaitļu summa ir pāra skaitlis. Tātad nevar panākt, ka visos plaukt
 ir vienāds eklēru skaits.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.6.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ChessboardColoring,
+        eliozo:TRM_DissectionIntoCongruent,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Tiling ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.6.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2613,6 +2555,9 @@ Skat., piemēram, 7.att.
 <p><img alt="" src="LV.AMO.2022A.6.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.6.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_PrimeNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.6.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2651,6 +2596,9 @@ uzrakstīja skaitli $101$.</p>
 <p>Līdz ar to abu uzrakstīto skaitļu summa ir $73+101=174$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.6.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_FiniteSequenceArrangement ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.6.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2736,6 +2684,8 @@ Tātad rindā cipari $2, 0, 2, 2$ tieši šādā secībā ir uzrakstīti piecās
 </ul>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.7.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DirectProportion,
+        eliozo:TRM_RationalNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.7.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2758,6 +2708,10 @@ Tātad, lai atbildētu uz $480$ jautājumiem, Raimondam nepieciešamas
 $\\frac{480}{15} \\cdot 2=64$ minūtes.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.7.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.7.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2802,6 +2756,10 @@ darbības dalās ar $3$.</p>
 $2000$ nedalās ar $3$. Tātad Karlsons nevarēs iegūt tieši $2000$ gabalus.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.7.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisionWithRemainder,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_Tiling ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.7.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2821,6 +2779,10 @@ $3 \\cdot 674=2022$ rūtiņas.</p>
 <p><img alt="" src="LV.AMO.2022A.7.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.7.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CountingProductRule,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_DivisionWithRemainder,
+        eliozo:TRM_FiniteSet ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.7.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2914,6 +2876,11 @@ rindiņā.</p>
 izvēlēties stundu un minūšu rādījumus tā, lai to starpība dalītos ar $7$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.7.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_EvenOddParity,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_NumberPartitions ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.7.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3000,6 +2967,9 @@ centu iegūšanai.</p>
 ieguvuši, ka vienīgā iespējamā trešās monētas vērtība ir $9$ centi.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CoordinatePlane,
+        eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Triangle ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.8.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3017,6 +2987,8 @@ līdz $y$ asij ir $674$. Tātad
 $S_{ABC}=\\frac{1}{2} BC \\cdot h_{BC}=\\frac{1}{2} \\cdot 2022 \\cdot 674=681414$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_Invariant ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.8.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3058,6 +3030,10 @@ ar $4$, vienmēr iegūst skaitli, kas dalās ar $4$.</p>
 tieši $2022$ kūciņas.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Angle,
+        eliozo:TRM_QuadrilateralFamilies,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleCongruence ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.8.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3100,6 +3076,11 @@ Līdz ar to $EF=FB$.</p>
 <p><img alt="" src="LV.AMO.2022A.8.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.8.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_DivisorsSet,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_PrimeNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.8.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3125,6 +3106,9 @@ divi gadījumi:</p>
 <p>Tātad Māris iedomājās vai nu skaitli $15$, vai $55$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.8.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CountingSumRule,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_NumberSequence ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.8.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3162,6 +3146,9 @@ skaitlis $3321$.</p>
 meklētais skaitlis ir $33212209$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_EquationSystem,
+        eliozo:TRM_FiniteSet ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.9.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3189,6 +3176,10 @@ $t&gt;0$, tad iespējami divi gadījumi:</p>
 vienriteņi.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRules,
+        eliozo:TRM_Invariant ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.9.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3226,6 +3217,10 @@ trīs. Tātad gājienu rezultātā var iegūt tikai skaitļus, kuri dalās ar $3
 skaitlis $212$ nedalās ar $3$, tāpēc to ar aprakstītajiem gājieniem nevar iegūt.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ParallelPerpendicular,
+        eliozo:TRM_ParallelogramProperties,
+        eliozo:TRM_Polygon,
+        eliozo:TRM_TriangleCongruence ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.9.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3268,6 +3263,8 @@ Līdz ar to $BC=EF$ un $CD=AF$ kā vienādu trijstūru atbilstošās malas.</p>
 <p><img alt="" src="LV.AMO.2022A.9.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.9.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ArithmeticProgression,
+        eliozo:TRM_VariableExpression ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.9.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3300,6 +3297,10 @@ pieskaitot $3bd$ (progresijas diference). Tātad skaitļi
 $a^{2}-bc; b^{2}-ac; c^{2}-ab$ veido aritmētisko progresiju.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022A.9.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Coloring,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_OptimumProofStructure,
+        eliozo:TRM_PigeonholePrinciple ;
     eliozo:solutionID "SOLN.LV.AMO.2022A.9.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1

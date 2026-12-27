@@ -8,7 +8,7 @@ $B$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: DigitRepresentation, LinearEquation, LinearInequality
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LinearEquation,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -43,7 +43,7 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, StateSpaceProcess, Invariant, OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_StateSpaceProcess,TRM_Invariant,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -88,7 +88,7 @@ griežot iegūtā trijstūra malu.
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* _hasSolutionConcept: Triangle, PointLineSegmentRay, ExistenceVsUniversal
+* solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, UnjustifiedAuxiliaryLineExists
@@ -127,7 +127,7 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, PositiveIntegers, FiniteSet, ExistenceVsUniversal
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_PositiveIntegers,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -166,7 +166,7 @@ krāsas amēba. Vai var gadīties, ka traukā paliek tikai viena amēba?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -198,7 +198,7 @@ kārtībā) tā, ka $AB=1,\ BC=3,\ CD=5,\ DE=7,\ EA=9$?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: EvenOddParity, Invariant, PointLineSegmentRay
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UnstatedDirectionAssumption, SkippingCaseAnalysis, RelyingOnDiagramAppearance
@@ -232,7 +232,7 @@ ir tāds cilvēks, kurš pazīst visus pārējos ap galdu sēdošos.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, BinaryRelation, FiniteSet, ExistenceVsUniversal
+* solutionConcept:1:TRM_GraphConcept,TRM_BinaryRelation,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -272,7 +272,7 @@ $n=11$, **(B)** $n=13$?
 * questionType:A:
 * questionType:B:
 * domain: Comb,NT
-* _hasSolutionConcept: PerfectSquares, Permutation, ProofByContradiction, ExhaustiveCheck
+* solutionConcept:1:TRM_PerfectSquares,TRM_Permutation,TRM_ProofByContradiction,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -310,7 +310,7 @@ viena santīma monētās?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: StateSpaceProcess, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -340,7 +340,7 @@ dalītājs. Kāds var būt šis mazākais skaitlis?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, EvenOddParity, DivisibilityRules, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_DivisibilityRules,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, ProofByContradiction, ParityArgument, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, MissingBoundOrExample
@@ -383,7 +383,7 @@ Plaknē atzīmēti $5$ punkti. Cik var būt trijstūru, kam visas virsotnes atro
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Triangle, PointLineSegmentRay, CaseAnalysis, FiniteSet
+* solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_CaseAnalysis,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConcreteToGeneralLeapInCombinatorialClaim
@@ -425,7 +425,7 @@ no iespējām pastāv īstenībā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -467,7 +467,7 @@ skaitlis nebūtu divu citu izvēlēto skaitļu starpība?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, PositiveIntegers, PigeonholePrinciple, TotalOrder, ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_PigeonholePrinciple,TRM_TotalOrder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleBasic, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -505,7 +505,7 @@ Kuri naturālie skaitļi ir vienādi ar trīs savu dažādu pozitīvu dalītāju
 * topic:NumTheoryInequalityLargeIntervals
 * questionType:QTY_FindAll
 * domain: NT
-* _hasSolutionConcept: DivisorsSet, DivisibilityRelation, PositiveIntegers, NecessarySufficient
+* solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation, IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain, ConcreteToGeneralLeap
@@ -549,7 +549,7 @@ piezvanīja $B,\ B$ piezvanīja $C$ un $C$ piezvanīja $A$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DirectedGraph, GraphConcept, VertexDegree, PigeonholePrinciple, WalkPathCycle
+* solutionConcept:1:TRM_DirectedGraph,TRM_GraphConcept,TRM_VertexDegree,TRM_PigeonholePrinciple,TRM_WalkPathCycle
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -588,7 +588,7 @@ operāciju palīdzību. Atrast $A$.
 * topic:CompletingSquare
 * questionType:QTY_FindAll
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, SquareOfSumIdentity, DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -624,7 +624,7 @@ mērķi? (Atbilde **varbūt** ir atkarīga no $a$ un $b$ vērtībām.)
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Triangle, TriangleInequality, GamePosition, WinningLosingPositions, CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_GamePosition,TRM_WinningLosingPositions,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, ConcludingFromZeroOrEdgeCase
@@ -666,7 +666,7 @@ ar $4$?
 * topic:CongruenceClasses
 * questionType:QTY_Decide
 * domain: Comb
-* _hasSolutionConcept: ModularArithmetic, DivisibilityRelation, FiniteSequenceArrangement, PigeonholePrinciple
+* solutionConcept:1:TRM_ModularArithmetic,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement,TRM_PigeonholePrinciple
 * _readingDifficulty: low
 * _hasReasoningMethod: ModularArithmetic, PigeonholeInNT
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -709,7 +709,7 @@ Vai taisnstūri ar izmēriem **(A)** $8 \times 8$, **(B)** $12 \times 12$,
 * questionType:B:
 * questionType:C:
 * domain: Geom
-* _hasSolutionConcept: Tiling, DivisibilityRelation, QuadrilateralFamilies
+* solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _newReasoningMethodLabel: DivisibilityByTileArea
@@ -752,7 +752,7 @@ kartiņas ar skaitli $13$. Cik kartiņu ir Maijai?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DivisibilityRelation, MultiplesSet, FiniteSet, ProofByContradiction, CaseAnalysis
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_FiniteSet,TRM_ProofByContradiction,TRM_CaseAnalysis
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, MissingConstructionPartInOptimalProblems
@@ -802,7 +802,7 @@ draudzētos. Kāds ir mazākais iespējamais cilvēku skaits šajā kolektīvā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, VertexDegree, OptimumProofStructure, BinaryRelation
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_OptimumProofStructure,TRM_BinaryRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -841,7 +841,7 @@ $ABCD$ - kvadrāts (protams, iegūto punktu skaits tad būs mazāks).
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: ParallelogramProperties, Triangle, ParallelPerpendicular
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_Triangle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, ParallelogramProperties
 * _hasReasoningMistake: FromSpecialToGeneral, ProofByExampleForUniversalClaim, AreaWithoutPosition
@@ -893,7 +893,7 @@ $$\left\{\begin{array}{l}
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: IrrationalAndReals, EquationSystem, WholeIntegers, VariableExpression
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_EquationSystem,TRM_WholeIntegers,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -937,7 +937,7 @@ Kuri naturālie skaitļi $x$ apmierina vienlaicīgi visas sekojošās prasības:
 
 * questionType:QTY_FindAll
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, CoprimeIntegers, LCM, PositiveIntegers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_LCM,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, BoundingArgument, AlgebraicManipulationForInteger
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, CarelessModularComputation, UnstatedNumberSetAssumption
@@ -977,7 +977,7 @@ spēlējot?
 
 * questionType:QTY_Decide
 * domain: Comb
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, FiniteSet, PositiveIntegers
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_FiniteSet,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, ProofByContradiction, GameInvariantsInNT
 * _hasReasoningMistake: ExampleInsteadOfProof, MissingBoundOrExample

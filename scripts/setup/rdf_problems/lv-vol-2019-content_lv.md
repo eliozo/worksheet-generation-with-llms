@@ -233,7 +233,7 @@ pirmskaitļa un salikta skaitļa summu!
 * questionType:QTY_Prove
 * domain:NT
 * topic:ModularParity
-* concepts:prime
+* statementConcept:TRM_PrimeNumbers
 * _subdomain: DOM_NumberRepresentation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -339,7 +339,7 @@ vērtība nav naturāla skaitļa kvadrāts!
 * domain:NT
 * topic:PeriodicRemainders
 * topic:DivisibilityRulesOther
-* concept:full-square
+* statementConcept:TRM_PerfectSquares
 * _subdomain: DOM_SpecialNumbers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

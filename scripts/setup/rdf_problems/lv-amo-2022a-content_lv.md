@@ -12,7 +12,7 @@ Daži skaitļi jau ir ierakstīti.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, FiniteSequenceArrangement
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod:
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -46,7 +46,7 @@ atkārtoti izpildot šādas darbības, Karlsons var iegūt tieši $2022$ tortes 
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: ParityInvariant, Invariant
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -90,7 +90,7 @@ figūras var būt pagrieztas vai apgāztas otrādi.
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, LatticeGrid, CentralSymmetry
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_CentralSymmetry
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -121,7 +121,7 @@ abi cipari arī ir pirmskaitļi. Kāda ir abu uzrakstīto skaitļu starpība?
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DigitRepresentation, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: PrimeOnePointConfusion, MissingBoundOrExample
@@ -174,7 +174,7 @@ Cik vietās šajā rindā pēc kārtas uzrakstīti cipari $2,0,2,2$ tieši šād
 
 * questionType:QTY_FindValue
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, FiniteSequenceArrangement, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -236,7 +236,7 @@ kilometru ir no Laines mājām līdz skolai?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, LinearEquation
+* solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -271,7 +271,7 @@ iespējams, ka kādā brīdī visos četros plauktos būs vienāds skaits eklēr
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: EvenOddParity, Invariant, PositiveIntegers
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap, IncorrectTranslationOfWordProblem
@@ -313,7 +313,7 @@ pagrieztas vai apgāztas otrādi.
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, ChessboardColoring, LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_ChessboardColoring,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -345,7 +345,7 @@ Kāda ir abu uzrakstīto skaitļu summa?
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DigitRepresentation, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, PrimePropertiesAndUniqueness, DivisibilityRules
 * _hasReasoningMistake: PrimeOnePointConfusion, MissingBoundOrExample
@@ -392,7 +392,7 @@ Cik vietās šajā rindā pēc kārtas uzrakstīti cipari $2,0,2,2$ (tieši šā
 
 * questionType:QTY_FindValue
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, FiniteSequenceArrangement, CaseAnalysis
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -467,7 +467,7 @@ izpildīja Raimonds?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:FormingEquations
-* _hasSolutionConcept: DirectProportion, RationalNumbers
+* solutionConcept:1:TRM_DirectProportion,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -509,7 +509,7 @@ Karlsons var iegūt tieši $2000$ tortes gabalus?
 * subdomain:DOM_MakingMoves
 * method:MTH_FixedInvariant
 * topic:DivisibilityProperties
-* _hasSolutionConcept: DivisibilityRelation, Invariant, ProofByContradiction, DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_Invariant,TRM_ProofByContradiction,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -564,7 +564,7 @@ figūras nedrīkst pārklāties vai iziet ārpus taisnstūra.
 * subdomain:DOM_GridCut
 * method:MTH_InductiveAlgorithms
 * topic:SquareGridShapes
-* _hasSolutionConcept: Tiling, DivisionWithRemainder, PositiveIntegers, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder,TRM_PositiveIntegers,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -603,7 +603,7 @@ ar $7$.
 * method:MTH_ExhaustiveAlgorithms
 * subdomain:DOM_Divisibility
 * topic:ArithmeticSeriesDivisibility
-* _hasSolutionConcept: DivisibilityRelation, DivisionWithRemainder, CountingProductRule, FiniteSet
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_CountingProductRule,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration
 * _hasReasoningMistake: IncompleteResidueCases, CarelessModularComputation
@@ -657,7 +657,7 @@ monētas vērtība? Atrodi visus iespējamos variantus un pamato, ka citu nav!
 * subdomain:DOM_NumberPartitionsCompositions
 * method:MTH_ExhaustiveAlgorithms
 * topic:DivisibilityProperties
-* _hasSolutionConcept: NumberPartitions, CaseAnalysis, ParityInvariant, ExhaustiveCheck
+* solutionConcept:1:TRM_NumberPartitions,TRM_CaseAnalysis,TRM_EvenOddParity,TRM_Invariant,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -719,7 +719,7 @@ attiecīgi šo taišņu krustpunkti ar $y$ asi. Aprēķināt trijstūra $ABC$ la
 * domain:Alg,Geom
 * subdomain:DOM_Area
 * topic:TriangleAreaFromBaseAltitude
-* _hasSolutionConcept: PointLineSegmentRay, CoordinatePlane, Triangle
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_CoordinatePlane,TRM_Triangle
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -757,7 +757,7 @@ $2$ kūciņas. Vai iespējams, ka kādā brīdī uz galda bija tieši $2022$ kū
 * subdomain:DOM_AlgebraicOperations
 * method:MTH_FixedInvariant
 * topic:DivisibilityProperties
-* _hasSolutionConcept: Invariant, DivisibilityRelation
+* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -807,7 +807,7 @@ $F$. Pierādīt, ka $EF=FB$!
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleCongruenceSAS
 * topic:TrianglesIsosceles
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, Angle, TriangleCongruence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_Angle,TRM_TriangleCongruence
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, AuxiliaryLines, IsoscelesTriangleProperties, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -857,7 +857,7 @@ un pamato, ka citu nav!
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:DivisibilityProperties
-* _hasSolutionConcept: DivisibilityRelation, DivisorsSet, PrimeNumbers, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: DiophantineEquations, PrimePropertiesAndUniqueness, AlgebraicManipulationForInteger, CompleteEnumeration
 * _hasReasoningMistake: ConfusingDivisorAndMultiple, UnstatedNumberSetAssumption
@@ -899,7 +899,7 @@ Kāds ir $3321.$ skaitlis šajā virknē?
 * domain:Comb
 * subdomain:DOM_CountingStrings
 * topic:RuleOfProduct
-* _hasSolutionConcept: NumberSequence, DigitRepresentation, CountingSumRule
+* solutionConcept:1:TRM_NumberSequence,TRM_DigitRepresentation,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -949,7 +949,7 @@ sporta preču veikalā?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:LinearSystems
-* _hasSolutionConcept: FiniteSet, EquationSystem, CaseAnalysis
+* solutionConcept:1:TRM_FiniteSet,TRM_EquationSystem,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -997,7 +997,7 @@ Vai, atkārtojot vairākus šādus gājienus, ir iespējams iegūt skaitli $212$
 * method:MTH_FixedInvariant
 * topic:DivisibilityRulesFor3And9
 * topic:DivisibilityProperties
-* _hasSolutionConcept: DigitRepresentation, DigitSum, DivisibilityRules, Invariant
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRules,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -1046,7 +1046,7 @@ $CD=AF$.
 * method:MTH_AugmentationWithNewElements
 * topic:Parallelograms
 * topic:TriangleCongruenceASA
-* _hasSolutionConcept: ParallelPerpendicular, Polygon, ParallelogramProperties, TriangleCongruence
+* solutionConcept:1:TRM_ParallelPerpendicular,TRM_Polygon,TRM_ParallelogramProperties,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, ConflatingPropertyAndCriterion
@@ -1095,7 +1095,7 @@ aritmētisko progresiju!
 * domain:Alg
 * subdomain:DOM_ArithmeticSeries
 * topic:ArithmeticAndGeometricSeries
-* _hasSolutionConcept: ArithmeticProgression, VariableExpression
+* solutionConcept:1:TRM_ArithmeticProgression,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -1141,7 +1141,7 @@ rūtiņas ir neaizkrāsotas?
 * subdomain:DOM_GridColoring
 * method:MTH_PigeonholePrincipleBasic
 * topic:SquareGridShapes
-* _hasSolutionConcept: Coloring, LatticeGrid, OptimumProofStructure, PigeonholePrinciple
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrinciple
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral

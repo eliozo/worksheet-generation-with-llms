@@ -6,14 +6,14 @@ cipari $0$ un $2$ un kurš dalās ar $15$?
 
 <small>
 
-* concepts:divisibility,digit
+* statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation
 * questionType:QTY_FindOptimal
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
 * topic:DecimalNotationDigits
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitRepresentation, DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample
@@ -48,14 +48,14 @@ rūtiņu malu, kas pilnībā atrodas uz robežas, skaits.
 
 <small>
 
-* concepts:area,perimeter,grid,hexagon,square-side
+* statementConcept:TRM_AreaConcept,TRM_PerimeterConcept,TRM_LatticeGrid,TRM_Polygon
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_Polygons
 * topic:SquareGridShapes
 * topic:PolygonPerimeter
 * topic:Area
-* _hasSolutionConcept: Polygon, FiniteSet, LatticeGrid
+* solutionConcept:1:TRM_Polygon,TRM_FiniteSet,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod:
 * _hasReasoningMistake: 
@@ -87,13 +87,13 @@ septītdaļa – pensionāri. Cik biļetes tika pārdotas?
 
 <small>
 
-* concepts:fractions,at-least
+* statementConcept:TRM_FractionOfQuantity,TRM_InequalityRelation
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:MutualPrimes
 * topic:ArithmeticSeriesDivisibility
-* _hasSolutionConcept: DivisibilityRelation, LCM, RationalNumbers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_LCM,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: ConfusingDivisorAndMultiple, WrongDivisibilityDirection
@@ -126,12 +126,12 @@ līdzsvarā? Atbildi pamatot!
 
 <small>
 
-* concepts:equality,pentagon
+* statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
-* _hasSolutionConcept: EquationSystem, VariableExpression, PositiveIntegers
+* solutionConcept:1:TRM_EquationSystem,TRM_VariableExpression,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -178,12 +178,12 @@ Kāda krāsa patīk katrai meitenei? Atbildi pamatot!
 
 <small>
 
-* concepts:true-statement
+* statementConcept:TRM_StatementTruth
 * questionType:QTY_FindAll
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:PartitioningInPairsBijections
-* _hasSolutionConcept: SelfReferentialStatements, CaseAnalysis, ConsistencyCheck
+* solutionConcept:1:TRM_StatementTruth,TRM_CaseAnalysis,TRM_ConsistencyCheck
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -224,13 +224,13 @@ Cik ir tādu skaitļu, kas ir apvilkti ar vismaz divām dažādām krāsām?
 
 <small>
 
-* concepts:natural-numbers,divisibility
+* statementConcept:TRM_PositiveIntegers,TRM_DivisibilityRelation
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:OtherCountingSetOperations
 * topic:MutualPrimes
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, MultiplesSet, InclusionExclusion
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_InclusionExclusion
 * _readingDifficulty: medium
 * _hasReasoningMethod: CoprimeFactorsDivisibility,InclusionExclusionCounting
 * _hasReasoningMistake: ConfusingDivisorAndMultiple
@@ -284,14 +284,14 @@ Figūras var būt arī pagrieztas.
 
 <small>
 
-* concepts:grid,shape,rotation
+* statementConcept:TRM_LatticeGrid,TRM_Polyomino,TRM_Rotation
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
 * topic:SquareGridCutting
 * topic:RotationBy90
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, LatticeGrid, Rotation
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -324,14 +324,14 @@ Vai var gadīties, ka Māris ieguva summu, kuras pēdējais cipars ir
 
 <small>
 
-* concepts:natural-numbers,sum,last-digit
+* statementConcept:TRM_PositiveIntegers,TRM_SumConcept,TRM_LastDigit
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_Congruences
 * topic:PeriodicRemainders
 * topic:SeriesOneToNSum
-* _hasSolutionConcept: PositiveIntegers, LastDigit, NumberSequence, PeriodicSequence
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LastDigit,TRM_NumberSequence,TRM_PeriodicSequence
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, PeriodicSequence, NumberConstruction
 * _hasReasoningMistake: IncompleteResidueCases, ExampleInsteadOfProof, CarelessModularComputation
@@ -408,12 +408,12 @@ līdzsvarā? Atbildi pamatot!
 
 <small>
 
-* concepts:equality
+* statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
-* _hasSolutionConcept: LinearEquation, EquationSystem, FiniteSet
+* solutionConcept:1:TRM_LinearEquation,TRM_EquationSystem,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -460,13 +460,13 @@ sestdiena – $56$, svētdiena – $57$. Cik ciema iedzīvotāji visu laiku melo
 
 <small>
 
-* concepts:truth,falsehood,mapping
+* statementConcept:TRM_TruthTellersAndLiars,TRM_FunctionConcept
 * questionType:QTY_FindValue
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:TrueAndFalseStatements
 * topic:DoubleCounting
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, WholeIntegers
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -512,13 +512,13 @@ Cik dažādos veidos to var izdarīt?
 
 <small>
 
-* concepts:variable,digit,divisibility
+* statementConcept:TRM_Cryptarithm,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, DigitSum, CaseAnalysis
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange
@@ -566,13 +566,13 @@ Vai var atrast **(A)** $5$; **(B)** $15$ naturālus skaitļus
 
 <small>
 
-* concepts:sum,product
+* statementConcept:TRM_SumConcept,TRM_ProductConcept
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_Equations
 * topic:EquationsAndMonotonicity
-* _hasSolutionConcept: PositiveIntegers, NumberPartitions, ExistenceVsUniversal
+* solutionConcept:1:TRM_PositiveIntegers,TRM_NumberPartitions,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -608,12 +608,12 @@ lai uz katras no taisnēm būtu atzīmēti tieši trīs punkti!
 
 <small>
 
-* concepts:plane,line,point
+* statementConcept:TRM_PointLineSegmentRay
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_ObjectSystemsGeometry
 * topic:CountingPointsSegmentsAndOthers
-* _hasSolutionConcept: PointLineSegmentRay, FiniteSet
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -650,14 +650,14 @@ ja sākumā kaudzē ir **(A)** $6$ konfektes;
 
 <small>
 
-* concepts:game,set,remove,to-win
+* statementConcept:TRM_GamePosition,TRM_WinningLosingPositions
 * questionType:A: QTY_ConstructProcedure
 * questionType:B: QTY_ConstructProcedure
 * domain:NT
 * subdomain:DOM_Divisibility,FixedInvariant
 * method:MTH_FixedInvariant
 * topic:GameInvariant
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, SymmetryStrategy, Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: GameInvariantsInNT, InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -707,12 +707,12 @@ Cik ciema iedzīvotāju visu laiku melo?
 
 <small>
 
-* concepts:truth,falsehood,mapping
+* statementConcept:TRM_TruthTellersAndLiars,TRM_FunctionConcept
 * questionType:QTY_FindValue
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:DoubleCounting
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, FiniteSet, LinearEquation
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_FiniteSet,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -756,13 +756,13 @@ Cik dažādos veidos to var izdarīt?
 
 <small>
 
-* concepts:divisibility,variable,digit
+* statementConcept:TRM_DivisibilityRelation,TRM_Cryptarithm,TRM_DigitRepresentation
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor3And9
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, DigitSum, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, WrongDigitSumRange
@@ -813,13 +813,13 @@ ja kopā viņš ieguva $13$ punktus?
 
 <small>
 
-* concepts:add,subtract
+* statementConcept:TRM_ArithmeticOperations
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryInequalitySideComparison
 * method:MTH_ExhaustiveAlgorithms
-* _hasSolutionConcept: LinearEquation, EvenOddParity, ExhaustiveCheck
+* solutionConcept:1:TRM_LinearEquation,TRM_EvenOddParity,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, DiophantineEquations, ParityArgument, BoundingArgument
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -871,12 +871,12 @@ ka $AD = BD$ un $AB = DC = AC$. Aprēķināt trijstūra $ABC$ leņķus!
 
 <small>
 
-* concepts:triangle
+* statementConcept:TRM_Triangle
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TriangleAngles,TrianglesIsosceles
-* _hasSolutionConcept: Triangle, TriangleCongruence, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleAngleSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -932,14 +932,14 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 
 <small>
 
-* concepts:integer-numbers,distance
+* statementConcept:TRM_WholeIntegers,TRM_DifferenceConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:MTH_ContradictionForExistence
 * topic:HamiltonCircuits
-* _hasSolutionConcept: FiniteSequenceArrangement, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -988,12 +988,12 @@ Cik draugu saka taisnību?
 
 <small>
 
-* concepts:truth,falsehood
+* statementConcept:TRM_TruthTellersAndLiars
 * questionType:QTY_FindValue
 * domain:Comb
 * subdomain:DOM_Logic
 * topic:TrueAndFalseStatements
-* _hasSolutionConcept: TruthTellersAndLiars, CaseAnalysis, SelfReferentialStatements, ConsistencyCheck
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_StatementTruth,TRM_ConsistencyCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1029,13 +1029,13 @@ var atbilst arī vienādi cipari.)
 
 <small>
 
-* concepts:divisibility,digit,variable
+* statementConcept:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_Cryptarithm
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:DivisibilityRuleFor11
 * topic:DivisibilityRulesFor3And9
-* _hasSolutionConcept: PalindromeNumbers, DivisibilityRules, DigitSum, DigitRepresentation
+* solutionConcept:1:TRM_PalindromeNumbers,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -1078,14 +1078,14 @@ Vai noteikti $x + \frac{9}{x} > y + \frac{9}{y}$, ja **(A)** $x > y > 0$, **(B)*
 
 <small>
 
-* concepts:inequality
+* statementConcept:TRM_InequalityRelation
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Alg
 * subdomain:DOM_Inequalities
 * method:MTH_PolynomialTransformations
 * topic:AddingOrMultiplyingInequalities
-* _hasSolutionConcept: RationalNumbers, VariableExpression, Counterexample, CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_Counterexample,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1134,12 +1134,12 @@ Pierādīt, ka taisne $CH$ dala nogriezni $BK$ divās vienādās daļās!
 
 <small>
 
-* concepts:right-triangle,altitude,line,segment
+* statementConcept:TRM_SpecialTriangles,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:TrianglesIsosceles
-* _hasSolutionConcept: Triangle, TriangleAngleSum, TriangleSpecialLines, TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1190,14 +1190,14 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?
 
 <small>
 
-* concepts:integer-numbers,distance
+* statementConcept:TRM_WholeIntegers,TRM_DifferenceConcept
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:MTH_ContradictionForExistence
 * topic:HamiltonCircuits
-* _hasSolutionConcept: FiniteSequenceArrangement, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1261,14 +1261,14 @@ Vai muzeja vadītājs var izveidot šādu maršrutu?
 
 <small>
 
-* concepts:grid,square-side,rectangle,path
+* statementConcept:TRM_LatticeGrid,TRM_Rectangle,TRM_WalkPathCycle
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
 * method:MTH_ContradictionForExistence
 * subdomain:DOM_Graphs
 * topic:GraphColoredVertices
-* _hasSolutionConcept: HamiltonianPath, ChessboardColoring, ProofByContradiction, Invariant
+* solutionConcept:1:TRM_HamiltonianPath,TRM_ChessboardColoring,TRM_ProofByContradiction,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1307,7 +1307,7 @@ Kāds ir skaitļa $2022^{2022}$ pēdējais cipars?
 
 <small>
 
-* concepts:power,last-digit
+* statementConcept:TRM_PowerConcept,TRM_LastDigit
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_Congruences
@@ -1371,7 +1371,7 @@ grupas skaitļu summa ir pirmskaitlis, ja **(A)** $n = 8$,
 
 <small>
 
-* concepts:primes,natural-numbers,disjoint-sets,sum
+* statementConcept:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_SetPartition,TRM_SumConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
@@ -1412,7 +1412,7 @@ abām katetēm. Aprēķināt trijstūra $ACB$ laukumu, ja $OB = 5$.
 
 <small>
 
-* concepts:right-triangle,area,legs-in-right-triangle,circle,tangent
+* statementConcept:TRM_SpecialTriangles,TRM_AreaConcept,TRM_CircleAndDisk,TRM_ChordTangentSecant
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_AnglesParallelsSimilarity,AugmentationWithNewElements
@@ -1459,7 +1459,7 @@ nav reālu sakņu!
 
 <small>
 
-* concepts:equation,real-numbers,root
+* statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_PolynomialAndRoots
 * questionType:QTY_Prove
 * domain:Alg
 * method:MTH_PolynomialTransformations
@@ -1503,7 +1503,8 @@ roku abiem saviem blakussēdētājiem!
 
 <small>
 
-* concepts:graph,vertex,edge
+* solutionConcept:1:TRM_GraphConcept
+* solutionConcept:2:TRM_GraphConcept
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Graphs
@@ -1594,7 +1595,7 @@ Vai skaitli 2022 var izteikt kā divu veselu skaitļu kubu summu?
 
 <small>
 
-* concepts:sum,cube-Alg,integer-numbers
+* statementConcept:TRM_SumConcept,TRM_PerfectCubes,TRM_WholeIntegers
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_Congruences
@@ -1646,7 +1647,7 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p = 0$ sakņu kvadrātu
 
 <small>
 
-* concepts:equation,square-Alg,sum,value
+* statementConcept:TRM_QuadraticEquation,TRM_PowerConcept,TRM_SumConcept
 * questionType:QTY_FindAll
 * domain:Alg
 * method:MTH_
@@ -1682,7 +1683,7 @@ garumu, ja trijstūra leņķa $B$ lielums ir $120^{\circ}$.
 
 <small>
 
-* concepts:triangle,inscribed-circle,angle,tangent
+* statementConcept:TRM_Triangle,TRM_IncircleCircumcircle,TRM_Angle,TRM_ChordTangentSecant
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_CirclesAndRelatedAngles
@@ -1728,7 +1729,7 @@ $$x^2 + y^2 + z^2 - xy - yz - xz \leq 1.$$
 
 <small>
 
-* concepts:inequality,natural-numbers,sum
+* statementConcept:TRM_InequalityRelation,TRM_PositiveIntegers,TRM_SumConcept
 * questionType:QTY_Prove
 * domain:NT
 * method:MTH_PolynomialTransformations
@@ -1783,7 +1784,7 @@ Kādām $m$ un $n$ vērtībām muzeja vadītājs var izveidot šādu maršrutu?
 
 <small>
 
-* concepts:grid,square-side,rectangle,path
+* statementConcept:TRM_LatticeGrid,TRM_Rectangle,TRM_WalkPathCycle
 * questionType:QTY_FindAll
 * domain:Comb
 * subdomain:DOM_Graphs
@@ -1854,7 +1855,7 @@ Vai skaitli $2023^2$ var izteikt kā trīs veselu skaitļu kubu summu?
 
 <small>
 
-* concepts:integer-numbers,cube-Alg,sum
+* statementConcept:TRM_WholeIntegers,TRM_PerfectCubes,TRM_SumConcept
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_Congruences
@@ -1910,7 +1911,7 @@ Kādām reālām $p$ vērtībām vienādojuma $x^2 + x + p$ sakņu kubu summa ir
 
 <small>
 
-* concepts:real-numbers,cube-Alg,equation
+* statementConcept:TRM_IrrationalAndReals,TRM_PowerConcept,TRM_QuadraticEquation
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_Equations
@@ -1949,7 +1950,7 @@ augstuma no virsotnes $B$ garums ir $\sqrt{3}$. Kāds var būt šī trijstūra l
 
 <small>
 
-* concepts:triangle,median,altitude,area
+* statementConcept:TRM_Triangle,TRM_TriangleSpecialLines,TRM_AreaConcept
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_Triangles
@@ -2017,7 +2018,7 @@ Atrisināt reālos skaitļos vienādojumu $3 \sin x + 4 \cos x = 6$.
 
 <small>
 
-* concepts:equation,real-numbers,sine,cosine
+* statementConcept:TRM_EquationConcept,TRM_IrrationalAndReals,TRM_TrigonometricFunctions
 * questionType:QTY_FindAll
 * domain:Alg
 * method:MTH_PolynomialTransformations
@@ -2131,7 +2132,7 @@ punktu. Kuram spēlētājam ir uzvaroša stratēģija, ja **(A)** $n = 2021$; **
     
 <small>
 
-* concepts:game,table,row,column,product,winning-strategy
+* statementConcept:TRM_GamePosition,TRM_TableConcept,TRM_ProductConcept,TRM_StrategyConcept
 * questionType:A: QTY_DecideWinner
 * questionType:B: QTY_DecideWinner
 * domain:Comb

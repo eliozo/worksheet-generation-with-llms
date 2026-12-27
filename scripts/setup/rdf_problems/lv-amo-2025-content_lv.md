@@ -516,7 +516,7 @@ Parādi, kā skaitli $2025$ var izteikt ar $9$ vieniniekiem, pēc vajadzības li
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: DigitRepresentation, PerfectSquares, ArithmeticOperations
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ArithmeticOperations
 * _readingDifficulty: low
 * _questionType: QTY_ConstructExample,QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -546,7 +546,7 @@ Uz vienādsānu trijstūra $ABC$ sānu malām $AB$ un $BC$ izvēlēti attiecīgi
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Triangle, TriangleCongruence, ParallelPerpendicular, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_ParallelPerpendicular,TRM_TriangleAngleSum
 * _readingDifficulty: medium
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -582,7 +582,7 @@ Bezgalīgā naturālu skaitļu virknē katru locekli, sākot no otrā, iegūst, 
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: NumberSequence, ParityInvariant, DigitRepresentation
+* solutionConcept:1:TRM_NumberSequence,TRM_EvenOddParity,TRM_Invariant,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -605,7 +605,7 @@ Ilmārs grib uznest augšā uz dzīvokli $150$ kg ķirbju. Zināms, ka katrs ķi
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: OptimumProofStructure, PositiveIntegers, LinearInequality, CaseAnalysis
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_PositiveIntegers,TRM_LinearInequality,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -634,7 +634,7 @@ LAPSA un SPALS ir divi piecciparu skaitļi, kuros cipari aizstāti ar burtiem, v
 
 * questionType:QTY_Prove,QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRules, DivisibilityRelation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _questionType: QTY_ProveUniversal,QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -18,7 +18,7 @@ ierakstīto skaitļu starpība (no lielākā atņemot mazāko) ir $2$.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: LatinSquareSudoku, FiniteSequenceArrangement, Coloring
+* solutionConcept:1:TRM_LatinSquareSudoku,TRM_FiniteSequenceArrangement,TRM_Coloring
 * _readingDifficulty: medium
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: 
@@ -55,7 +55,7 @@ lai garantētu, ka viņam:
 * questionType:B:
 * questionType:C:
 * domain:Comb
-* _hasSolutionConcept: FiniteSet, CountingSumRule, PigeonholePrinciple, OptimumProofStructure, CaseAnalysis
+* solutionConcept:1:TRM_FiniteSet,TRM_CountingSumRule,TRM_PigeonholePrinciple,TRM_OptimumProofStructure,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, MissingConstructionPartInOptimalProblems
@@ -102,7 +102,7 @@ $7 \cdot(9-5)-3=25$.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -143,7 +143,7 @@ pārklāties viena ar otru vai iziet ārpus taisnstūra.
 
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: Tiling, LatticeGrid, PlaneTransformation
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_PlaneTransformation
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: 
@@ -185,7 +185,7 @@ Cik patiesībā bija pulkstenis? Atbildi pamato!
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: ExhaustiveCheck, CaseAnalysis, FiniteSequenceArrangement
+* solutionConcept:1:TRM_ExhaustiveCheck,TRM_CaseAnalysis,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -232,7 +232,7 @@ ierakstīto skaitļu starpība (no lielākā atņemot mazāko) ir $4$.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: LatinSquareSudoku, FiniteSet, Coloring, ArithmeticOperations
+* solutionConcept:1:TRM_LatinSquareSudoku,TRM_FiniteSet,TRM_Coloring,TRM_ArithmeticOperations
 * _readingDifficulty: medium
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -268,7 +268,7 @@ lai varētu apgalvot, ka kopumā Annai vismaz sešas no bumbiņām ir vienā kr�
 * questionType:B: QTY_Decide
 * questionType:C: QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: FiniteSet, PigeonholePrinciple, ExistenceVsUniversal, Counterexample, OptimumProofStructure
+* solutionConcept:1:TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_ExistenceVsUniversal,TRM_Counterexample,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, PigeonholePrincipleBasic, PigeonholePrincipleGeneralized
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -322,7 +322,7 @@ savu roku. Cik no šiem rūķiem vienmēr saka patiesību?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, FiniteSet
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -361,7 +361,7 @@ ka tās sakrīt.
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: DissectionIntoCongruent, AxialSymmetry, LatticeGrid
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_AxialSymmetry,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -395,7 +395,7 @@ viens - par trīs, viens - par pieci un viens - par deviņi.
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: ExhaustiveCheck, FiniteSet, PositiveIntegers, AbsoluteValue
+* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSet,TRM_PositiveIntegers,TRM_AbsoluteValue
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -456,7 +456,7 @@ telpa bija gatava?
 * subdomain:DOM_WordProblems
 * topic:FormingEquations
 * topic:RationalOperations
-* _hasSolutionConcept: RationalNumbers, DirectProportion
+* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -519,7 +519,7 @@ tādas balvas, kurām bija vienāds saturs.
 * subdomain:DOM_CountingObjects
 * topic:CombinationsWithRepetition
 * method:MTH_InterpretationWithCoding
-* _hasSolutionConcept: PigeonholePrinciple, NumberPartitions, FiniteSet
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_NumberPartitions,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitAssumptionAboutObjectsBeingDistinct
@@ -565,7 +565,7 @@ $2$ vai $3$ (ja tas dalās bez atlikuma). Vai šīs skaitļu virknes
 * method:MTH_PeriodicInvariant
 * topic:GraphColoredVertices
 * topic:ModularParity
-* _hasSolutionConcept: NumberSequence, PrimeFactorization, ParityInvariant, Invariant
+* solutionConcept:1:TRM_NumberSequence,TRM_PrimeFactorization,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, InvariantMethod, PeriodicSequence, ProofByContradiction
 * _hasReasoningMistake: 
@@ -619,7 +619,7 @@ rūtiņu līnijām? Figūras drīkst būt pagrieztas.
 * subdomain:DOM_GridCut
 * topic:SquareGridCutting
 * topic:RotationBy90
-* _hasSolutionConcept: Tiling, DivisionWithRemainder, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_DivisionWithRemainder,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -658,7 +658,7 @@ bet Sandra dziedāja 4 dziesmas (mazāk nekā jebkura cita meitene)?
 * subdomain:DOM_CombinatorialStructures
 * topic:DivisibilityProperties
 * topic:DoubleCounting
-* _hasSolutionConcept: FiniteSet, DivisibilityRelation, EquationSystem
+* solutionConcept:1:TRM_FiniteSet,TRM_DivisibilityRelation,TRM_EquationSystem
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition
@@ -711,7 +711,7 @@ Nosakiet šo trīs skaitḷu summu!
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:LinearSystems
-* _hasSolutionConcept: IrrationalAndReals, ArithmeticMean, LinearEquation
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_ArithmeticMean,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ExpressOneUnknownThroughAnother, UseStandardIdentities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UnjustifiedCancellationOrCombination
@@ -768,7 +768,7 @@ secīgus skaitļus, kuru summa būs vismaz $17$.
 * subdomain:DOM_CombinatorialStructures
 * topic:AddingOrMultiplyingInequalities
 * topic:DoubleCounting
-* _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, PigeonholePrinciple, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -818,7 +818,7 @@ Vai burvji rituālā no skaitliem $3,8,9,2,4$ var iegūt
 * subdomain:DOM_MakingMoves
 * topic:DirectedGraphs
 * topic:WorkingBackwards
-* _hasSolutionConcept: StateSpaceProcess, Invariant, EvenOddParity, DivisionWithRemainder
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_EvenOddParity,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -904,7 +904,7 @@ $\sphericalangle BCO$ ar $\alpha$ un $\beta$!
 * subdomain:DOM_CirclesAndRelatedAngles
 * topic:TrianglesIsosceles
 * topic:TriangleAngles
-* _hasSolutionConcept: CircleAndDisk, Triangle, TriangleAngleSum, TriangleCongruence, Angle
+* solutionConcept:1:TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleAngleSum,TRM_TriangleCongruence,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -961,7 +961,7 @@ Dotas piecas smagas kastes un tās izkārtotas, kā tas redzams 12. att. Šīs k
 * method:MTH_PeriodicInvariant
 * topic:SquareGrid
 * topic:RotationBy90
-* _hasSolutionConcept: ChessboardColoring, Invariant, Rotation
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Invariant,TRM_Rotation
 * _readingDifficulty: high
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -1019,7 +1019,7 @@ Kāda var būt izteiksmes $a^{4}+b^{4}$ vērtība, ja papildus zināms, ka $a+b 
 * subdomain:DOM_MultivariableEquations
 * topic:VietaFormulas
 * topic:SystemsVariableElimination
-* _hasSolutionConcept: IrrationalAndReals, EquationSystem, QuadraticEquation, VietasFormulas
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_EquationSystem,TRM_QuadraticEquation,TRM_VietasFormulas
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities, VietasFormulas, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: RootLossByDivisionByExpression, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -1071,7 +1071,8 @@ vai arī vismaz $4$ skolēni ieguva atzīmi, kas ir augstāka nekā $7$.
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleGeneralized
 * topic:ProvingInequalities
-* _hasSolutionConcept: PigeonholePrinciple, FiniteSet
+* solutionConcept:1:TRM_PigeonholePrinciple
+* solutionConcept:2:TRM_PigeonholePrinciple,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleGeneralized, RuleOfSumDisjointCases
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -1133,7 +1134,7 @@ skaitļi $20, 24, 25$?
 * subdomain:DOM_MakingMoves
 * method:MTH_FixedInvariant
 * topic:ModularParity
-* _hasSolutionConcept: ParityInvariant, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ImplicitParityOrModularAssumption
@@ -1186,7 +1187,7 @@ krustpunkts ir $H$. Pamatot, ka $S_{AGHI} = S_{BEG}+S_{CEHF}+S_{DFI}$.
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleAreaFromBaseAltitude
 * topic:ParallelogramArea
-* _hasSolutionConcept: ParallelogramProperties, Polygon, Triangle, FiniteSet
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_Polygon,TRM_Triangle,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting, ParallelogramProperties
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -1247,7 +1248,7 @@ Cik ir tādu deviņciparu tālruņa numuru, kas varētu būt Zanes tālruņa num
 * topic:RuleOfProduct
 * topic:DivisibilityRulesLastDigits
 * topic:DivisibilityRulesFor3And9
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRules, FiniteSequenceArrangement, CountingProductRule, QuadrilateralFamilies
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_FiniteSequenceArrangement,TRM_CountingProductRule,TRM_QuadrilateralFamilies
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, FixedInvariantNumeric, RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConfusingNecessaryWithSufficientCondition

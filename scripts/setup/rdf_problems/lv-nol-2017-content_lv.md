@@ -21,7 +21,7 @@ joslām noteikti nebrauca autovadītājs?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PalindromeNumbers, DigitRepresentation, DirectProportion, LinearInequality
+* solutionConcept:1:TRM_PalindromeNumbers,TRM_DigitRepresentation,TRM_DirectProportion,TRM_LinearInequality
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -67,7 +67,7 @@ iegūtais skaitlis dalās ar $3$. Kādu lielāko skaitli varēja iegūt?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, ExampleInsteadOfProof
@@ -108,7 +108,7 @@ kad tie visi reizē atkal dosies medībās?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: LCM, DivisibilityRelation, MultiplesSet, PeriodicSequence
+* solutionConcept:1:TRM_LCM,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_PeriodicSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence
 * _hasReasoningMistake: ConfusingDivisorAndMultiple
@@ -150,7 +150,7 @@ skat. 1.att.
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: CircleAndDisk, QuadrilateralFamilies, ExhaustiveCheck, CaseAnalysis
+* solutionConcept:1:TRM_CircleAndDisk,TRM_QuadrilateralFamilies,TRM_ExhaustiveCheck,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
@@ -191,7 +191,7 @@ bijis tieši vienu reizi.
 
 * questionType:
 * domain: Comb,Geom
-* _hasSolutionConcept: HamiltonianPath, GraphConcept, LatticeGrid, ExhaustiveCheck
+* solutionConcept:1:TRM_HamiltonianPath,TRM_GraphConcept,TRM_LatticeGrid,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -232,7 +232,7 @@ summa. Kā var noteikti zināt, ka pirmais čeks bija kļūdains?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DivisionWithRemainder, RationalNumbers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules
 * _hasReasoningMistake: 
@@ -264,7 +264,7 @@ skaitlis dalās ar $9$. Kādu lielāko skaitli varēja iegūt?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample
@@ -309,7 +309,7 @@ tieši vienu reizi.
 
 * questionType:
 * domain: Comb,Geom
-* _hasSolutionConcept: HamiltonianPath, LatticeGrid, GraphConcept, Coloring, Invariant
+* solutionConcept:1:TRM_HamiltonianPath,TRM_LatticeGrid,TRM_GraphConcept,TRM_Coloring,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -348,7 +348,7 @@ vienāda garuma nogriežnoos.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, PointLineSegmentRay, Angle, TriangleSpecialLines, LatticeGrid
+* solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_Angle,TRM_TriangleSpecialLines,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod:
 * _hasReasoningMistake: RelyingOnDiagramAppearance, MisuseOfMidpointOrParallel
@@ -384,7 +384,7 @@ salīdzinot ar situāciju pirms tās?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, VariableExpression, DirectProportion
+* solutionConcept:1:TRM_RationalNumbers,TRM_VariableExpression,TRM_DirectProportion
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -427,7 +427,7 @@ labi. Cik dažādos veidos varde no rūtiņas $A$ var nokļut rūtiņā $B$
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticePath, CountingSumRule, LatticeGrid
+* solutionConcept:1:TRM_LatticePath,TRM_CountingSumRule,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: DynamicProgramming, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -463,7 +463,7 @@ vērtības un pamato, ka citu nav!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, CoprimeIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -503,7 +503,7 @@ kā lapa var būt sagriezta $4$ daļās, skat. 14.att.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: CircleAndDisk, QuadrilateralFamilies, ExhaustiveCheck, CaseAnalysis
+* solutionConcept:1:TRM_CircleAndDisk,TRM_QuadrilateralFamilies,TRM_ExhaustiveCheck,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, ConcludingFromZeroOrEdgeCase
@@ -536,7 +536,7 @@ $\sphericalangle BAF=\sphericalangle BEF!$
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, ParallelPerpendicular, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_ParallelPerpendicular,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -589,7 +589,7 @@ izmestas, vismaz viena iekrāsotā rūtiņa paliktu neizmesta?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
-* _hasSolutionConcept: Coloring, LatticeGrid, PigeonholePrinciple, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_PigeonholePrinciple,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, PigeonholePrincipleBasic, RuleOfSumDisjointCases
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
@@ -640,7 +640,7 @@ platība. Aprēķini slidotavas platību!
 
 * questionType:
 * domain: Geom,Alg
-* _hasSolutionConcept: QuadrilateralFamilies, VariableExpression, LinearEquation, SquareOfSumIdentity
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_VariableExpression,TRM_LinearEquation,TRM_SquareOfSumIdentity
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -682,7 +682,7 @@ un pamato, ka citu nav!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, DivisibilityRules
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DivisibilityRules
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -731,7 +731,7 @@ ir bijis tieši vienu reizi.
 
 * questionType:
 * domain: Comb,Geom
-* _hasSolutionConcept: HamiltonianPath, GraphConcept, PigeonholePrinciple, ProofByContradiction
+* solutionConcept:1:TRM_HamiltonianPath,TRM_GraphConcept,TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -781,7 +781,7 @@ iekrāsotās daļas (skat. 23.att.) laukuma attiecību pret $ABCD$ laukumu!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: QuadrilateralFamilies, TriangleCongruence, Angle, DirectProportion
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_TriangleCongruence,TRM_Angle,TRM_DirectProportion
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, AreaWithoutPosition
@@ -830,7 +830,7 @@ nav!
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DivisibilityRelation, DivisorsSet, LinearEquation, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_LinearEquation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -909,7 +909,7 @@ vairāk nekā viens metrs koka sijas. Cik sver viens metrs katras sijas?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, QuadraticEquation, RationalNumbers
+* solutionConcept:1:TRM_VariableExpression,TRM_QuadraticEquation,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -956,7 +956,8 @@ Pierādīt, ka $9x^{6}-x^{3}+1 > 0$ visiem reāliem $x$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity, PositiveAndNegative
+* solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity,TRM_PositiveAndNegative
+* solutionConcept:2:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity,TRM_PositiveAndNegative
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteTheSquareForNonNegativity, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
@@ -1010,7 +1011,7 @@ $E$ sadala sānu malu $CD$ ?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, PointLineSegmentRay, DirectProportion
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_PointLineSegmentRay,TRM_DirectProportion
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting
 * _hasReasoningMistake: WrongAreaProportionality, AreaWithoutPosition
@@ -1049,7 +1050,7 @@ $9801:1089=9$. Atrast vēl divus citus pārdabiskus skaitļus!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, PositiveIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, PositionalNotation
 * _hasReasoningMistake: 
@@ -1089,7 +1090,7 @@ nepārsniedz $2017$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: PigeonholePrinciple, EvenOddParity, Counterexample, FiniteSet
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_EvenOddParity,TRM_Counterexample,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleBasic, ExtremalElementArgument, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching

@@ -282,7 +282,7 @@ Ievērojam, ka $KO=OM+MK=3MK=\frac{a}{4}$, no kurienes $MK=\frac{a}{12}$.
 
 Tātad $AM=AK+MK=\frac{a}{4}+\frac{a}{12}=\frac{a}{3}$.
 
-![](LV.vol.2022.10.2A.png)
+![](LV.VOL.2022.10.2A.png)
 
 
 # <lo-sample/> LV.VOL.2022.10.3

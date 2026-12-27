@@ -347,7 +347,7 @@ $f(2011)=100$, bet $f(11)=1000$?
 * domain:NT
 * topic:PolynomialDifferenceDivisibility
 * topic:AdvancedIdentities
-* concepts:integer-polynomial
+* statementConcept:TRM_IntegerPolynomials
 * _subdomain: DOM_IntegerPolynomials
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1

@@ -14,7 +14,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -52,7 +52,7 @@ $22$-jam, bet $60$-ais vagoniņš - pretī $86$-jam (skat. 1.zīm.). Atrast $n$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, CountingSumRule
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -85,7 +85,7 @@ atkārtojot šādus gājienus?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess, OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -123,7 +123,7 @@ Kāds lielākais daudzums krāsu var būt izmantots?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Coloring, GraphConcept, FiniteSet, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_FiniteSet,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: CountingAdjacencyPairs
@@ -169,7 +169,7 @@ pilsētā $A$ un kura kopgarums ir tieši $863~\mathrm{km}$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, WalkPathCycle, EvenOddParity, Invariant
+* solutionConcept:1:TRM_GraphConcept,TRM_WalkPathCycle,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -206,7 +206,7 @@ tabulā ierakstīto skaitļu summa?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, EvenOddParity, PositiveIntegers, LatticeGrid
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_EvenOddParity,TRM_PositiveIntegers,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -248,7 +248,7 @@ Vai tas iespējams, ja **(A)** $n=2004$, **(B)** $n=2005$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, EvenOddParity, ProofByContradiction, CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_EvenOddParity,TRM_ProofByContradiction,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -287,7 +287,7 @@ Gabali var būt novietoti arī citādi.
 * questionType:
 * domain: Geom,Comb
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LinearDiophantine, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_Tiling,TRM_LinearDiophantine,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _newReasoningMethodLabel: LinearDiophantineEquation
@@ -325,7 +325,7 @@ uzrakstītajiem var izvēlēties tādus divus, kuru reizinājums dalās ar $21$.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, MultiplesSet, PigeonholePrinciple, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_PigeonholePrinciple,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -376,7 +376,7 @@ Pierādīt, ka
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: DirectedGraph, BinaryRelation, WalkPathCycle, VertexDegree, ExistenceVsUniversal
+* solutionConcept:1:TRM_DirectedGraph,TRM_BinaryRelation,TRM_WalkPathCycle,TRM_VertexDegree,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -416,7 +416,7 @@ lai katru divu atlikušo summa būtu salikts skaitlis?
 * sameAs:LV.NOL.2003.7.4
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, OptimumProofStructure, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_OptimumProofStructure,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -450,7 +450,7 @@ vienā punktā?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: LinearFunction, CoordinatePlane, EquationSystem, OrderedPair
+* solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_EquationSystem,TRM_OrderedPair
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -487,7 +487,7 @@ veselu malu.
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* _hasSolutionConcept: Tiling, Triangle, EvenOddParity, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_Triangle,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -533,7 +533,8 @@ dalītāju summu.
 * questionType:B: QTY_Prove
 * questionType:C: QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisorsSet, MultiplesSet, EvenOddParity
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet,TRM_EvenOddParity
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_MultiplesSet,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, ParityArgument, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, ConfusingDivisorAndMultiple
@@ -591,7 +592,7 @@ no iespējām pastāv īstenībā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -632,7 +633,7 @@ decimālais pieraksts sākas ar ciparu $1$?
 * questionType:QTY_FindValue
 * domain:NT
 * seeAlso:LV.NOL.2004.8.2
-* _hasSolutionConcept: DigitRepresentation, NumberSequence, CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_NumberSequence,TRM_CountingSumRule
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: 
@@ -674,7 +675,7 @@ daudzums rūtiņu var būt izcilas?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, FiniteSet, ProofByContradiction, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_FiniteSet,TRM_ProofByContradiction,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -718,7 +719,8 @@ Ar kādu mazāko jautājumu skaitu Juris var noteikti noskaidrot $n$?
 * questionType:QTY_FindOptimal,QTY_ConstructProcedure
 * domain:NT
 * subdomain:DOM_MakingMoves
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, DecisionTree, OptimumProofStructure
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, MissingBoundOrExample
@@ -768,7 +770,7 @@ tādu punktu $C$, ka $A,\ B$ un $C$ ir vienādsānu trijstūra virsotnes?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, PointLineSegmentRay, ParallelPerpendicular, CircleAndDisk, ExhaustiveCheck
+* solutionConcept:1:TRM_Triangle,TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_CircleAndDisk,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis, PerpendicularBisector, IsoscelesTriangleProperties
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, ConcludingFromZeroOrEdgeCase
@@ -800,7 +802,7 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, PolynomialAndRoots, DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: FactorAndUseZeroProductRule, EquivalentTransformationsOfEquationsAndInequalities, SubstitutionForSimplification
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination, MissedSolutionsWhenSquareRootOfSquare
@@ -839,7 +841,7 @@ $$a^{2}-ab+b^{2} \geq 5a+5b-25$$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity
+* solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
@@ -868,7 +870,7 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PrimeNumbers, DigitRepresentation, LastDigit, DivisibilityRules
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRules
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, PrimeOnePointConfusion
@@ -907,7 +909,7 @@ $A$. Taisne $t$ pieskaras abām riņķa līnijām punktā $A$ un krusto to kopē
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, PointLineSegmentRay, PythagoreanTheorem
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_PointLineSegmentRay,TRM_PythagoreanTheorem
 * _readingDifficulty: medium
 * _hasReasoningMethod: PythagoreanTheorem
 * _newReasoningMethodLabel: TangentSegmentsFromExternalPoint
@@ -948,7 +950,7 @@ diviem, iegūst visus naturālos skaitļus no $1$ līdz $15$ ieskaitot?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: PositiveIntegers, TotalOrder, ProofByContradiction, PigeonholePrinciple
+* solutionConcept:1:TRM_PositiveIntegers,TRM_TotalOrder,TRM_ProofByContradiction,TRM_PigeonholePrinciple
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitAssumptionAboutObjectsBeingDistinct, ConfusingNecessaryWithSufficientCondition
@@ -995,7 +997,7 @@ $1;\ 2;\ 3;\ 4$?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: RecurrentSequence, PeriodicSequence, LastDigit, EvenOddParity, PigeonholePrinciple
+* solutionConcept:1:TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_LastDigit,TRM_EvenOddParity,TRM_PigeonholePrinciple
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence, ParityArgument, PigeonholeInNT, ProofByContradiction
 * _hasReasoningMistake: ExampleInsteadOfProof

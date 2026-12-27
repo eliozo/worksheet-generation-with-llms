@@ -387,7 +387,7 @@ kvadrāti.
 * topic:FibonacciNumbers
 * topic:PeriodicRemainders
 * topic:ModularArithmetic
-* concepts:fibonacci-sequence,full-square
+* statementConcept:TRM_FibonacciLikeSequence,TRM_PerfectSquares
 * _subdomain: DOM_IntegerSequences
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

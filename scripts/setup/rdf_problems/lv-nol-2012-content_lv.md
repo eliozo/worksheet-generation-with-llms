@@ -12,7 +12,7 @@ Parādīt, kā no skaitļa $5$ var iegūt skaitli $21$, vairakkārt pielietojot 
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, StateSpaceProcess, PositiveIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -41,7 +41,7 @@ Cik rūtiņas liels ir kvadrāta $ABCD$ laukums (skat. 1.zīm.)?
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, LatticeGrid
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition
@@ -75,7 +75,7 @@ cipariem $1,\ 2,\ 3,\ 4,\ 5,\ 7,\ 8$ izmantots tieši vienu reizi.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, MultiplesSet
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule
@@ -117,7 +117,7 @@ uzziedētu atšķirīgas krāsas tulpes un lai katrā rindā jebkuras trīs pēc
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, EvenOddParity, ExistenceVsUniversal
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -165,7 +165,7 @@ $2$: $11,\ 12,\ 22,\ 21$.)
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, FiniteSequenceArrangement, ExhaustiveCheck, WalkPathCycle, EulerPath
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck,TRM_WalkPathCycle,TRM_EulerPath
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -196,7 +196,7 @@ summa dalās ar $5$.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitSum, DivisibilityRelation, DigitRepresentation
+* solutionConcept:1:TRM_DigitSum,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: 
@@ -226,7 +226,7 @@ skaitlis $53421$?
 
 * questionType:QTY_FindValue
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, TotalOrder, CountingProductRule, FiniteSequenceArrangement
+* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_CountingProductRule,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections
@@ -263,7 +263,7 @@ un riņķa līniju, kas krusto uzzīmētā daudzstūra katru malu tieši vienā 
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: Polygon, CircleAndDisk, EvenOddParity, CaseAnalysis
+* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_EvenOddParity,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -304,7 +304,7 @@ jebkuru divu blakus stāvošu skaitļu summa būtu pirmskaitlis?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: EvenOddParity, PrimeNumbers, Polygon, Invariant
+* solutionConcept:1:TRM_EvenOddParity,TRM_PrimeNumbers,TRM_Polygon,TRM_Invariant
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -342,7 +342,7 @@ var uzdot tieši vienu jautājumu, uz kuru viņš var atbildēt tikai ar "jā" v
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* _hasSolutionConcept: DecisionTree, ExhaustiveCheck, TotalOrder
+* solutionConcept:1:TRM_DecisionTree,TRM_ExhaustiveCheck,TRM_TotalOrder
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -399,7 +399,7 @@ vairākas reizes jebkādā secībā?
 * topic:GraphAlgorithms
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, StateSpaceProcess, GraphConcept, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_StateSpaceProcess,TRM_GraphConcept,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -433,7 +433,7 @@ starp kuriem ir astoņstūris.
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Polygon, PointLineSegmentRay, ExistenceVsUniversal
+* solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: 
@@ -464,7 +464,7 @@ skaitļu reizinājumus. Cik no šiem septiņiem reizinājumiem ir pozitīvi?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: PositiveAndNegative, FiniteSequenceArrangement, CircleAndDisk, ProofByContradiction, CaseAnalysis
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_CircleAndDisk,TRM_ProofByContradiction,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -507,7 +507,8 @@ Pierādīt, ka $1004041$ nav pirmskaitlis.
 * topic:DivisibilityRulesOther
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, DivisibilityRules, DigitRepresentation
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
@@ -552,7 +553,7 @@ ar malas garumu $2$ un kuros ierakstīto skaitļu summa ir vismaz $18$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: Triangle, DissectionIntoCongruent, FiniteSet, PigeonholePrinciple
+* solutionConcept:1:TRM_Triangle,TRM_DissectionIntoCongruent,TRM_FiniteSet,TRM_PigeonholePrinciple
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple, PackingDisjointShapes
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -586,7 +587,7 @@ reizinātājiem ir lielāks nekā $1$.
 * topic:StandardIdentities
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DiffOfSquaresFactoring, WholeIntegers
+* solutionConcept:1:TRM_DiffOfSquaresFactoring,TRM_WholeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions
 * _hasReasoningMistake: 
@@ -618,7 +619,7 @@ Pierādīt, ka punkts $F$ ir malas $BC$ viduspunkts.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum, PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -652,7 +653,7 @@ vieni.)
 * topic:EuclideanLemma
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitProduct, DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitProduct,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDivisibilityDirection
@@ -682,7 +683,7 @@ uzzīmētie punkti atrastos tieši $1~\mathrm{cm}$ attālumā.
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: PointLineSegmentRay, CoordinatePlane, GraphConcept, VertexDegree
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_CoordinatePlane,TRM_GraphConcept,TRM_VertexDegree
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -718,7 +719,7 @@ uzskatāmi par vienādiem.)
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, Rotation, AxialSymmetry
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_Rotation,TRM_AxialSymmetry
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -751,7 +752,7 @@ $a+b=2012$. Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: QuadraticFunction, FunctionConcept, IrrationalAndReals, CoordinatePlane
+* solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_IrrationalAndReals,TRM_CoordinatePlane
 * _readingDifficulty: low
 * _hasReasoningMethod: ParameterizedInvariantValue
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -781,7 +782,7 @@ izvēles.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: AreaWithoutPosition, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -815,7 +816,7 @@ katrā grupā būtu tieši $5$, $6$ vai $7$ cilvēki?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: NumberPartitions, DivisionWithRemainder, ExhaustiveCheck, PositiveIntegers
+* solutionConcept:1:TRM_NumberPartitions,TRM_DivisionWithRemainder,TRM_ExhaustiveCheck,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -862,7 +863,7 @@ divu iepriekšējo locekļu kvadrātu summas pēdējo ciparu.
 * questionType:A: QTY_Decide
 * questionType:B: QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: RecurrentSequence, PeriodicSequence, EvenOddParity, LastDigit
+* solutionConcept:1:TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_EvenOddParity,TRM_LastDigit
 * _readingDifficulty: low
 * _hasReasoningMethod: PeriodicSequence, ParityArgument, LastDigitAnalysis
 * _hasReasoningMistake: ExampleInsteadOfProof, CarelessModularComputation
@@ -905,7 +906,7 @@ ka šo skaitļu summa dalās ar $n$.
 
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: CoprimeIntegers, DivisibilityRelation, PositiveIntegers, EvenOddParity
+* solutionConcept:1:TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: InvariantMethod
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -1116,7 +1117,7 @@ simetrisku $8$-ciparu skaitli?
 
 <small>
 
-* concepts:palindrome
+* statementConcept:TRM_PalindromeNumbers
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideExistence

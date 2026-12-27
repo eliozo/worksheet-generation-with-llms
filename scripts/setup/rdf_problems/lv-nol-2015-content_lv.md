@@ -10,7 +10,7 @@ Braukšanas ātrums visā ceļa posmā bija viens un tas pats.
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: DirectProportion, ArithmeticMean
+* solutionConcept:1:TRM_DirectProportion,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -46,7 +46,7 @@ palīgiem?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -91,7 +91,7 @@ grozīt, bet nedrīkst apmest otrādi.
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, Tiling, Rotation, LatticeGrid
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Tiling,TRM_Rotation,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod:
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -128,7 +128,8 @@ citu nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, DivisibilityRules, PrimeFactorization
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DivisibilityRules
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, DivisibilityRules, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -179,7 +180,7 @@ nav iespējams precīzi noteikt tajā esošā ūdens daudzumu.
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* _hasSolutionConcept: DivisionWithRemainder, MultiplesSet, CaseAnalysis
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_MultiplesSet,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -226,7 +227,7 @@ eiro un otrās - $21$ eiro! (Pakas cena veidojas, saskaitot tajā ielikto
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: EquationSystem, LinearEquation, RationalNumbers
+* solutionConcept:1:TRM_EquationSystem,TRM_LinearEquation,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -260,7 +261,7 @@ darbības, var panākt, ka kādā brīdī visās lādēs būs vienāds skaits mo
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -300,7 +301,7 @@ Vai iespējams, ka neviena no šīm summām nav pirmskaitlis?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion
@@ -337,7 +338,8 @@ rūtiņu malām.
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, ChessboardColoring, Invariant, LatticeGrid, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_LatticeGrid,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -393,7 +395,7 @@ vērtības!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: DivisorsSet, DivisibilityRelation, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisorsSet,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, PrimeFactorization
 * _hasReasoningMistake: UnstatedNumberSetAssumption, ExampleInsteadOfProof
@@ -429,7 +431,7 @@ Atrisini vienādojumu $\frac{8a-5}{5}-\frac{2a-7}{2}=-3$.
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: LinearEquation, RationalNumbers, VariableExpression
+* solutionConcept:1:TRM_LinearEquation,TRM_RationalNumbers,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -472,7 +474,7 @@ tieši $2015$ mājlopus?
 * topic:InvariantParity
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, ParityArgument
 * _hasReasoningMistake: 
@@ -525,7 +527,8 @@ Vai iespējams, ka visas iegūtās summas ir pirmskaitļi?
 * topic:ExhaustionMethod
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, ChessboardColoring, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers
+* solutionConcept:2:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_ChessboardColoring,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -567,7 +570,7 @@ skaitlis?
 
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: QuadrilateralFamilies, Tiling, PositiveIntegers, RationalNumbers, Counterexample
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Tiling,TRM_PositiveIntegers,TRM_RationalNumbers,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -607,7 +610,7 @@ atsvariem var noteikt katra veida monētu skaitu?
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, CaseAnalysis, DecisionTree
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_CaseAnalysis,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -658,7 +661,8 @@ Pierādi, $ka$
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, EvenOddParity, DivisibilityRules
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_EvenOddParity
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_EvenOddParity,TRM_DivisibilityRules
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases
@@ -715,7 +719,8 @@ iespējams, ka "Šrotiņā" kāda mēneša $21.$ datumā būs tieši $2015$ maš
 * topic:InvariantRemainder
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, Invariant, DivisibilityRules, DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_Invariant,TRM_DivisibilityRules,TRM_DigitSum
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules, ModularArithmetic
 * _hasReasoningMistake: CarelessModularComputation, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -768,7 +773,7 @@ vismazākais, ja zināms, ka $a>b>c>d>0$? Pamato atbildi!
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: LinearInequality, VariableExpression, PositiveAndNegative, TotalOrder
+* solutionConcept:1:TRM_LinearInequality,TRM_VariableExpression,TRM_PositiveAndNegative,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, ProvingByEquivalenceChain
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion, WrongDirectionOfInequalityChain
@@ -825,7 +830,7 @@ $\sphericalangle MAN+\sphericalangle MCN=60^{\circ}$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleCongruence, PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleCongruence,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -864,7 +869,7 @@ naturāls skaitlis. Vai kvadrāta $ABCD$ perimetrs noteikti ir naturāls skaitli
 
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: QuadrilateralFamilies, PositiveIntegers, CountingSumRule
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PositiveIntegers,TRM_CountingSumRule
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -903,7 +908,7 @@ Atrisināt vienādojumu $\frac{5}{x^{2}-9}-\frac{1}{3-x}=\frac{1}{2}$.
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: QuadraticEquation, VariableExpression, FunctionDomainRange, DiffOfSquaresFactoring
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VariableExpression,TRM_FunctionDomainRange,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UncheckedConsistencyOfFoundValues, UnjustifiedCancellationOrCombination, RootLossByDivisionByExpression
@@ -963,7 +968,7 @@ ierakstīts skaitlis $2014$?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, Polygon
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ImplicitParityOrModularAssumption, ConfusingNecessaryWithSufficientCondition
@@ -1003,7 +1008,7 @@ līdzīgos trijstūros?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, TriangleSimilarity, ParallelPerpendicular, PositiveIntegers
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSimilarity,TRM_ParallelPerpendicular,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: SimilarTriangles, AuxiliaryLines
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, WrongTriangleSimilarityOrCongruence
@@ -1068,7 +1073,7 @@ izdarīt!
 * questionType:A: QTY_Prove
 * questionType:B: QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: ArithmeticMean, DivisibilityRelation, DivisionWithRemainder, MagicConfiguration, PositiveIntegers
+* solutionConcept:1:TRM_ArithmeticMean,TRM_DivisibilityRelation,TRM_DivisionWithRemainder,TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, CountTheSameQuantityInTwoWays, ProofByContradictionInAlgebra, ParityOrModularArgumentForEquations, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, ConcreteToGeneralLeap
@@ -1134,7 +1139,7 @@ Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti!
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: QuadraticFunction, FunctionConcept, CoordinatePlane, IrrationalAndReals
+* solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_CoordinatePlane,TRM_IrrationalAndReals
 * _readingDifficulty: low
 * _hasReasoningMethod: ParameterizedInvariantValue, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap

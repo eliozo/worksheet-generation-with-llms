@@ -9,7 +9,7 @@ $$\frac{5}{16}; \frac{\square}{5}; \frac{3}{4}$$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, LCM, DivisibilityRelation, PositiveIntegers
+* solutionConcept:1:TRM_RationalNumbers,TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: 
@@ -45,7 +45,7 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $8$; **(B)** $18$?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, DigitSum, EvenOddParity, CoprimeIntegers
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration, CoprimeFactorsDivisibility
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, ExampleInsteadOfProof
@@ -86,7 +86,8 @@ malas garums ir $1~\mathrm{cm}$, ir nepieciešami, lai aplīmētu visu šo figū
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: BasicSolids, Tiling, CountingSumRule, ExhaustiveCheck
+* solutionConcept:1:TRM_BasicSolids,TRM_Tiling,TRM_CountingSumRule
+* solutionConcept:2:TRM_BasicSolids,TRM_Tiling,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountingByDoubleCounting
 * _newReasoningMethodLabel: SurfaceAreaCounting
@@ -133,7 +134,7 @@ $$\begin{aligned}
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: PositiveIntegers, EquationSystem, ExistenceVsUniversal
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EquationSystem,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: 
@@ -162,7 +163,7 @@ dalījuma līnijas ietu pa rūtiņu līnijām!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Tiling, QuadrilateralFamilies, LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_QuadrilateralFamilies,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -193,7 +194,7 @@ Olafam. Cik naudas ir katram brālim?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
+* solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -236,7 +237,7 @@ Kāds ir mazākais iegūtais skaitlis, kas dalās ar **(A)** $9$; **(B)** $24$?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, DivisibilityRelation, CoprimeIntegers
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, MissingBoundOrExample
@@ -276,7 +277,7 @@ $3;\ 4;\ 5;\ 6;\ 7;\ 8;\ 9;\ 10$ vienības!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Polygon, LatticeGrid, PointLineSegmentRay
+* solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: 
@@ -307,7 +308,7 @@ vieglāko, gan pašu smagāko monētu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: TotalOrder, SetPartition, FiniteSet
+* solutionConcept:1:TRM_TotalOrder,TRM_SetPartition,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExtremalElementArgument
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -357,7 +358,7 @@ pareizu reizināšanas piemēru! Neviens skaitlis tajā nedrīkst sākties ar $0
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, LastDigit, EvenOddParity, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_EvenOddParity,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, ParityArgument, BoundingArgument
 * _hasReasoningMistake: WrongDigitSumRange
@@ -406,7 +407,7 @@ nekā Bruno, Cildai ir vairāk naudas nekā Aivaram, Dainai - vairāk nekā Cild
 * questionType:A:
 * questionType:B:
 * domain: Alg
-* _hasSolutionConcept: DivisionWithRemainder, TotalOrder, Counterexample
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_TotalOrder,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -448,7 +449,7 @@ kas dalās ar $99$.
 * topic:DivisibilityRulesOther
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitRepresentation, DigitSum, CoprimeIntegers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, WrongDigitSumRange
@@ -492,7 +493,7 @@ sakrīt.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: AxialSymmetry, Polygon, Rotation
+* solutionConcept:1:TRM_AxialSymmetry,TRM_Polygon,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -526,7 +527,7 @@ pārējām? Pašu monētu atrast nav nepieciešams.
 * domain:Comb
 * seeAlso:LV.NOL.2019.7.2
 * seeAlso:LV.SOL.2020.9.3
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -576,7 +577,8 @@ izpildās vienādības $a+b=cd$ un $ab=c+d$ ?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: WholeIntegers, EquationSystem, ExistenceVsUniversal
+* solutionConcept:1:TRM_WholeIntegers,TRM_ExistenceVsUniversal
+* solutionConcept:2:TRM_EquationSystem,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: UncheckedConsistencyOfFoundValues, ConcreteToGeneralLeap
@@ -628,7 +630,7 @@ Aprēķini izteiksmes $\sqrt{a-b}+\sqrt{b-c}+\sqrt{c-d}+\sqrt{d-a}$ vērtību!
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, IrrationalAndReals, LinearInequality, TotalOrder
+* solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_LinearInequality,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseTrivialInequalitiesAndAddThem
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain
@@ -664,7 +666,8 @@ $104$. Pierādi, ka otrais skaitlis $BURBUĻUVANNA$ nedalās ar $56$.
 * topic:DivisibilityRulesFor2And4
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DivisibilityRules, DivisibilityRelation, DigitRepresentation, ProofByContradiction
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_ProofByContradiction
+* solutionConcept:2:TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, PositionalNotation, ProofByContradiction, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility
@@ -720,7 +723,7 @@ $P$ atrodas uz $AD,\ Q$ - uz $BC$ un $PQ=QD$. Pierādīt, ka $DP=2AP$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: QuadrilateralFamilies, ParallelogramProperties, TriangleCongruence, TriangleSpecialLines
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_ParallelogramProperties,TRM_TriangleCongruence,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AuxiliaryLines, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -756,7 +759,7 @@ pati sevi krustot vai pieskarties.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Coloring, Invariant, LatticeGrid, Polygon, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_Invariant,TRM_LatticeGrid,TRM_Polygon,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -802,7 +805,7 @@ tieši $3$ centi nevar iegūt pēc PVN pievienošanas.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, FunctionConcept, FiniteSet, CountingSumRule
+* solutionConcept:1:TRM_RationalNumbers,TRM_FunctionConcept,TRM_FiniteSet,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -844,7 +847,7 @@ koordinātas!
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: LinearFunction, InverseProportion, QuadraticEquation, VietasFormulas, CoordinatePlane
+* solutionConcept:1:TRM_LinearFunction,TRM_InverseProportion,TRM_QuadraticEquation,TRM_VietasFormulas,TRM_CoordinatePlane
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: RootLossByDivisionByExpression, UncheckedConsistencyOfFoundValues
@@ -889,7 +892,7 @@ vairākus (vismaz divus), kuru summa dalās ar $4$.
 * questionType:A:
 * questionType:B:
 * domain: Comb,NT
-* _hasSolutionConcept: ModularArithmetic, DivisionWithRemainder, EvenOddParity, PigeonholePrinciple, CaseAnalysis
+* solutionConcept:1:TRM_ModularArithmetic,TRM_DivisionWithRemainder,TRM_EvenOddParity,TRM_PigeonholePrinciple,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, ModularArithmetic, ParityArgument, NumberConstruction
 * _hasReasoningMistake: IncompleteResidueCases, ExampleInsteadOfProof
@@ -950,7 +953,7 @@ Aprēķināt $\sphericalangle BAC$ lielumu!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleCongruence, TriangleAngleSum, Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_TriangleAngleSum,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, CongruentTriangles, AuxiliaryLines, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
@@ -999,7 +1002,7 @@ Cik partijas izspēlēja Uzrocis?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Invariant, EvenOddParity, FiniteSequenceArrangement
+* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1037,7 +1040,7 @@ vērtība būtu $0$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PerfectSquares, DivisibilityRelation, FiniteSequenceArrangement
+* solutionConcept:1:TRM_PerfectSquares,TRM_DivisibilityRelation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, AlgebraicManipulationForInteger
 * _hasReasoningMistake: ExampleInsteadOfProof

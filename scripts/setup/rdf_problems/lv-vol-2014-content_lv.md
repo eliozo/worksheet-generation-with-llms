@@ -279,7 +279,7 @@ $\frac{n^{3}+3}{n+3}$, gan $\frac{n^{4}+4}{n+4}$ ir veseli skaitļi.
 * domain:NT
 * topic:PolynomialLongDivision
 * topic:DivisorNumberAndSum
-* concepts:integer-polynomial
+* statementConcept:TRM_VariableExpression
 * _subdomain: DOM_IntegerEquations
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -410,7 +410,7 @@ ir lielākā summa, kuru nav iespējams apmaksāt izmantojot tikai šīs pastmar
 * domain:NT
 * topic:ArithmeticSeriesAll
 * topic:NumTheoryInequalityLargeIntervals
-* concepts:linear-expression
+* statementConcept:TRM_FrobeniusType
 * _subdomain: DOM_IntegerConditions
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

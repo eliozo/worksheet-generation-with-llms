@@ -7,7 +7,7 @@ reizinājums būtu $119$?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, NumberPartitions, PrimeFactorization
+* solutionConcept:1:TRM_PositiveIntegers,TRM_NumberPartitions,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, PrimeFactorization
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -37,7 +37,7 @@ Cik rūtiņas liels ir trijstūra $ABC$ laukums?
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Triangle, LatticeGrid, Polygon
+* solutionConcept:1:TRM_Triangle,TRM_LatticeGrid,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -87,7 +87,7 @@ nevienā brīdī autobusā netika pārvadāts vairāk pasažieru kā autobusā i
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: ExhaustiveCheck, FiniteSequenceArrangement, CaseAnalysis, LinearInequality
+* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis,TRM_LinearInequality
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -141,7 +141,7 @@ $3 \times 3$ rūtiņu kvadrātā, kas ir lielā kvadrāta daļa, ir iekrāsotas 
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Geom
-* _hasSolutionConcept: Coloring, LatticeGrid, ExistenceVsUniversal
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -175,7 +175,7 @@ laiks, pēc kura visas raganas būs iemācījušās visas jaunās burvestības?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: GraphConcept, OptimumProofStructure, FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -213,7 +213,7 @@ skaitlis ir vienāds ar pārējo skaitļu summu?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, SetPartition, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_SetPartition,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -246,7 +246,7 @@ $12345, 12354, 12435, \ldots$. Kurš pēc kārtas šajā virknē ir skaitlis $45
 
 * questionType:QTY_FindValue
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, OrderedSelection, CountingProductRule, TotalOrder
+* solutionConcept:1:TRM_DigitRepresentation,TRM_OrderedSelection,TRM_CountingProductRule,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, IncompleteCaseAnalysisInCombinatorialBranching
@@ -279,7 +279,7 @@ Vai var atrast tādus veselus skaitļus $x$ un $y$, ka
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, WholeIntegers, LinearDiophantine, GCD
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_WholeIntegers,TRM_LinearDiophantine,TRM_GCD
 * _readingDifficulty: low
 * _hasReasoningMethod: DiophantineEquations, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -313,7 +313,7 @@ vienādās daļās tā, lai katrā no tām būtu pa vienam melnam un pa vienam b
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, FiniteSet
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy, AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -346,7 +346,7 @@ visas rūtiņas ir neizkrāsotas.
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, LatticeGrid, ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -379,7 +379,7 @@ Atrodiet skaitļa $1^{2}+2^{2}+\cdots+99^{2}$ pēdējo ciparu.
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_Congruences
-* _hasSolutionConcept: LastDigit, DigitRepresentation, PerfectSquares, ExhaustiveCheck
+* solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -419,7 +419,7 @@ $(n+1)(n+2)(n+3)$ dalās ar $125$?
 * questionType:QTY_FindValue
 * domain:NT
 * subdomain:DOM_Divisibility
-* _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, MultiplesSet, CountingProductRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_MultiplesSet,TRM_CountingProductRule
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument
 * _hasReasoningMistake: IncompleteResidueCases, NonCoprimeFactorDivisibility
@@ -455,7 +455,7 @@ reizinājumus. Cik no tiem ir pozitīvi?
 * domain:Comb
 * subdomain:DOM_CombinatorialStructures
 * topic:CountingUsingSymmetry
-* _hasSolutionConcept: PositiveAndNegative, FiniteSequenceArrangement, ProofByContradiction, CaseAnalysis
+* solutionConcept:1:TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -502,7 +502,7 @@ rūtiņām sauksim rūtiņas, kurām ir kopīgs vismaz viens punkts).
 * subdomain:DOM_GridColoring
 * method:MTH_PigeonholePrincipleBasic
 * topic:SquareGridShapes
-* _hasSolutionConcept: PigeonholePrinciple, LatticeGrid, Coloring
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_LatticeGrid,TRM_Coloring
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrinciple, PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -546,7 +546,7 @@ procenti pilsētas iedzīvotāju ir godīgie iedzīvotāji un cik blēži?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:FormingEquations
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, EquationSystem, RationalNumbers
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_EquationSystem,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, CountTheSameQuantityInTwoWays, SystemOfEquationsAdditionOrSubstitution
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -590,7 +590,8 @@ ciparus. Pierādīt, ka $B-A$ dalās ar $9$.
 * domain:NT
 * subdomain:DOM_Divisibility
 * method:MTH_PolynomialTransformations
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitRepresentation, DigitSum
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_DigitSum
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, TelescopingAndIdentity
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof, WrongDigitSumRange
@@ -633,7 +634,7 @@ $p+q$?
 * questionType:QTY_FindAll
 * domain:Alg
 * topic:QuadraticEquationRootConditions
-* _hasSolutionConcept: QuadraticEquation, PolynomialAndRoots, VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -663,7 +664,7 @@ ir malas $BC$ viduspunkts.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -703,7 +704,7 @@ ir vienādi taisnstūri.)
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: QuadrilateralFamilies, LatticeGrid, OptimumProofStructure, ProofByContradiction, ExhaustiveCheck
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_ProofByContradiction,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradiction, AreaCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -752,7 +753,7 @@ partiju?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, LinearEquation, ArithmeticMean
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_LinearEquation,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, SystemOfEquationsAdditionOrSubstitution, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -790,7 +791,7 @@ Pierādīt, ka visu šādu funkciju grafikiem ir divi kopīgi punkti.
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: QuadraticFunction, FunctionConcept, IrrationalAndReals, CoordinatePlane
+* solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_IrrationalAndReals,TRM_CoordinatePlane
 * _readingDifficulty: low
 * _hasReasoningMethod: ParameterizedInvariantValue, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -823,7 +824,7 @@ $\sphericalangle ADE=2 \sphericalangle ABE$. Aprēķināt $\sphericalangle ABE$ 
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Angle, QuadrilateralFamilies, CircleAndDisk, Triangle, TriangleCongruence
+* solutionConcept:1:TRM_Angle,TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleCongruence
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
@@ -866,7 +867,7 @@ mazākā iespējamā $k$ vērtība?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, DivisibilityRelation, CircleAndDisk, OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_CircleAndDisk,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching
@@ -903,7 +904,7 @@ $7^{a}=7^{x}+7^{y}+7^{z}$.
 
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, LinearInequality, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LinearInequality,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument
 * _hasReasoningMistake: 
@@ -941,7 +942,7 @@ t.i., iegūs $1.$ vietu?
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: TotalOrder, FiniteSet, OptimumProofStructure, PigeonholePrinciple
+* solutionConcept:1:TRM_TotalOrder,TRM_FiniteSet,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

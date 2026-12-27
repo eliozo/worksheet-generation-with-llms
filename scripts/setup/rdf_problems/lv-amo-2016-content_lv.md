@@ -8,7 +8,7 @@ $DLV; MMXVI; CMXCIV; XXXVII$
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: DigitRepresentation, FiniteSequenceArrangement
+* solutionConcept:1:TRM_DigitRepresentation,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: 
@@ -39,7 +39,7 @@ $14 \cdot a+2 \cdot b+1=2016$ ?
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, EvenOddParity, ParityInvariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityOrModularArgumentForEquations
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -75,7 +75,7 @@ iekavas tā, lai iegūtu patiesu vienādību!
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * domain:Comb
-* _hasSolutionConcept: RationalNumbers, ExhaustiveCheck
+* solutionConcept:1:TRM_RationalNumbers,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: 
@@ -107,7 +107,7 @@ daļas nedrīkst pārklāties, daļas drīkst pagriezt, bet nedrīkst apgāzt ot
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, Rotation
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition, FromSpecialToGeneral
@@ -139,7 +139,7 @@ viens otram!
 
 * questionType:QTY_Prove
 * domain:Comb
-* _hasSolutionConcept: PigeonholePrinciple, GraphConcept, FiniteSet
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_GraphConcept,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingOrderedVsUnorderedSelections
@@ -175,7 +175,7 @@ risinājumu!
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, EquationSystem
+* solutionConcept:1:TRM_RationalNumbers,TRM_EquationSystem
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -207,7 +207,7 @@ $14 \cdot a+15=2016-6 \cdot b$?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, EvenOddParity, ParityInvariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument
 * _hasReasoningMistake: 
@@ -245,7 +245,7 @@ tantītes piedalījās sacensībās?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, FiniteSet, CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, WrongDirectionOfInequalityChain, UncheckedConsistencyOfFoundValues
@@ -295,7 +295,7 @@ taisnstūrī būtu vismaz viena iekrāsota rūtiņa?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Tiling, Coloring, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -331,7 +331,7 @@ laukuma) daļās! Gabali attiecībā viens pret otru drīkst būt gan pagriezti,
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, PlaneTransformation
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition, FromSpecialToGeneral
@@ -368,7 +368,7 @@ funkcijas grafiku un iet caur punktu $(1; 43)$!
 * domain:Alg
 * subdomain:DOM_RealFunctions
 * topic:LinearFunctions
-* _hasSolutionConcept: LinearFunction, CoordinatePlane, LinearEquation, ParallelPerpendicular, OrderedPair
+* solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_LinearEquation,TRM_ParallelPerpendicular,TRM_OrderedPair
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: 
@@ -412,7 +412,8 @@ centu). Cik samaksāja Brālītis?
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_IntegerSequences
-* _hasSolutionConcept: DivisibilityRelation, CoprimeIntegers, LinearEquation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_LinearEquation
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CoprimeFactorsDivisibility, BoundingArgument, AlgebraicManipulationForInteger
 * _hasReasoningMistake: UnstatedNumberSetAssumption, WrongDivisibilityDirection
@@ -460,7 +461,7 @@ Pierādīt, ka $\sphericalangle ANC=90^{\circ}$.
 * topic:TriangleCongruence
 * topic:AlternateAngles
 * topic:TrianglesIsosceles
-* _hasSolutionConcept: PointLineSegmentRay, ParallelPerpendicular, Angle, TriangleCongruence, ParallelogramProperties
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_ParallelPerpendicular,TRM_Angle,TRM_TriangleCongruence,TRM_ParallelogramProperties
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, MisuseOfMidpointOrParallel, RelyingOnDiagramAppearance
@@ -514,7 +515,7 @@ tūbiņu?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:CongruenceEquationsLinear
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, LinearEquation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -558,7 +559,7 @@ Pierādīt, ka varde ir apēdusi vismaz $21$ mušu!
 * method:MTH_PeriodicInvariant
 * subdomain:DOM_MakingMoves
 * topic:SubtractionRule
-* _hasSolutionConcept: ChessboardColoring, ParityInvariant, FiniteSet
+* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -593,9 +594,10 @@ $$\frac{2000016 \cdot 1999984}{5^{12} \cdot 2^{13}-128}$$
 * topic:StandardIdentities
 * questionType:QTY_FindAll
 * domain:Alg
-* concepts:expression
+* statementConcept:TRM_VariableExpression
 * subdomain:DOM_AlgebraicOperations
-* _hasSolutionConcept: DiffOfSquaresFactoring, DivisibilityRelation, RationalNumbers
+* solutionConcept:1:TRM_DiffOfSquaresFactoring,TRM_RationalNumbers
+* solutionConcept:2:TRM_DiffOfSquaresFactoring,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -633,7 +635,8 @@ Vai var atrast tādus veselus skaitļus $a$ un $b$, ka $ab(a+43b)=434343$?
 * subdomain:DOM_IntegerEquations
 * topic:ModularParity
 * topic:ModularArithmeticContradiction
-* _hasSolutionConcept: WholeIntegers, EvenOddParity, CaseAnalysis
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_CaseAnalysis
+* solutionConcept:2:TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, DiophantineEquations
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -677,9 +680,10 @@ lielākais ciparu skaits, kas var būt šajā skaitlī?
 * topic:ExhaustionMethod
 * questionType:QTY_FindOptimal
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * subdomain:DOM_NumeralSystems
-* _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, DivisibilityRules, DigitRepresentation, DigitSum, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules, PrimeFactorization, BoundingArgument, SumOfArithmeticOrTriangularNumbers
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -732,7 +736,7 @@ Pierādīt, ka $\triangle MNB=\triangle CKM$.
 * subdomain:DOM_Quadrilaterals
 * topic:TriangleCongruenceSSS
 * topic:TriangleSideBisector
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, TriangleCongruence, TriangleSpecialLines, ParallelPerpendicular
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, PerpendicularBisector
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence
@@ -782,7 +786,7 @@ pareizi spēlējot, uzvar, ja **(A)** $N=7$, **(B)** $N=8$?
 * method:MTH_InductiveAlgorithms
 * topic:GameModelAsGrid
 * topic:GameInvariant
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, LatticeGrid, Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_LatticeGrid,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -824,7 +828,7 @@ Atrisināt nevienādību $\frac{x-1}{x^{2}-4} \leq 0$.
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:InequalitySolvingWithTransformations
-* _hasSolutionConcept: LinearInequality, FunctionDomainRange
+* solutionConcept:1:TRM_LinearInequality,TRM_FunctionDomainRange
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, SignFlipForgottenInInequality, UncheckedConsistencyOfFoundValues
@@ -860,7 +864,7 @@ $x, y$ un $z$, ka $x^{3}-2016xyz=10$ ?
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:ModularArithmeticContradiction
-* _hasSolutionConcept: WholeIntegers, ModularArithmetic, ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_ModularArithmetic,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ModularArithmetic, CompleteEnumeration
 * _hasReasoningMistake: IncompleteResidueCases, CarelessModularComputation
@@ -906,7 +910,7 @@ $CDM$ ir vienādmalu!
 * topic:SimilarTriangleSideRatio
 * topic:TrianglesRight
 * topic:TrianglesRightRatioCosine
-* _hasSolutionConcept: Triangle, TriangleCongruence, TriangleSimilarity, Angle, PointLineSegmentRay
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleSimilarity,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: SimilarTriangles, CongruentTriangles, AngleAtCenterAndCircumference, ParallelogramProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, WrongAngleDecomposition
@@ -951,13 +955,13 @@ reizinājumu. Kāds ir šīs virknes $2016.$ loceklis?
 
 <small>
 
-* concepts:sequence,product
+* statementConcept:TRM_NumberSequence,TRM_DigitProduct
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_IntegerSequences
 * method:MTH_PeriodicInvariant
 * topic:SequencePeriodicity
-* _hasSolutionConcept: NumberSequence, RecurrentSequence, DigitProduct, PeriodicSequence
+* solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_DigitProduct,TRM_PeriodicSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -1021,7 +1025,7 @@ pārbaudot ne vairāk kā četrus podus!
 * subdomain:DOM_Logic
 * method:MTH_ExhaustiveAlgorithms
 * topic:SearchProblems
-* _hasSolutionConcept: ArithmeticProgression, FiniteSequenceArrangement, CaseAnalysis
+* solutionConcept:1:TRM_ArithmeticProgression,TRM_FiniteSequenceArrangement,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1161,7 +1165,7 @@ veselu skaitļu kvadrātu summu!
 * topic:CompletingSquare
 * questionType:QTY_Prove
 * domain:NT
-* concepts:arithmetic-progression,sum,square-Alg
+* statementConcept:TRM_ArithmeticProgression,TRM_SumConcept,TRM_PerfectSquares
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1494,7 +1498,7 @@ skaitļos!
 
 <small>
 
-* concepts:equation
+* statementConcept:TRM_EquationConcept
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal

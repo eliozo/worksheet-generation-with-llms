@@ -10,7 +10,7 @@ burkā, ja Artūrs apēdīs visus atlikušos gurķīšus? (Artūrs ēda tikai gu
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, DirectProportion
+* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -50,7 +50,7 @@ Kāds ir $999.$ loceklis Raimonda virknē un kāds - Laines virknē?
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: NumberSequence, PeriodicSequence, RecurrentSequence, DigitRepresentation, DigitSum
+* solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RecurrentSequence,TRM_DigitRepresentation,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -97,7 +97,7 @@ vertikāli) būtu vismaz viena iekrāsota rūtiņa?
 
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: Coloring, LatticeGrid, ExistenceVsUniversal
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod:
 * _hasReasoningMistake: ProofByExampleForUniversalClaim
@@ -140,7 +140,7 @@ skaitlis?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, EvenOddParity, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -191,7 +191,7 @@ naudaszīmju komplektu!
 
 * questionType:QTY_ConstructExample
 * domain:Comb
-* _hasSolutionConcept: FrobeniusType, FiniteSet, ExhaustiveCheck
+* solutionConcept:1:TRM_FrobeniusType,TRM_FiniteSet,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -259,7 +259,7 @@ $25~\mathrm{cm^{2}}$.
 
 * questionType:QTY_FindOptimal,QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: RationalNumbers, DirectProportion, PerfectSquares
+* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion,TRM_PerfectSquares
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties,ScalingByLinearRatio
 * _hasReasoningMistake: WrongAreaProportionality
@@ -299,7 +299,7 @@ Kāds ir $1000.$ loceklis Viļņa virknē un kāds - Armanda virknē?
 
 * questionType:QTY_FindAll,QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: NumberSequence, PeriodicSequence, RecurrentSequence, DigitSum
+* solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RecurrentSequence,TRM_DigitSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence, ParityArgument
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -348,7 +348,7 @@ nevarētu izgriezt $2 \times 3$ rūtiņu taisnstūri, kam visas rūtiņas ir bal
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, Tiling, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradiction,PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -381,7 +381,7 @@ burti apzīmē vienādus ciparus, dažādi -- dažādus, turklāt $A$ nav $0$.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, PerfectSquares, ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -420,7 +420,7 @@ iegūt tieši tikpat dažādos veidos, kā metot divus parastus metamos kauliņu
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_ConstructExample
 * domain:Comb
-* _hasSolutionConcept: CountingProductRule, FiniteSet, Tuple, ExhaustiveCheck
+* solutionConcept:1:TRM_CountingProductRule,TRM_FiniteSet,TRM_Tuple,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, ImplicitAssumptionAboutObjectsBeingDistinct, IncompleteCaseAnalysisInCombinatorialBranching
@@ -491,7 +491,7 @@ cipariem $2,\ 0,\ 1,\ 8$ ?
 * subdomain:DOM_CountingStrings
 * topic:RuleOfProduct
 * topic:RuleOfSum
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, CountingProductRule, OrderedSelection
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_CountingProductRule,TRM_OrderedSelection
 * _readingDifficulty: low
 * _hasReasoningMethod: RuleOfProductIndependentChoices, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ImplicitAssumptionAboutObjectsBeingDistinct, ConfusingOrderedVsUnorderedSelections
@@ -538,7 +538,7 @@ locekļu summu!
 * subdomain:DOM_SequenceProperties
 * method:MTH_PeriodicInvariant
 * topic:SequencePeriodicity
-* _hasSolutionConcept: NumberSequence, PeriodicSequence, RationalNumbers
+* solutionConcept:1:TRM_NumberSequence,TRM_PeriodicSequence,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities,DetectPeriodInRecursiveSequence
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion
@@ -587,12 +587,12 @@ ka $CD>\frac{1}{2}(CA+CB-AB)$.
 
 <small>
 
-* concepts:triangle
+* statementConcept:TRM_Triangle
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleInequality
-* _hasSolutionConcept: Triangle, TriangleInequality
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -632,7 +632,7 @@ $(n-2021)(n-2018)(n-2017)(n-2016)=2016$ būtu patiesa!
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:NumTheoryEqualityToConstant
-* _hasSolutionConcept: WholeIntegers, DivisibilityRelation, ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition
@@ -671,7 +671,7 @@ spoguļattēlā.
 * subdomain:DOM_GridCut
 * method:MTH_InductionConstructions
 * topic:SquareGridCutting
-* _hasSolutionConcept: Tiling, LatticeGrid, DivisionWithRemainder, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_DivisionWithRemainder,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -716,7 +716,7 @@ $\left(x^{2}-2 x+1\right)\left(x^{4}+1\right)^{2}\left(x^{2}+2x+1\right)\left(x^
 * domain:Alg
 * subdomain:DOM_AlgebraicOperations
 * topic:StandardIdentities
-* _hasSolutionConcept: VariableExpression, SquareOfSumIdentity, DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -750,11 +750,11 @@ Kāds ir šīs virknes $2018.$ loceklis?
 
 * questionType:QTY_FindAll
 * domain:NT
-* concepts:sequence,product
+* statementConcept:TRM_NumberSequence,TRM_DigitProduct
 * subdomain:DOM_SequenceProperties
 * method:MTH_PeriodicInvariant
 * topic:SequencePeriodicity
-* _hasSolutionConcept: NumberSequence, RecurrentSequence, PeriodicSequence, DigitProduct
+* solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_PeriodicSequence,TRM_DigitProduct
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -797,7 +797,7 @@ zināms, ka $ABCD$ laukums ir $100$.
 * subdomain:DOM_Quadrilaterals
 * topic:ParallelogramArea
 * topic:CentralSymmetry
-* _hasSolutionConcept: ParallelogramProperties, QuadrilateralFamilies, PointLineSegmentRay
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_QuadrilateralFamilies,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: FromSpecialToGeneral, AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -846,7 +846,7 @@ centrālajā rūtiņā ir ierakstīts skaitlis $\frac{n^{2}+1}{2}$, ja **(A)** $
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
 * topic:ExpressionRegrouping
-* _hasSolutionConcept: MagicConfiguration, FiniteSet, EquationSystem, Counterexample
+* solutionConcept:1:TRM_MagicConfiguration,TRM_FiniteSet,TRM_EquationSystem,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -910,7 +910,7 @@ neiekrāsotas?
 * method:MTH_ContradictionForExistence
 * topic:SquareGrid
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, LatticeGrid, OptimumProofStructure, FiniteSet
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction,PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -967,7 +967,7 @@ reālas saknes?
 * domain:Alg
 * subdomain:DOM_ParametrizedEquations
 * topic:QuadraticEquationRootConditions
-* _hasSolutionConcept: QuadraticEquation, LinearEquation, VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_LinearEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -1024,7 +1024,7 @@ trīs dažādos veidos: $4=1+1+1+1=1+3=3+1$.
 * subdomain:DOM_NumberPartitionsCompositions
 * method:MTH_InductiveAlgorithms
 * topic:DefiningRecurrentSequences
-* _hasSolutionConcept: RecurrentSequence, FiniteSequenceArrangement, NumberPartitions
+* solutionConcept:1:TRM_RecurrentSequence,TRM_FiniteSequenceArrangement,TRM_NumberPartitions
 * _readingDifficulty: medium
 * _hasReasoningMethod: RecursiveSequenceForCounting, RuleOfSumDisjointCases, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1096,7 +1096,7 @@ ir līdzīgi!
 * topic:FourPointsOnCircle
 * topic:ComplementaryLinearPairs
 * topic:TriangleSimilarityAAA
-* _hasSolutionConcept: Triangle, CircleAndDisk, TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_TriangleSimilarity
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, CyclicQuadrilateral, IsoscelesTriangleProperties, SimilarTriangles
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -1131,13 +1131,13 @@ un kuram neviens cipars nav $0$.
 
 <small>
 
-* concepts:divisibility,sum
+* statementConcept:TRM_DivisibilityRelation,TRM_DigitSum
 * questionType:QTY_FindOptimal
 * domain:NT
 * subdomain:DOM_NumeralSystems
 * topic:NotationFragments
 * topic:TotalOrderRelations
-* _hasSolutionConcept: PositiveIntegers, DigitSum, DivisibilityRelation, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityRule, ExampleInsteadOfProof
@@ -1183,7 +1183,8 @@ $5 \times 8$ rūtiņas, lai katrā šī taisnstūra $2 \times 3$ rūtiņu taisns
 * subdomain:DOM_GridColoring
 * method:MTH_PigeonholePrincipleBasic
 * topic:SquareGrid
-* _hasSolutionConcept: Coloring, LatticeGrid, OptimumProofStructure, PigeonholePrinciple
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
+* solutionConcept:2:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_PigeonholePrinciple
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -1410,7 +1411,7 @@ Pierādīt, ja $x$ - naturāls skaitlis, tad $x^{8}-x^{2}$ dalās ar $252$.
 * topic:PolynomialDifferenceDivisibility
 * questionType:QTY_Prove
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1999,7 +2000,7 @@ ciparus. Zināms, ka $A+B=10^{45}$. Pierādīt, ka gan $A$, gan $B$ dalās ar $5
 
 <small>
   
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal

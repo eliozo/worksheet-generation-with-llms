@@ -370,7 +370,7 @@ lielāks nekā $10$.
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor3And9
 * topic:NotationInsert
-* concepts:sum-of-digits
+* statementConcept:TRM_DigitSum
 * _subdomain: DOM_NumeralSystems
 * _questionType:A: QTY_ConstructExample
 * _questionType:B: QTY_ProveUniversal

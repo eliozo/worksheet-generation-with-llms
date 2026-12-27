@@ -23,17 +23,6 @@ VIDEO_WORKBOOK = (
     "?gid={gid}&single=true&output=csv"
 )
 
-# The concept vocabulary still lives in its own older workbook. A replacement
-# tab exists in METADATA_WORKBOOK (gid=1549620638) but it uses CamelCase labels
-# (TRM-AlgebraicIdentities, ...) while the problem TTL files still annotate
-# eliozo:concepts with the hyphenated ids from this workbook (TRM-gcd, ...).
-# Switching before the problem annotations are re-tagged empties /concepts.
-CONCEPT_WORKBOOK = (
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vSsIUjRXRU6L_MGgEmgUZlf"
-    "wvygclZun964ilvH-l6F3TZ9w0I2MDce9VXqJgd4p2GZxF7vJ6OY5jcT/pub"
-    "?gid={gid}&single=true&output=csv"
-)
-
 # (source CSV url, property name understood by EliozoClient.metadata_to_turtle,
 #  output Turtle file relative to this directory)
 SOURCES = [
@@ -44,7 +33,7 @@ SOURCES = [
     (METADATA_WORKBOOK.format(gid=1260512407), "responseTypes", "resources/skos-responses.ttl"),
     (METADATA_WORKBOOK.format(gid=1895950034), "olympiads",  "resources/list-olympiads.ttl"),
     (METADATA_WORKBOOK.format(gid=1391589989), "sources",    "resources/list-sources.ttl"),
-    (CONCEPT_WORKBOOK.format(gid=133948398),  "concepts",   "resources/list-concepts.ttl"),
+    (METADATA_WORKBOOK.format(gid=162444293), "concepts",   "resources/skos-concepts.ttl"),
     (METADATA_WORKBOOK.format(gid=1619668403), "problemsru", "resources/list-problemsru.ttl"),
     (VIDEO_WORKBOOK.format(gid=0), "videos", "resources/list-videos.ttl"),
 ]
@@ -53,7 +42,7 @@ SOURCES = [
 # gids are not lost:
 #   hintTypes -> gid=964486517
 #   models    -> gid=1391678755
-#   concepts  -> gid=1549620638  (see CONCEPT_WORKBOOK note above)
+#   concepts  -> gid=1549620638  (the previous list, replaced by gid=162444293)
 #   questions -> gid=1929564498  (the legacy question types, replaced by questionTypes2.csv)
 
 

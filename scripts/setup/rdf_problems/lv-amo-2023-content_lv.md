@@ -10,11 +10,11 @@ lai blakus trijstūros ierakstītie skaitļi neatšķiras vairāk kā par $3$.
 <small>
 
 * topic:ArithmeticOperations
-* concepts:difference,distance,triangle
+* statementConcept:TRM_DifferenceConcept,TRM_Triangle
 * seeAlso:LV.AMO.2023.6.1
 * questionType:QTY_ConstructExample
 * domain:Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, MagicConfiguration, ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -45,14 +45,14 @@ cipari. Vai var gadīties, ka abu skaitļu pierakstā izmantoti tikai cipari
 
 <small>
 
-* concepts:decimal-notation
+* statementConcept:TRM_DigitRepresentation
 * topic:ModularArithmeticLastDigit
 * subdomain:DOM_NumeralSystems
 * method:MTH_ExhaustiveAlgorithms
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, LastDigit, ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_LastDigit,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: LastDigitAnalysis, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, IncompleteResidueCases, CarelessModularComputation
@@ -88,7 +88,7 @@ laukuma vērtība ir tāda pati kā malu skaits!
 * topic:SquareGridShapes
 * subdomain:DOM_IntegerLattices
 * domain:Geom
-* _hasSolutionConcept: Polygon, LatticeGrid, FiniteSet
+* solutionConcept:1:TRM_Polygon,TRM_LatticeGrid,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: 
@@ -131,7 +131,7 @@ rūtiņas var pārvietot uz kreiso augšējo rūtiņu, ja kvadrāta izmēri ir:
 * domain:Comb
 * subdomain:DOM_Graphs
 * method:MTH_FixedInvariant
-* _hasSolutionConcept: ChessboardColoring, Invariant, LatticeGrid
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Invariant,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -177,7 +177,8 @@ Kāds ir lielākais iespējamais viesu skaits, kas bija ieradušies uz Gunas dzi
 * method:MTH_ExtremeElements,ContradictionForExistence
 * domain:Comb
 * topic:LinearOptimization
-* _hasSolutionConcept: FiniteSet, CaseAnalysis, OptimumProofStructure
+* solutionConcept:1:TRM_OptimumProofStructure
+* solutionConcept:2:TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -242,7 +243,7 @@ lai blakus trijstūros ierakstīties skaitļi neatšķiras vairāk kā par $4$.
 
 * questionType:QTY_ConstructExample
 * domain:Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, MagicConfiguration, PositiveIntegers, ExhaustiveCheck
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -276,7 +277,7 @@ iegūst, otro skaitli pareizinot pašu ar sevi. Vai var gadīties, ka abu skait�
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, LastDigit, PerfectSquares, CaseAnalysis
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_PerfectSquares,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: LastDigitAnalysis, NumberConstruction
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -318,7 +319,7 @@ ar ko tai ir kopīga mala.
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, AxialSymmetry, LatticeGrid, ConnectedGraph
+* solutionConcept:1:TRM_Tiling,TRM_AxialSymmetry,TRM_LatticeGrid,TRM_ConnectedGraph
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -360,7 +361,8 @@ Cik zaļo un cik sarkano bruņinieku sēž pie galda?
 * questionType:QTY_FindValue
 * domain:Comb
 * method:MTH_ContradictionForExistence
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, ProofByContradiction
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ProofByContradiction
+* solutionConcept:2:TRM_TruthTellersAndLiars,TRM_StatementTruth
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -418,7 +420,8 @@ komplektu viennozīmīgi nav iespējams noteikt?
 * questionType:QTY_FindOptimal
 * domain:Comb
 * method:MTH_ExtremeElements
-* _hasSolutionConcept: NumberPartitions, ExhaustiveCheck, OptimumProofStructure
+* solutionConcept:1:TRM_NumberPartitions,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_NumberPartitions,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -491,7 +494,7 @@ skaitļiem nebūtu vienādu ciparu?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleBasic
 * topic:GraphIndependentSet
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, FiniteSequenceArrangement, PigeonholePrinciple
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_FiniteSequenceArrangement,TRM_PigeonholePrinciple
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -546,7 +549,7 @@ kuram vienlaicīgi izpildās šādi nosacījumi:
 * subdomain:DOM_SpecialNumbers
 * topic:DivisibilityRulesFor2And4
 * topic:NumTheoryInequalityMethod
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRules, DigitSum, OptimumProofStructure
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DigitSum,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, NonCoprimeFactorDivisibility
@@ -603,7 +606,7 @@ rūtiņas uz blakus rūtiņu, ar ko tai ir kopīga mala.
 * domain:Geom
 * subdomain:DOM_GridCut
 * topic:AxisSymmetryConstructions
-* _hasSolutionConcept: Tiling, AxialSymmetry, LatticeGrid, ConnectedGraph
+* solutionConcept:1:TRM_Tiling,TRM_AxialSymmetry,TRM_LatticeGrid,TRM_ConnectedGraph
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -646,7 +649,7 @@ komplektu viennozīmīgi nav iespējams noteikt?
 * subdomain:DOM_NumberPartitionsCompositions
 * method:MTH_ExhaustiveAlgorithms
 * topic:CountingUsingSymmetry
-* _hasSolutionConcept: NumberPartitions, ExhaustiveCheck, FrobeniusType
+* solutionConcept:1:TRM_NumberPartitions,TRM_ExhaustiveCheck,TRM_FrobeniusType
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -715,7 +718,7 @@ Cik bizbizmārīšu sēž uz palodzes?
 * method:MTH_ContradictionForExistence
 * subdomain:DOM_Logic
 * topic:Divisibility
-* _hasSolutionConcept: TruthTellersAndLiars, SelfReferentialStatements, DivisibilityRelation, CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_DivisibilityRelation,TRM_CaseAnalysis
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -777,7 +780,7 @@ daļas būtu nesaīsināmas: $\frac{A}{B} + \frac{C}{D} = \frac{E}{F}$.
 * domain:NT
 * subdomain:DOM_NumberRepresentation
 * topic:RationalNumbers
-* _hasSolutionConcept: RationalNumbers, DigitRepresentation, CoprimeIntegers, ExistenceVsUniversal
+* solutionConcept:1:TRM_RationalNumbers,TRM_DigitRepresentation,TRM_CoprimeIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -813,7 +816,7 @@ ciparus pretējā secībā. Kāds var būt skaitlis $x$?
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
 * topic:DivisibilityRulesFor3And9
-* _hasSolutionConcept: DigitSum, DigitRepresentation, DivisibilityRelation, DivisibilityRules, LinearEquation
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, DivisibilityRules, BoundingArgument, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDigitSumRange
@@ -867,7 +870,7 @@ Izsaki leņķi $CGF$ ar $\alpha$ un $\beta$.
 * subdomain:DOM_AnglesParallelsSimilarity
 * topic:VerticalAngles
 * topic:TriangleInternalAngles
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -923,7 +926,7 @@ Dorotejai un Almai iedotajām naudas summām?
 * subdomain:DOM_WordProblems
 * method:MTH_ExhaustiveAlgorithms
 * topic:SequencePeriodicity
-* _hasSolutionConcept: DivisionWithRemainder, LCM, ExhaustiveCheck, OptimumProofStructure
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LCM,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -989,7 +992,7 @@ Cik bizbizmārītes sēž uz palodzes?
 * subdomain:DOM_Logic
 * method:MTH_ContradictionForExistence
 * topic:Divisibility
-* _hasSolutionConcept: TruthTellersAndLiars, SelfReferentialStatements, ConsistencyCheck, DivisibilityRelation
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ConsistencyCheck,TRM_DivisibilityRelation
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -1054,7 +1057,7 @@ un saucēju. Vai, atkārtojot
 * subdomain:DOM_MakingMoves
 * method:MTH_Monovariant
 * topic:ProvingInequalities
-* _hasSolutionConcept: RationalNumbers, PositiveIntegers, Invariant, ExistenceVsUniversal
+* solutionConcept:1:TRM_RationalNumbers,TRM_PositiveIntegers,TRM_Invariant,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, MonovariantStrictlyChangingQuantity
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1095,7 +1098,7 @@ Zināms, ka $12a + 9b$ dalās ar $13$. Kāds var būt skaitlis $\overline{cd}$?
 * domain:NT
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, MultiplesSet
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_MultiplesSet
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger, CompleteEnumeration
 * _hasReasoningMistake: CarelessModularComputation, WrongDivisibilityDirection, WrongDivisibilityRule
@@ -1138,7 +1141,7 @@ virsotnes, ir divas reizes garāka nekā augstums no tās pašas virsotnes!
 * subdomain:DOM_Triangles
 * topic:TrianglesRight
 * topic:TriangleInternalAngles
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, AuxiliaryLines, AngleAtCenterAndCircumference
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -1192,7 +1195,7 @@ kartītēm uzrakstīto skaitļu summas ir vienādas?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_PigeonholePrincipleBasic
 * topic:DoubleCounting
-* _hasSolutionConcept: FiniteSet, SetPartition, PigeonholePrinciple, ProofByContradiction, Counterexample
+* solutionConcept:1:TRM_FiniteSet,TRM_SetPartition,TRM_PigeonholePrinciple,TRM_ProofByContradiction,TRM_Counterexample
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -1250,7 +1253,7 @@ Vai var gadīties, ka: **(A)** $S = 100$; **(B)** $S = 123$?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_FixedInvariant
 * topic:ModularParity
-* _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, ParityInvariant, Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption

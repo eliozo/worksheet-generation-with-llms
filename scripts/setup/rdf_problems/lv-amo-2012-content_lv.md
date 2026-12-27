@@ -8,7 +8,7 @@ gadīties, ka viens skaitlis ir tieši septiņas reizes lielāks nekā otrs skai
 * topic:ExhaustionMethod
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, LastDigit, DivisibilityRelation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, CompleteEnumeration
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases, ExampleInsteadOfProof
@@ -41,8 +41,8 @@ platleņķa trijstūri, ja tam ir viens plats leņķis un divi šauri leņķi.)
 * sameAs:LV.AMO.2011.5.3
 * questionType:QTY_Decide
 * domain:Geom
-* concepts:square-Geo,triangle
-* _hasSolutionConcept: Square, Triangle, Polygon
+* statementConcept:TRM_SquareFigure,TRM_Triangle
+* solutionConcept:1:TRM_SquareFigure,TRM_Triangle,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -75,7 +75,7 @@ $2$ baltas, vai $3$ zaļas, vai $4$ sarkanas pogas.
 * topic:NumTheoryPigeonholeNewSets
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: PigeonholePrinciple, FiniteSet, CaseAnalysis, OptimumProofStructure
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_FiniteSet,TRM_CaseAnalysis,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts
@@ -109,7 +109,7 @@ mājā. (Lifts nevar uzbraukt augstāk par 24. stāvu un zemāk par 1. stāvu.)
 * topic:NumTheoryMathInduction
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: LinearDiophantine, StateSpaceProcess, Invariant
+* solutionConcept:1:TRM_LinearDiophantine,TRM_StateSpaceProcess,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -147,7 +147,7 @@ saucam par vienādām figūrām.)
 * topic:SquareGridCutting
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, AxialSymmetry
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_AxialSymmetry
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -188,7 +188,7 @@ viens un tas pats skaitlis. Kāds tas ir?
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_PositiveIntegers,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, NumericalEstimation
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion
@@ -225,7 +225,7 @@ Sadali kvadrātu divos vienādos **(A)** sešstūros, **(B)** septiņstūros.
 * questionType:A: QTY_ConstructExample
 * questionType:B:
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, Polygon, SquareOfSumIdentity
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Polygon,TRM_SquareOfSumIdentity
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -259,7 +259,7 @@ būtu vismaz viena zaļa rūtiņa?
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* _hasSolutionConcept: Coloring, LatticeGrid, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -300,7 +300,7 @@ pirmskaitļi būtu dažādi?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, ParityInvariant, FiniteSequenceArrangement
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -342,7 +342,7 @@ palikt pāri)?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: FrobeniusType, DivisibilityRelation, MultiplesSet, DivisionWithRemainder
+* solutionConcept:1:TRM_FrobeniusType,TRM_DivisibilityRelation,TRM_MultiplesSet,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: LastDigitAnalysis, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, IncompleteResidueCases
@@ -382,9 +382,9 @@ $ab(3a+5b)=1234567$?
 * topic:ModularParity
 * questionType:QTY_Decide
 * domain:NT
-* concepts:equation
+* statementConcept:TRM_EquationConcept
 * subdomain:DOM_IntegerEquations
-* _hasSolutionConcept: WholeIntegers, EvenOddParity, ParityInvariant
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -416,11 +416,11 @@ ir viens vesels nogrieznis)?
 
 <small>
 
-* concepts:triangle,segment
+* statementConcept:TRM_Triangle,TRM_PointLineSegmentRay
 * questionType:QTY_FindValue
 * domain:Geom
 * subdomain:DOM_Triangles
-* _hasSolutionConcept: Triangle, TriangleInequality, FiniteSet, UnorderedSelection
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_FiniteSet,TRM_UnorderedSelection
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase, SkippingCaseAnalysis
@@ -462,7 +462,7 @@ vienlaicīgi ar to, ja sarkanās automašīnas ātrums bija
 * questionType:B: QTY_Decide
 * domain:Alg
 * subdomain:DOM_WordProblems
-* _hasSolutionConcept: DirectProportion, LinearEquation, CaseAnalysis
+* solutionConcept:1:TRM_DirectProportion,TRM_LinearEquation,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -506,7 +506,7 @@ atšķirīgi)?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridOther
-* _hasSolutionConcept: BasicSolids, DissectionIntoCongruent, ExistenceVsUniversal
+* solutionConcept:1:TRM_BasicSolids,TRM_DissectionIntoCongruent,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: 
@@ -543,7 +543,7 @@ iet.
 * questionType:QTY_FindValue
 * domain:Geom,Comb
 * subdomain:DOM_MakingMoves
-* _hasSolutionConcept: LatticePath, LatticeGrid, RecurrentSequence
+* solutionConcept:1:TRM_LatticePath,TRM_LatticeGrid,TRM_RecurrentSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis,DynamicProgramming
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -585,7 +585,7 @@ būtu **(A)** $13$, **(B)** $14$.
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_ExpressionBuilding
-* _hasSolutionConcept: WholeIntegers, FiniteSequenceArrangement, ExhaustiveCheck
+* solutionConcept:1:TRM_WholeIntegers,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -618,7 +618,7 @@ $P$ līdz dotā trijstūra virsotnēm ir lielāka nekā puse no trijstūra perim
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* _hasSolutionConcept: Triangle, TriangleInequality
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: 
@@ -657,7 +657,8 @@ olimpiādē?
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_EquationSystems
-* _hasSolutionConcept: ArithmeticMean, EquationSystem, PositiveIntegers
+* solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers
+* solutionConcept:2:TRM_ArithmeticMean,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -699,8 +700,9 @@ dalās ar $5$. Pierādi, ka visi uzrakstītie skaitļi dalās ar $5$.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_Divisibility
-* concepts:sum,divisibility
-* _hasSolutionConcept: WholeIntegers, DivisibilityRelation, ModularArithmetic, Invariant
+* statementConcept:TRM_SumConcept,TRM_DivisibilityRelation
+* solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_ModularArithmetic
+* solutionConcept:2:TRM_DivisibilityRelation,TRM_ModularArithmetic
 * _readingDifficulty: medium
 * _hasReasoningMethod: ModularArithmetic
 * _hasReasoningMistake: CarelessModularComputation, ExampleInsteadOfProof
@@ -776,7 +778,7 @@ pret šo diagonāli ierakstīti vienādi skaitļi.)
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
-* _hasSolutionConcept: LatinSquareSudoku, AxialSymmetry, Invariant, ParityInvariant
+* solutionConcept:1:TRM_LatinSquareSudoku,TRM_AxialSymmetry,TRM_Invariant,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -811,9 +813,9 @@ Atrodi vienu skaitli, kuram ir tieši $12$ veseli pozitīvi dalītāji.
 * topic:ModularArithmetic
 * questionType:QTY_ConstructExample
 * domain:NT
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * subdomain:DOM_Divisibility
-* _hasSolutionConcept: DivisorsSet, PrimeFactorization, DivisibilityRelation
+* solutionConcept:1:TRM_DivisorsSet,TRM_PrimeFactorization,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, NumberOfDivisors
 * _hasReasoningMistake: ConfusingDivisorAndMultiple
@@ -846,8 +848,8 @@ $\sphericalangle BAC=\sphericalangle BMN$
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* concepts:triangle
-* _hasSolutionConcept: Triangle, Angle, TriangleSpecialLines, TriangleCongruence
+* statementConcept:TRM_Triangle
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, AngleAtCenterAndCircumference
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -886,8 +888,8 @@ pirmskaitļi. Aprēķini $a$ skaitlisko vērtību.
 * questionType:QTY_FindAll
 * domain:NT,Alg
 * subdomain:DOM_ParametrizedEquations
-* concepts:quadratic-equation,primes
-* _hasSolutionConcept: QuadraticEquation, VietasFormulas, PrimeNumbers, EvenOddParity
+* statementConcept:TRM_QuadraticEquation,TRM_PrimeNumbers
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_PrimeNumbers,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion
@@ -924,7 +926,7 @@ ar $37$. Vai Pēteris vienmēr var uzvarēt?
 * questionType:QTY_Decide
 * domain:NT
 * subdomain:DOM_NumericGamesAndAlgorithms
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, SymmetryStrategy
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_SymmetryStrategy
 * _readingDifficulty: high
 * _hasReasoningMethod: GameInvariantsInNT, PositionalNotation
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDivisibilityRule
@@ -966,8 +968,8 @@ piecos vienlielos trijstūros.
 * domain:Geom
 * sameAs:LV.AMO.2013.9.1
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
-* concepts:trapezoid,triangle
-* _hasSolutionConcept: DissectionIntoCongruent, Triangle, QuadrilateralFamilies, Invariant
+* statementConcept:TRM_Trapezoid,TRM_Triangle
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Triangle,TRM_QuadrilateralFamilies,TRM_Invariant
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting, ProofByContradiction
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -1002,7 +1004,7 @@ Pierādi: ja $p$ un $14p^{2}+1$ ir pirmskaitļi, tad $14p^{2}-1$ ir naturāla sk
 * topic:ModularArithmetic
 * questionType:QTY_Prove
 * domain:NT
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1167,7 +1169,7 @@ Pierādi, ka nav tāda naturāla skaitļa $n$, ka skaitlis $n^{2}-3n-1$ dalās a
 
 <small>
 
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1361,7 +1363,7 @@ no $1$ līdz $7$. Pierādi, ka $A$ nedalās ar $B$.
 
 <small>
 
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal

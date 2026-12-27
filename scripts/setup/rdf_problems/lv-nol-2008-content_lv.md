@@ -11,7 +11,7 @@ $$\mathbf{123456789=19}$$
 
 * questionType:
 * domain: Comb,NT
-* _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, CountingSumRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_CountingSumRule
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingOrderedVsUnorderedSelections, ConcreteToGeneralLeapInCombinatorialClaim
@@ -44,7 +44,7 @@ reizi tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -84,7 +84,7 @@ pārī meitene garāka par zēnu?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: TotalOrder, OrderedPair, Counterexample, ExistenceVsUniversal
+* solutionConcept:1:TRM_TotalOrder,TRM_OrderedPair,TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -140,7 +140,7 @@ viena ar otru.
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, DivisorsSet, PrimeNumbers
+* solutionConcept:1:TRM_Tiling,TRM_DivisorsSet,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -173,7 +173,7 @@ virsotnes, kura malas vērstas bultiņu virzienos?
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: LatticeGrid, QuadrilateralFamilies, FiniteSet, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_QuadrilateralFamilies,TRM_FiniteSet,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -208,7 +208,7 @@ bija guvušas abas komandas kopā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: ArithmeticMean, LinearEquation
+* solutionConcept:1:TRM_ArithmeticMean,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -242,7 +242,7 @@ figūriņas; **(B)** $14$ figūriņas? Figūriņas nedrīkst pārklāties.
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, LatticeGrid, CountingProductRule
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_CountingProductRule
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -278,7 +278,7 @@ Vai eksistē tādi naturāli skaitļi $x$ un $y$, ka
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: EvenOddParity, PositiveIntegers, ExistenceVsUniversal
+* solutionConcept:1:TRM_EvenOddParity,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -310,7 +310,7 @@ $1234567 \ldots$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, PerfectSquares, PositiveIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PerfectSquares,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -346,7 +346,7 @@ Kāda ir mazākā iespējamā $n$ vērtība?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: Coloring, GraphConcept, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -385,7 +385,7 @@ $x=a^{3},\ y=b^{4},\ a$ un $b$ - naturāli skaitļi?
 * topic:StandardIdentities
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, RationalNumbers, PerfectCubes, PrimeFactorization
+* solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_PerfectCubes,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, PrimeFactorization
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition, ExampleInsteadOfProof
@@ -424,7 +424,7 @@ ka Maija noteikti ēd torti sev visizdevīgākajā veidā.
 
 * questionType:
 * domain: Comb,Alg
-* _hasSolutionConcept: GamePosition, DecisionTree, CaseAnalysis, Counterexample
+* solutionConcept:1:TRM_GamePosition,TRM_DecisionTree,TRM_CaseAnalysis,TRM_Counterexample
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -458,7 +458,7 @@ vidējais svars ir $71~\mathrm{kg}$. Pierādīt, ka cīkstoņu skaits dalās ar 
 * topic:IntegerFactorization
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: ArithmeticMean, LinearEquation, DivisibilityRelation, GCD, CoprimeIntegers
+* solutionConcept:1:TRM_ArithmeticMean,TRM_LinearEquation,TRM_DivisibilityRelation,TRM_GCD,TRM_CoprimeIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -496,7 +496,7 @@ Vai eksistē
 * questionType:A:
 * questionType:B:
 * domain: Geom
-* _hasSolutionConcept: Polygon, Triangle, QuadrilateralFamilies, ExistenceVsUniversal
+* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_QuadrilateralFamilies,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -529,7 +529,7 @@ no otra tieši par $1$. Kāda ir lielākā iespējamā $n$ vērtība?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: EvenOddParity, ChessboardColoring, Invariant, OptimumProofStructure
+* solutionConcept:1:TRM_EvenOddParity,TRM_ChessboardColoring,TRM_Invariant,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant, ProofByContradiction
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -574,7 +574,7 @@ laimīgi. Pierādīt, ka viens no tiem dalās ar $10$.
 * topic:InvariantParity
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, DigitSum, EvenOddParity, DivisibilityRules, ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_EvenOddParity,TRM_DivisibilityRules,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction, LastDigitAnalysis
 * _hasReasoningMistake: 
@@ -610,7 +610,7 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: ChessboardColoring, Coloring, EvenOddParity, Invariant
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -642,7 +642,7 @@ $a^{2}+b^{2}+c^{2} \neq ab+ac+bc$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, SquareOfSumIdentity, LinearInequality
+* solutionConcept:1:TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: UseTrivialInequalitiesAndAddThem, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -675,7 +675,7 @@ cepuri viņa valkāja iepriekšējā dienā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: PeriodicSequence, DivisionWithRemainder, FiniteSequenceArrangement
+* solutionConcept:1:TRM_PeriodicSequence,TRM_DivisionWithRemainder,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequenceForLongIndex
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim, ConfusingNecessaryWithSufficientCondition
@@ -711,7 +711,7 @@ $K$. Pierādīt, ka $K$ atrodas uz $\sphericalangle ABC$ bisektrises.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, TriangleCongruence, Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_TriangleCongruence,TRM_Angle
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, ParallelLinesAngleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -746,7 +746,7 @@ $3^{32}-2^{32}$.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, DiffOfSquaresFactoring, PrimeFactorization
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_DiffOfSquaresFactoring,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimeFactorization, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -783,7 +783,7 @@ Kāds ir mazākais iespējamais $\triangle ABC$ laukums?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, OptimumProofStructure
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting, PythagoreanTheorem
 * _newReasoningMethodLabel: PerpendicularShortestDistance
@@ -826,7 +826,7 @@ $n$ reizes.
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: UnorderedSelection, FiniteSet, Polygon, Triangle
+* solutionConcept:1:TRM_UnorderedSelection,TRM_FiniteSet,TRM_Polygon,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -863,7 +863,7 @@ sakņu kvadrātu summa vienāda ar otrā kvadrāttrinoma sakņu kvadrātu summu.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VietasFormulas, QuadraticEquation, PolynomialAndRoots, LinearEquation, VariableExpression
+* solutionConcept:1:TRM_VietasFormulas,TRM_QuadraticEquation,TRM_PolynomialAndRoots,TRM_LinearEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, CircularReasoningOrAssumingTheConclusion
@@ -902,7 +902,7 @@ ceļš, kura garums nav mazāks par $125 ~\mathrm{km}$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, ArithmeticMean, ExistenceVsUniversal
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_ArithmeticMean,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: AveragingArgumentForExistenceOfElement, DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: DoubleCountingTheSameObject, ConfusingNecessaryWithSufficientCondition

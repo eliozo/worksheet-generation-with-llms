@@ -29,8 +29,8 @@ python ../eliozo_client.py metadata-to-turtle \
     sources resources/list-sources.ttl --reference problemdata.json
 
 python ../eliozo_client.py metadata-to-turtle \
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vSsIUjRXRU6L_MGgEmgUZlfwvygclZun964ilvH-l6F3TZ9w0I2MDce9VXqJgd4p2GZxF7vJ6OY5jcT/pub?gid=133948398&single=true&output=csv" \
-    concepts resources/list-concepts.ttl --reference problemdata.json
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vQvAsYeFYhuFLmLgtMiYFeQFeeO4e0DgteRXRg1zpQ2iMcWZr-mIgdyDYnh1IoKq4l5v9C-JAE1-Qcy/pub?gid=162444293&single=true&output=csv" \
+    concepts resources/skos-concepts.ttl --reference problemdata.json
 
 python ../eliozo_client.py metadata-to-turtle \
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vSithTBvdSFhQeovJbYVCstpt7JkDUZAKXSPOjYraqfCFW2SqNjvN5Yd_xYeIfvtSjVktmBAPo2_dDf/pub?gid=0&single=true&output=csv" \
@@ -47,5 +47,5 @@ python ../eliozo_client.py ingest-rdf abc resources/skos-domains.ttl --reference
 python ../eliozo_client.py ingest-rdf abc resources/skos-questions.ttl --reference problemdata.json
 python ../eliozo_client.py ingest-rdf abc resources/list-olympiads.ttl --reference problemdata.json
 python ../eliozo_client.py ingest-rdf abc resources/list-sources.ttl --reference problemdata.json
-python ../eliozo_client.py ingest-rdf abc resources/list-concepts.ttl --reference problemdata.json
+python ../eliozo_client.py ingest-rdf abc resources/skos-concepts.ttl --reference problemdata.json
 python ../eliozo_client.py ingest-rdf abc resources/list-videos.ttl --reference problemdata.json

@@ -37,7 +37,6 @@ from scripts.markdown_proc.clean_metadata import clean_metadata
 from scripts.rdfgen.csv_to_skos import CsvToSkos
 from scripts.rdfgen.csv_to_question_types import CsvToQuestionTypes
 from scripts.rdfgen.csv_to_table import CsvToTable
-from scripts.rdfgen.csv_to_concepts import CsvToConcepts
 from scripts.rdfgen.csv_to_nested_table import CsvToNestedTable
 from scripts.rdfgen.csv_to_problemsru import CsvToProblemsru
 from scripts.problem_markdown_parser import ProblemMarkdownParser
@@ -278,15 +277,12 @@ class EliozoClient:
 
     def metadata_to_turtle(self, url, property, output):
         print(f"called metadata_to_turtle({url, property, output})")
-        if property in ['topics', 'methods', 'domains', 'questions']: 
+        if property in ['topics', 'methods', 'domains', 'questions', 'concepts']:
             exporter = CsvToSkos(url, property)
             exporter.export_to_turtle(output)
         elif property in ['olympiads', 'sources']:
             exporter = CsvToTable(url, property)
             exporter.export_to_turtle(output)        
-        elif property in ['concepts']: 
-            exporter = CsvToConcepts(url)
-            exporter.export_to_turtle(output)
         elif property in ['videos']: 
             exporter = CsvToNestedTable(url)
             exporter.export_to_turtle(output)

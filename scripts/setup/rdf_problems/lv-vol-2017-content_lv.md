@@ -278,7 +278,7 @@ pirmskaitlis!
 * topic:NotationShift
 * topic:ModularArithmetic
 * topic:ExhaustionMethod
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * _subdomain: DOM_DigitManipulation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

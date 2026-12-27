@@ -15,7 +15,7 @@ iegūtās daļas pēc formas atšķirtos no otrā sagriešanā iegūtajām daļ�
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Tiling, FiniteSet, CaseAnalysis
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -47,7 +47,7 @@ un, ja tā ir, tad vai tā vieglāka vai smagāka par citām?
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: DecisionTree, Invariant, CaseAnalysis
+* solutionConcept:1:TRM_DecisionTree,TRM_Invariant,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -93,7 +93,7 @@ apli".)
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: GraphConcept, FiniteSet, CaseAnalysis, ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_CaseAnalysis,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -142,7 +142,7 @@ Kuri no rūķīšiem melo, kuri - runā patiesību?
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, CaseAnalysis, ConsistencyCheck
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_CaseAnalysis,TRM_ConsistencyCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -174,7 +174,7 @@ Vai to var izdarīt ar skaitļiem no $1$ līdz $13$ ieskaitot?
 
 * questionType:
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, NumberPartitions
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_NumberPartitions
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, SumOfArithmeticOrTriangularNumbers
 * _hasReasoningMistake: 
@@ -207,7 +207,7 @@ izteiksme $2a+3b+c$ dalās ar $7$.
 
 * questionType:
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, DivisibilityRelation, DivisibilityRules
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: WrongDivisibilityRule, WrongDivisibilityDirection
@@ -237,7 +237,7 @@ svēršanām var noteikt katra atsvara masu?
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: EvenOddParity, CaseAnalysis, DecisionTree
+* solutionConcept:1:TRM_EvenOddParity,TRM_CaseAnalysis,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases, FixedInvariantNumeric
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -284,7 +284,7 @@ bumbieru.
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: FiniteSet, CaseAnalysis, ArithmeticMean
+* solutionConcept:1:TRM_FiniteSet,TRM_CaseAnalysis,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExtremalElementArgument
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -321,7 +321,7 @@ $2$ malas?
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: LatticeGrid, Coloring, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, DoubleCountingTheSameObject
@@ -360,7 +360,7 @@ $10$ dukāti.
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: ChessboardColoring, ParityInvariant, FiniteSet
+* solutionConcept:1:TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -397,10 +397,9 @@ dažādos vagonos, kas pie tam nav blakus viens otram. Cik vietu ir katrā vagon
 * topic:SeriesMembersSumsClosedFormulas
 * topic:SequenceGaps
 * topic:ExhaustionMethod
-* concepts:sequence
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, DivisionWithRemainder, SetPartition, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisionWithRemainder,TRM_SetPartition,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -443,7 +442,7 @@ var beigties šo skaitļu reizinājums?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PositiveIntegers, PrimeFactorization, DivisibilityRelation, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -481,7 +480,7 @@ Katram no trijstūriem $ABC$ un $ADE$ visi leņķi ir $60^{\circ}$ lieli (skat.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleCongruence
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -518,7 +517,7 @@ palikusi tikai viena dzīva būtne. Kas tā ir?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: ParityInvariant, Invariant, ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching
@@ -568,7 +567,7 @@ tie abi ir tukši). Kādu lielāko konfekšu daudzumu var apēst?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, Invariant, OptimumProofStructure, CaseAnalysis
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Invariant,TRM_OptimumProofStructure,TRM_CaseAnalysis
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -609,7 +608,7 @@ $a$ un $b$ ar $p$ un $q$ palīdzību.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticEquation, VietasFormulas, VariableExpression
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: VietasFormulas, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -641,7 +640,7 @@ risināts, ja katri divi bērni kopā risināja vismaz vienu no tiem?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, OptimumProofStructure, FiniteSet
+* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_FiniteSet
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
@@ -684,7 +683,8 @@ naturāls skaitlis, kam vienlaicīgi izpildās īpašības $S(n)=10$ un $S(5n)=5
 * questionType:B: QTY_Decide
 * questionType:C: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DigitSum, DigitRepresentation, DivisibilityRules, EvenOddParity, ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_EvenOddParity,TRM_ExistenceVsUniversal
+* solutionConcept:2:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_EvenOddParity,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction, LastDigitAnalysis, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDigitSumRange
@@ -732,7 +732,7 @@ punkts $M$, ka $\sphericalangle KMB=\sphericalangle BAC$. Pierādīt, ka $KM=AL$
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, ParallelPerpendicular, TriangleCongruence, Angle
+* solutionConcept:1:TRM_Triangle,TRM_ParallelPerpendicular,TRM_TriangleCongruence,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AuxiliaryLines, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnjustifiedAuxiliaryLineExists, RelyingOnDiagramAppearance
@@ -773,7 +773,7 @@ Vai tas var gadīties, ja sākotnēji melnas ir $33$ rūtiņas?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, Invariant
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -811,10 +811,10 @@ dalās ar $8$?
 
 <small>
 
-* concepts:sum,divisibility
+* statementConcept:TRM_DigitSum,TRM_DivisibilityRelation
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CompleteEnumeration, PositionalNotation, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, MissingBoundOrExample, WrongDigitSumRange
@@ -860,7 +860,7 @@ rūķīšus.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, SetIntersection, ExistenceVsUniversal, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_ExistenceVsUniversal,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ExtremalElementArgument, PigeonholePrincipleBasic, ContradictionForImpossibility
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -903,7 +903,7 @@ punktos $M$, $K$ un $N$. Pierādīt, ka $\sphericalangle BMN=\sphericalangle BMK
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, CircleAndDisk, ParallelPerpendicular, Polygon, Angle
+* solutionConcept:1:TRM_Triangle,TRM_CircleAndDisk,TRM_ParallelPerpendicular,TRM_Polygon,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParallelLinesAngleProperties, AngleAtCenterAndCircumference, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, WrongAngleDecomposition
@@ -946,7 +946,7 @@ $f(x)+f(x+1)+f(x+2)=0$ arī ir divas saknes.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticEquation, QuadraticFunction, PolynomialAndRoots, FunctionConcept
+* solutionConcept:1:TRM_QuadraticEquation,TRM_QuadraticFunction,TRM_PolynomialAndRoots,TRM_FunctionConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: CaseAnalysisIncomplete, WrongDirectionOfInequalityChain
@@ -983,10 +983,10 @@ lielāks par $1$?
 
 <small>
 
-* concepts:divisibility,gcd
+* statementConcept:TRM_DivisibilityRelation,TRM_GCD
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* _hasSolutionConcept: DivisibilityRelation, GCD, ParityInvariant, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_GCD,TRM_EvenOddParity,TRM_Invariant,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundingArgument, PigeonholeInNT, NumberConstruction, ProofByContradiction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -1249,7 +1249,7 @@ $\sqrt{d}-\sqrt{a} \leq 1$. Pierādīt, ka $a$ ir vesela skaitļa kvadrāts.
 
 <small>
 
-* concepts:square-Alg
+* statementConcept:TRM_PerfectSquares
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1429,7 +1429,7 @@ dalītāju, kas dod atlikumu $2$, dalot ar $3$?
 
 <small>
 
-* concepts:divisibility,divisors,remainder
+* statementConcept:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_DivisionWithRemainder
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideExistence

@@ -11,7 +11,7 @@ for all positive integers $n$. Show that $a_{2022}\leq 1$.
 * domain:Alg
 * source:Nigeria
 * questionType:Prove
-* concepts:sequence,real-numbers,integer-numbers
+* statementConcept:TRM_NumberSequence,TRM_IrrationalAndReals,TRM_PositiveIntegers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -56,7 +56,7 @@ sum of $k$ other distinct elements of the set.
 * domain:Alg
 * source:Slovakia
 * questionType:FindOptimal
-* concepts:integer-numbers
+* statementConcept:TRM_WholeIntegers
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -121,7 +121,7 @@ $y \in \mathbb{R}^+$ satisfying $$xf(y)+yf(x) \leq 2$$
 * domain:Alg
 * source:Netherlands
 * questionType:FindAll
-* concepts:real-numbers,function
+* statementConcept:TRM_IrrationalAndReals,TRM_FunctionConcept
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -367,7 +367,7 @@ $$2^{j-i}x_ix_j>2^{s-3}.$$
 * domain:Alg
 * source:Trinidad and Tobago
 * questionType:Prove
-* concepts:real-numbers,integer-numbers
+* statementConcept:TRM_IrrationalAndReals,TRM_WholeIntegers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -447,7 +447,7 @@ $r^1,r^2,\ldots,r^{\frac{1}{2}n(n-1)}$.
 * domain:Alg
 * source:Czech Republic
 * questionType:FindAll
-* concepts:integer-numbers,real-numbers
+* statementConcept:TRM_PositiveIntegers,TRM_IrrationalAndReals
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -591,7 +591,7 @@ for every function $f\in\mathcal F$, there exists some $z\in\mathbb R$ satisfyin
 * domain:Alg
 * source:Indonesia
 * questionType:FindAll
-* concepts:real-numbers,function,rational-numbers
+* statementConcept:TRM_IrrationalAndReals,TRM_FunctionConcept,TRM_RationalNumbers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -694,7 +694,7 @@ and $s(P(k))$ have the same parity?
 * domain:Alg
 * source:Belarus
 * questionType:ProveDisprove
-* concepts:integer-numbers
+* statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_DecideExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -787,7 +787,7 @@ for all positive integers $n$.
 * domain:Alg
 * source:Canada
 * questionType:Prove
-* concepts:integer-numbers,sequence,real-numbers
+* statementConcept:TRM_WholeIntegers,TRM_NumberSequence,TRM_IrrationalAndReals
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1072,7 +1072,7 @@ at some moment during the process, the leftmost $n$ coins will all be of the sam
 * domain:Comb
 * source:France
 * questionType:FindAll
-* concepts:integer-numbers
+* statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1152,7 +1152,7 @@ no matter how the lumberjack plays.
 * domain:Comb
 * source:Colombia
 * questionType:FindOptimal
-* concepts:game,square-Alg
+* statementConcept:TRM_GamePosition,TRM_LatticeGrid
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1230,7 +1230,7 @@ each child has exactly one coin.
 * domain:Comb
 * source:Israel
 * questionType:FindAll
-* concepts:integer-numbers
+* statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1389,7 +1389,7 @@ Prove that the number of nice functions is at least $n^n$.
 * domain:Comb
 * source:Germany
 * questionType:Prove
-* concepts:integer-numbers,subset,function
+* statementConcept:TRM_WholeIntegers,TRM_SubsetConcept,TRM_FunctionConcept
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1454,7 +1454,7 @@ performing a finite sequence of moves of this form.
 * domain:Comb
 * source:Croatia
 * questionType:FindOptimal
-* concepts:integer-numbers,sequence
+* statementConcept:TRM_PositiveIntegers,TRM_StateSpaceProcess
 * _questionType: QTY_FindOptimal,QTY_ConstructProcedure
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1748,7 +1748,7 @@ What is the smallest possible number $s$ of tuples that she initially wrote?
 * domain:Comb
 * source:Czech Republic
 * questionType:FindOptimal
-* concepts:integer-numbers
+* statementConcept:TRM_WholeIntegers
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1898,7 +1898,7 @@ Find, as a function of $n$, the smallest possible total number of uphill paths i
 * Author:Nikola Petrović
 * source:Serbia
 * questionType:FindOptimal
-* concepts:integer-numbers,sequence,function
+* statementConcept:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -1994,7 +1994,7 @@ such that $f(x,y)$ is odd. Find the smallest and largest possible values of $N$.
 * domain:Comb
 * questionType:FindOptimal
 * source:U.S.A.
-* concepts:integer-numbers,pair
+* statementConcept:TRM_WholeIntegers,TRM_OrderedPair
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2212,7 +2212,7 @@ Prove that the points $P,S,Q,R$ lie on a circle.
 * domain:Geom
 * source:Slovakia
 * questionType:Prove
-* concepts:point,line,angle
+* statementConcept:TRM_PointLineSegmentRay,TRM_Angle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2288,7 +2288,7 @@ Prove that $B, C, X,$ and $Y$ are concyclic.
 * domain:Geom
 * source:Netherlands
 * questionType:Prove
-* concepts:angle,triangle,point,altitude,segment,circle
+* statementConcept:TRM_Angle,TRM_Triangle,TRM_PointLineSegmentRay,TRM_TriangleSpecialLines,TRM_CircleAndDisk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2347,7 +2347,7 @@ and the tangent to circle $BMP$ at point $B$.
 * domain:Geom
 * source:Slovakia
 * questionType:Prove
-* concepts:tangent,circle,segments,point
+* statementConcept:TRM_ChordTangentSecant,TRM_CircleAndDisk,TRM_PointLineSegmentRay
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2424,7 +2424,7 @@ Prove that if $W \ne D$ and $OW = OD,$ then $DZ$ is tangent to the circle $AXY.$
 * domain:Geom
 * source:United Kingdom
 * questionType:Prove
-* concepts:line,triangle,segment,point,circle
+* statementConcept:TRM_PointLineSegmentRay,TRM_Triangle,TRM_CircleAndDisk
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2501,7 +2501,7 @@ Prove that the circumcircles of $\Delta_1$ and $\Delta_2$ are tangent.
 * domain:Geom
 * source:Vietnam
 * questionType:Prove
-* concepts:triangle,line
+* statementConcept:TRM_Triangle,TRM_PointLineSegmentRay
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2655,7 +2655,7 @@ line $PQ$ passes through a fixed point.
 * domain:Geom
 * source:Iran
 * questionType:Prove
-* concepts:triangle,altitude,point,angle
+* statementConcept:TRM_Triangle,TRM_TriangleSpecialLines,TRM_PointLineSegmentRay,TRM_Angle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2766,7 +2766,7 @@ $AA’, BB’, CC’$, prove that the circumcenter of $PQR$ lies on $OH$.
 * domain:Geom
 * source:Denmark
 * questionType:Prove
-* concepts:triangle
+* statementConcept:TRM_Triangle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -2920,7 +2920,7 @@ Prove that if $XBYB'$ is a convex quadrilateral, then it has an incircle.
 * domain:Geom
 * source:Australia
 * questionType:Prove
-* concepts:hexagon,tangent,triangle,line,inscribed-circle
+* statementConcept:TRM_Polygon,TRM_ChordTangentSecant,TRM_Triangle,TRM_PointLineSegmentRay,TRM_IncircleCircumcircle
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3002,7 +3002,7 @@ is allowed to be larger than $3$.)
 * domain:NT
 * source:Cyprus
 * questionType:FindOptimal
-* concepts:divisors,sum
+* statementConcept:TRM_DivisorsSet,TRM_SumConcept
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3078,7 +3078,7 @@ $$n! \mid \prod_{ p<q \leq n, p,q \, \text{primes}} (p+q).$$
 * domain:NT
 * source:Nigeria
 * questionType:FindAll
-* concepts:integer-numbers
+* statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3135,7 +3135,7 @@ for which there exists an index $k$ such that $x_k$ is divisible by $a^n$.
 * domain:NT
 * source:Croatia
 * questionType:FindOptimal
-* concepts:integer-numbers,coprimes,divisibility
+* statementConcept:TRM_PositiveIntegers,TRM_CoprimeIntegers,TRM_DivisibilityRelation
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3249,7 +3249,7 @@ $p$ prime and $a^p=b!+p$.
 * domain:NT
 * questionType:FindAll
 * source:Belgium
-* concepts:integer-numbers
+* statementConcept:TRM_PositiveIntegers
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3374,7 +3374,7 @@ precisely two distinct values among $d_1(T)$, $d_2(T)$, $\dots$, $d_9(T)$.
 * domain:NT
 * questionType:Prove
 * source:United Kingdom
-* concepts:digit
+* statementConcept:TRM_DigitRepresentation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3447,7 +3447,7 @@ $q(63)=3$, $p(2022)=3$, $q(2022)=1$.)
 * domain:NT
 * questionType:Prove
 * source:Costa Rica
-* concepts:integer-numbers,primes
+* statementConcept:TRM_PositiveIntegers,TRM_PrimeNumbers
 * _questionType: QTY_ProveExistence
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3530,7 +3530,7 @@ of any two neighbors is of the form $x^2+x+k$ for some positive integer $x$.
 * domain:NT
 * questionType:Prove
 * source:U.S.A.
-* concepts:integer-numbers,primes
+* statementConcept:TRM_PositiveIntegers,TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5
@@ -3656,7 +3656,7 @@ Prove that $5^n-3^n$ is not divisible by $2^n+65$ for any positive integer $n$.
 * domain:NT
 * questionType:Prove
 * source:Belgium
-* concepts:divisibility,integer-numbers
+* statementConcept:TRM_DivisibilityRelation,TRM_PositiveIntegers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-5.5

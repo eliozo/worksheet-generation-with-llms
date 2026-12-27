@@ -9,7 +9,7 @@ $\overline{xzy}<\overline{yaz}<\overline{yax}<\overline{zxa}$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, TotalOrder, ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_TotalOrder,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction
 * _newReasoningMethodLabel: LexicographicNumberComparison
@@ -53,7 +53,7 @@ labajā pusē piezīmējot klāt vienu 2.att. doto figūru.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Polygon, ArithmeticProgression, DivisibilityRelation, DivisionWithRemainder
+* solutionConcept:1:TRM_Polygon,TRM_ArithmeticProgression,TRM_DivisibilityRelation,TRM_DivisionWithRemainder
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityInvariant
 * _newReasoningMethodLabel: PatternGrowthArithmetic
@@ -114,7 +114,7 @@ Sagriez 5.att. doto figūru divpadsmit 6.att. figūrās!
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, PlaneTransformation
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -146,7 +146,7 @@ $11$, **(B)** $12$?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, PositiveIntegers, ProofByContradiction, Counterexample
+* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_ProofByContradiction,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -192,7 +192,7 @@ Atrodi tādu trīsciparu skaitli, kam vienlaicīgi izpildās tālāk dotie nosac
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisionWithRemainder, DivisibilityRelation, LCM
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_DivisibilityRelation,TRM_LCM
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, PrimeFactorization
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple
@@ -226,7 +226,7 @@ Aprēķini iegūtās figūras perimetru!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: QuadrilateralFamilies, Polygon, PointLineSegmentRay
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Polygon,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties
 * _newReasoningMethodLabel: PerimeterByBoundaryStraightening
@@ -260,7 +260,7 @@ Atrodi skaitļa $1^{3}+3^{3}+5^{3}+\cdots+101^{3}$ pēdējo ciparu!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: LastDigit, DigitRepresentation, PerfectCubes, DivisionWithRemainder
+* solutionConcept:1:TRM_LastDigit,TRM_DigitRepresentation,TRM_PerfectCubes,TRM_DivisionWithRemainder
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis
 * _hasReasoningMistake: CarelessModularComputation, IncompleteResidueCases
@@ -309,7 +309,7 @@ pagriezt.
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, Rotation, Rectangle
+* solutionConcept:1:TRM_Tiling,TRM_Rotation,TRM_Rectangle
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -341,7 +341,7 @@ $14$, **(B)** $15$?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, PositiveIntegers, ProofByContradiction, Counterexample
+* solutionConcept:1:TRM_LatticeGrid,TRM_PositiveIntegers,TRM_ProofByContradiction,TRM_Counterexample
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -382,7 +382,7 @@ dalās ar $8$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitRepresentation, EvenOddParity, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_EvenOddParity,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, DivisibilityRules, ParityArgument
 * _hasReasoningMistake: WrongDivisibilityRule, IncompleteResidueCases, ExampleInsteadOfProof
@@ -440,7 +440,7 @@ $(14; -2006)$ un krusto doto taisni punktā, kura abscisa ir $0$.
 
 * questionType:
 * domain: Alg,Geom
-* _hasSolutionConcept: LinearFunction, CoordinatePlane, PointLineSegmentRay
+* solutionConcept:1:TRM_LinearFunction,TRM_CoordinatePlane,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: 
 * _newReasoningMethodLabel: CoordinateLineEquation
@@ -476,7 +476,7 @@ ka iegūtās izteiksmes vērtība ir **(A)** $4$; **(B)** $1$?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, FiniteSequenceArrangement
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -521,7 +521,7 @@ trīs 16.att. figūrām un divpadsmit 17.att. figūrām? Figūras drīkst pagrie
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, ChessboardColoring, EvenOddParity, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -571,7 +571,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, LatticeGrid, FiniteSequenceArrangement, ProofByContradiction
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_LatticeGrid,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -611,7 +611,7 @@ reizes mazāka nekā skaitļa $n$ ciparu summa!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitSum, DigitRepresentation, DivisibilityRules, DivisibilityRelation, EvenOddParity
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_EvenOddParity
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -650,7 +650,7 @@ stundām vairāk nekā atpakaļceļā!
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: LinearEquation, VariableExpression, RationalNumbers
+* solutionConcept:1:TRM_LinearEquation,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -699,7 +699,7 @@ lielākais naturālais skaitlis, kuru nevar iegūt uz kalkulatora ekrāna?
 
 * questionType:
 * domain: Comb,NT
-* _hasSolutionConcept: FrobeniusType, ExhaustiveCheck, OptimumProofStructure, PositiveIntegers
+* solutionConcept:1:TRM_FrobeniusType,TRM_ExhaustiveCheck,TRM_OptimumProofStructure,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -746,7 +746,7 @@ Aprēķini trijstūra $ABC$ leņķus!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -794,7 +794,7 @@ $K$ ir naturāls skaitlis). Kādai lielākajai $K$ vērtībai tas ir iespējams
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, ProofByContradiction, LatticeGrid, GraphConcept, PositiveIntegers
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_ProofByContradiction,TRM_LatticeGrid,TRM_GraphConcept,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -836,7 +836,7 @@ no iespējām pastāv īstenībā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: CaseAnalysis, DecisionTree, ExhaustiveCheck
+* solutionConcept:1:TRM_CaseAnalysis,TRM_DecisionTree,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -884,7 +884,7 @@ mazāks nekā $30~\mathrm{cm}$. Kāds var būt trijstūra sānu malas garums?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleInequality, LinearInequality
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase
@@ -924,7 +924,7 @@ $\frac{1}{1 \cdot 3}+\frac{1}{3 \cdot 5}+\frac{1}{5 \cdot 7}+\ldots+\frac{1}{201
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, NumberSequence, VariableExpression
+* solutionConcept:1:TRM_RationalNumbers,TRM_NumberSequence,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: TelescopingSum, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -971,7 +971,8 @@ $\omega_{2}$ diametru garumu attiecību $\frac{AB}{AC}$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, ParallelPerpendicular, PythagoreanTheorem, AxialSymmetry
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_AxialSymmetry
+* solutionConcept:2:TRM_CircleAndDisk,TRM_PythagoreanTheorem,TRM_AxialSymmetry
 * _readingDifficulty: medium
 * _hasReasoningMethod: PythagoreanTheorem, SymmetryStrategy
 * _newReasoningMethodLabel: IntersectingChordsTheorem
@@ -1041,7 +1042,7 @@ atrastos tieši $k$ citas kartītes. Vai kartītes var salikt prasītajā veidā
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: EvenOddParity, Invariant, FiniteSequenceArrangement, ProofByContradiction
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_FiniteSequenceArrangement,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -1096,7 +1097,8 @@ tabulā ierakstīto skaitļu summa ir kāda naturāla skaitļa kubs!
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: PerfectCubes, LatticeGrid, AxialSymmetry, ArithmeticProgression
+* solutionConcept:1:TRM_PerfectCubes,TRM_LatticeGrid,TRM_AxialSymmetry
+* solutionConcept:2:TRM_PerfectCubes,TRM_LatticeGrid,TRM_ArithmeticProgression
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays
 * _hasReasoningMistake: ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching

@@ -27,7 +27,7 @@ def getGoogleSpreadsheet(url_spreadsheet, csv_file_name): # Funkcija, kas iegūs
 # header row instead, falling back to the historic fixed layout.
 LEVEL_COLUMN = re.compile(r'^L\d+$')
 
-HISTORIC_LEVEL_COUNT = {'topics': 5, 'domains': 3, 'methods': 2, 'questions': 1}
+HISTORIC_LEVEL_COUNT = {'topics': 5, 'domains': 3, 'methods': 2, 'questions': 1, 'concepts': 2}
 
 
 def resolveColumns(header, class_name):
@@ -118,6 +118,47 @@ def readCSVfile(csv_file_name, g, class_name):
                         topic_prefLabel,
                         topic_name,
                         parent_label)
+        if class_name == 'concepts':
+            addConceptProperties(g, dict(zip(csv_data[0], row)))
+
+
+# Columns of the concepts sheet that the other SKOS sheets do not have.
+# Column "Notes" is for editors only and is not exported.
+CONCEPT_TEXT_COLUMNS = {
+    'TitleEn': ('termEN', 'en'), 'TitleLt': ('termLT', 'lt'),
+    'DescriptionEn': ('descEN', 'en'), 'DescriptionLt': ('descLT', 'lt'),
+}
+CONCEPT_REF_COLUMNS = {
+    'TopicRefs': 'typicalTopic', 'MethodRefs': 'typicalMethod', 'GenreRefs': 'typicalGenre',
+}
+
+
+def addConceptProperties(g, row):
+    """Add the concept-specific columns; *row* maps column names to cell values."""
+    def values(column):
+        return [v.strip() for v in (row.get(column) or '').split(';') if v.strip()]
+
+    concept = rdflib.URIRef(eliozo_ns + row['Label'])
+    for column, (prop, lang) in CONCEPT_TEXT_COLUMNS.items():
+        if row.get(column):
+            g.add((concept, rdflib.URIRef(eliozo_ns + prop), Literal(row[column], lang=lang)))
+    for column, prop in CONCEPT_REF_COLUMNS.items():
+        for ref in values(column):
+            g.add((concept, rdflib.URIRef(eliozo_ns + prop), rdflib.URIRef(eliozo_ns + ref)))
+    if row.get('Domain'):
+        g.add((concept, rdflib.URIRef(eliozo_ns + 'conceptDomain'), Literal(row['Domain'])))
+    if row.get('L2') == '0':
+        # A group is only a heading: problems and solutions never refer to it
+        g.add((concept, rdflib.URIRef(eliozo_ns + 'assignable'), Literal(False)))
+    for ref in values('SeeAlso'):
+        related = rdflib.URIRef(eliozo_ns + ref)
+        g.add((concept, rdflib.URIRef(SKOS + 'related'), related))
+        g.add((related, rdflib.URIRef(SKOS + 'related'), concept))
+    for legacy in values('LegacyIDs'):
+        # Former CamelCase names were never nodes; the older list used TRM-<hyphenated-id>
+        if legacy[0].islower():
+            g.add((rdflib.URIRef(eliozo_ns + 'TRM-' + legacy),
+                   rdflib.URIRef('http://purl.org/dc/terms/isReplacedBy'), concept))
 
 
 # topicDescription ir string mainīgais, kurā glabājas RDF objekta vērtība
@@ -151,8 +192,18 @@ def addToRdfGraph(g, class_name, numeric_id, topicID, topicDescription, prefLabe
             'description': 'questionDescription', 
             'name': 'questionName', 
             'class': 'Question'
+        },
+        'concepts': {
+            'number': 'conceptNumber',
+            'id': 'conceptID',
+            'description': 'descLV',
+            'name': 'termLV',
+            'class': 'Concept',
+            'lang': {'id': 'en', 'description': 'lv', 'name': 'lv'}
         }
     }
+    # Language tags of the literals (only concepts have them)
+    lang = propNames[class_name].get('lang', {})
 
     topicNode = rdflib.URIRef(eliozo_ns+topicID) # RDF subjekts
     topic_numeric_id_property = rdflib.URIRef(eliozo_ns + propNames[class_name]['number']) # 1 0 0 0
@@ -169,10 +220,10 @@ def addToRdfGraph(g, class_name, numeric_id, topicID, topicDescription, prefLabe
     topic_prefLabel_property = rdflib.URIRef(SKOS+'prefLabel')
     topic_broader_property = rdflib.URIRef(SKOS+'broader')
     topic_narrower_property = rdflib.URIRef(SKOS+'narrower')
-    topic_description_object = rdflib.term.Literal(topicDescription)
-    g.add((topicNode, topic_id_property, rdflib.term.Literal(topicID)))
+    topic_description_object = rdflib.term.Literal(topicDescription, lang=lang.get('description'))
+    g.add((topicNode, topic_id_property, rdflib.term.Literal(topicID, lang=lang.get('id'))))
     g.add((topicNode, topic_description_property, topic_description_object))
-    g.add((topicNode, topic_name_property, rdflib.term.Literal(topicName)))
+    g.add((topicNode, topic_name_property, rdflib.term.Literal(topicName, lang=lang.get('name'))))
     g.add((topicNode, topic_rdf_type_property, rdflib.URIRef(eliozo_ns+propNames[class_name]['class'])))
     g.add((topicNode, topic_numeric_id_property, rdflib.term.Literal(numeric_id)))
     # Add levels L1, L2 (possibly also L3-L5) as integers

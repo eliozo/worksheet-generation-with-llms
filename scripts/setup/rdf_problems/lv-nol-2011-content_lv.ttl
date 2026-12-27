@@ -458,9 +458,6 @@ eliozo:LV.NOL.2011.5.1 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "NumberConstruction",
         "PrimeFactorization" ;
     eliozo:_hasReasoningMistake "UnstatedNumberSetAssumption" ;
-    eliozo:_hasSolutionConcept "NumberPartitions",
-        "PositiveIntegers",
-        "PrimeFactorization" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -493,9 +490,6 @@ eliozo:LV.NOL.2011.5.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AreaInvarianceAndDecomposition" ;
     eliozo:_hasReasoningMistake "AreaWithoutPosition",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "LatticeGrid",
-        "Polygon",
-        "Triangle" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -530,10 +524,6 @@ eliozo:LV.NOL.2011.5.3 a eliozo:Problem ;
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "ExhaustiveCheck",
-        "FiniteSequenceArrangement",
-        "LinearInequality" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -629,9 +619,6 @@ eliozo:LV.NOL.2011.5.4 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "CaseAnalysis" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim" ;
-    eliozo:_hasSolutionConcept "Coloring",
-        "ExistenceVsUniversal",
-        "LatticeGrid" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -671,9 +658,6 @@ eliozo:LV.NOL.2011.5.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
         "IncompleteCaseAnalysisInCombinatorialBranching",
         "MissingConstructionPartInOptimalProblems" ;
-    eliozo:_hasSolutionConcept "FiniteSet",
-        "GraphConcept",
-        "OptimumProofStructure" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructProcedure",
         "QTY_FindOptimal" ;
@@ -712,10 +696,6 @@ eliozo:LV.NOL.2011.6.1 a eliozo:Problem ;
         "FixedInvariantNumeric" ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
         "ConfusingNecessaryWithSufficientCondition" ;
-    eliozo:_hasSolutionConcept "EvenOddParity",
-        "PositiveIntegers",
-        "ProofByContradiction",
-        "SetPartition" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -749,10 +729,6 @@ eliozo:LV.NOL.2011.6.2 a eliozo:Problem ;
         "RuleOfSumDisjointCases" ;
     eliozo:_hasReasoningMistake "ConfusingOrderedVsUnorderedSelections",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CountingProductRule",
-        "DigitRepresentation",
-        "OrderedSelection",
-        "TotalOrder" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -788,10 +764,6 @@ eliozo:LV.NOL.2011.6.3 a eliozo:Problem ;
         "NumberConstruction" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
         "WrongDivisibilityDirection" ;
-    eliozo:_hasSolutionConcept "DivisibilityRelation",
-        "GCD",
-        "LinearDiophantine",
-        "WholeIntegers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -829,9 +801,6 @@ eliozo:LV.NOL.2011.6.4 a eliozo:Problem ;
         "SymmetryStrategy" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "DissectionIntoCongruent",
-        "FiniteSet",
-        "LatticeGrid" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -868,9 +837,6 @@ eliozo:LV.NOL.2011.6.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
         "UpperBoundWithoutExample" ;
-    eliozo:_hasSolutionConcept "Coloring",
-        "ExhaustiveCheck",
-        "LatticeGrid" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -907,10 +873,6 @@ eliozo:LV.NOL.2011.7.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CarelessModularComputation",
         "ExampleInsteadOfProof",
         "IncompleteResidueCases" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "ExhaustiveCheck",
-        "LastDigit",
-        "PerfectSquares" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -945,10 +907,6 @@ eliozo:LV.NOL.2011.7.2 a eliozo:Problem ;
         "PrimeFactorization" ;
     eliozo:_hasReasoningMistake "IncompleteResidueCases",
         "NonCoprimeFactorDivisibility" ;
-    eliozo:_hasSolutionConcept "CountingProductRule",
-        "DivisibilityRelation",
-        "MultiplesSet",
-        "PrimeFactorization" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -986,10 +944,6 @@ eliozo:LV.NOL.2011.7.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeapInCombinatorialClaim",
         "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "FiniteSequenceArrangement",
-        "PositiveAndNegative",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1027,9 +981,6 @@ eliozo:LV.NOL.2011.7.4 a eliozo:Problem ;
         "PigeonholePrinciple" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
         "UpperBoundWithoutExample" ;
-    eliozo:_hasSolutionConcept "Coloring",
-        "LatticeGrid",
-        "PigeonholePrinciple" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1072,10 +1023,6 @@ eliozo:LV.NOL.2011.7.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
         "IncorrectTranslationOfWordProblem",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "EquationSystem",
-        "RationalNumbers",
-        "TruthTellersAndLiars",
-        "TruthValueAssignment" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1125,10 +1072,6 @@ eliozo:LV.NOL.2011.8.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
         "WrongDigitSumRange",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRelation",
-        "DivisibilityRules" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1165,9 +1108,6 @@ eliozo:LV.NOL.2011.8.2 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "EquivalentTransformationsOfEquationsAndInequalities" ;
-    eliozo:_hasSolutionConcept "PolynomialAndRoots",
-        "QuadraticEquation",
-        "VariableExpression" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1204,9 +1144,6 @@ eliozo:LV.NOL.2011.8.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "RelyingOnDiagramAppearance",
         "UnstatedDirectionAssumption",
         "WrongAngleDecomposition" ;
-    eliozo:_hasSolutionConcept "Angle",
-        "Triangle",
-        "TriangleAngleSum" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1243,11 +1180,6 @@ eliozo:LV.NOL.2011.8.4 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "ProofByExampleForUniversalClaim",
         "UpperBoundWithoutExample" ;
-    eliozo:_hasSolutionConcept "ExhaustiveCheck",
-        "LatticeGrid",
-        "OptimumProofStructure",
-        "ProofByContradiction",
-        "QuadrilateralFamilies" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1293,10 +1225,6 @@ eliozo:LV.NOL.2011.8.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CaseAnalysisIncomplete",
         "IncorrectTranslationOfWordProblem",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "ArithmeticMean",
-        "LinearEquation",
-        "TruthTellersAndLiars",
-        "TruthValueAssignment" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1343,10 +1271,6 @@ eliozo:LV.NOL.2011.9.1 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ExpressOneUnknownThroughAnother",
         "ParameterizedInvariantValue" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap" ;
-    eliozo:_hasSolutionConcept "CoordinatePlane",
-        "FunctionConcept",
-        "IrrationalAndReals",
-        "QuadraticFunction" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1383,11 +1307,6 @@ eliozo:LV.NOL.2011.9.2 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "RelyingOnDiagramAppearance",
         "WrongAngleDecomposition",
         "WrongTriangleSimilarityOrCongruence" ;
-    eliozo:_hasSolutionConcept "Angle",
-        "CircleAndDisk",
-        "QuadrilateralFamilies",
-        "Triangle",
-        "TriangleCongruence" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1428,10 +1347,6 @@ eliozo:LV.NOL.2011.9.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching",
         "MissingConstructionPartInOptimalProblems" ;
-    eliozo:_hasSolutionConcept "CircleAndDisk",
-        "DivisibilityRelation",
-        "EvenOddParity",
-        "OptimumProofStructure" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1466,9 +1381,6 @@ eliozo:LV.NOL.2011.9.4 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
     eliozo:_hasReasoningMethod "BoundingArgument" ;
-    eliozo:_hasSolutionConcept "LinearInequality",
-        "PositiveIntegers",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -1503,10 +1415,6 @@ eliozo:LV.NOL.2011.9.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching",
         "MissingConstructionPartInOptimalProblems" ;
-    eliozo:_hasSolutionConcept "FiniteSet",
-        "OptimumProofStructure",
-        "PigeonholePrinciple",
-        "TotalOrder" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -2115,6 +2023,9 @@ skaits ir vienāds ar visu skaldņu malu skaitu summu, tāpēc šī summa ir pā
 Bet nepāra skaita nepāru skaitļu ir nepāra skaitlis, tad iegūstam pretrunu.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.5.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_NumberPartitions,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_PrimeFactorization ;
     eliozo:solutionID "SOLN.LV.NOL.2011.5.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2124,6 +2035,9 @@ Jā, piemēram $7$, $17$, un $95$ vieninieki."""@lv ;
 <p>Jā, piemēram $7$, $17$, un $95$ vieninieki.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.5.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Polygon,
+        eliozo:TRM_Triangle ;
     eliozo:solutionID "SOLN.LV.NOL.2011.5.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2145,6 +2059,10 @@ $S(CBL)=\\frac{1}{2} \\cdot 2 \\cdot 2=2$ rūtiņas.</p>
 <p><img alt="" src="LV.NOL.2011.5.2A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.5.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_LinearInequality ;
     eliozo:solutionID "SOLN.LV.NOL.2011.5.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2197,6 +2115,9 @@ $G$, iebraucot tajā autobusā bija $28$ pasažieri.</p>
 <p>Tātad vienīgais maršruts, kas apmierina visus noteikumus, ir $ACFDBEG$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.5.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Coloring,
+        eliozo:TRM_ExistenceVsUniversal,
+        eliozo:TRM_LatticeGrid ;
     eliozo:solutionID "SOLN.LV.NOL.2011.5.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2209,6 +2130,9 @@ eliozo:SOLN.LV.NOL.2011.5.4.SUB1 a eliozo:Solution ;
 <p><img alt="" src="LV.NOL.2011.5.4A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.5.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSet,
+        eliozo:TRM_GraphConcept,
+        eliozo:TRM_OptimumProofStructure ;
     eliozo:solutionID "SOLN.LV.NOL.2011.5.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2233,6 +2157,10 @@ $3.$ minūte: $AE, BF, CG, DH$.</p>
 $2$ minūtēm nepietiek.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.6.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EvenOddParity,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_ProofByContradiction,
+        eliozo:TRM_SetPartition ;
     eliozo:solutionID "SOLN.LV.NOL.2011.6.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2248,6 +2176,10 @@ attiecīgās grupas lielākais skaitlis). Taču visu doto skaitļu summa
 $1+2+3+\\cdots+21=231$ ir nepāra skaitlis.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.6.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CountingProductRule,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_OrderedSelection,
+        eliozo:TRM_TotalOrder ;
     eliozo:solutionID "SOLN.LV.NOL.2011.6.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2261,6 +2193,10 @@ skaitlis ir pēdējais, kas sākas ar $4$, un pēc šī skaitļa virknē vēl ir
 kas sākas ar ciparu $5$. Tātad šajā virknē skaitlis $45321$ atrodas $96.$ vietā.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.6.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_GCD,
+        eliozo:TRM_LinearDiophantine,
+        eliozo:TRM_WholeIntegers ;
     eliozo:solutionID "SOLN.LV.NOL.2011.6.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2273,6 +2209,9 @@ eliozo:SOLN.LV.NOL.2011.6.3.SUB1 a eliozo:Solution ;
 <p><strong>(B)</strong> jā; piemēram, $11 \\cdot 4-7 \\cdot 6=2$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.6.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DissectionIntoCongruent,
+        eliozo:TRM_FiniteSet,
+        eliozo:TRM_LatticeGrid ;
     eliozo:solutionID "SOLN.LV.NOL.2011.6.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2285,6 +2224,9 @@ Skat., piem., 4.zīm.
 <p><img alt="" src="LV.NOL.2011.6.4A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.6.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Coloring,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_LatticeGrid ;
     eliozo:solutionID "SOLN.LV.NOL.2011.6.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2297,6 +2239,10 @@ Skat., piem., 5.zīm.
 <p><img alt="" src="LV.NOL.2011.6.5A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.7.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_LastDigit,
+        eliozo:TRM_PerfectSquares ;
     eliozo:solutionID "SOLN.LV.NOL.2011.7.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2321,6 +2267,10 @@ tātad meklētās summas pēdējais cipars ir nulle.
 Iegūstam $(1+4+9+6)\\cdot 2 + 5 = 5$.)</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.7.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CountingProductRule,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_MultiplesSet,
+        eliozo:TRM_PrimeFactorization ;
     eliozo:solutionID "SOLN.LV.NOL.2011.7.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2338,6 +2288,10 @@ skaitļiem $125 \\cdot k$, kur $k=1,2,3, \\ldots, 16$, jo jau $125 \\cdot 17 &gt
 Tāpēc meklējamo skaitļu ir $16 \\cdot 3=48$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.7.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_PositiveAndNegative,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.NOL.2011.7.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2371,6 +2325,9 @@ trīs triju blakusstāvošu skaitļu reizinājumi satur reizinātāju $e$, tāta
 $0$. Tātad tieši viens no šiem reizinājumiem ir pozitīvs.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.7.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Coloring,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_PigeonholePrinciple ;
     eliozo:solutionID "SOLN.LV.NOL.2011.7.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2390,6 +2347,10 @@ $2 \\times 2$ rūtiņas. Vismaz vienā no tiem būs vismaz divas aizkrāsotās r
 tās ir blakusrūtiņas.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.7.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EquationSystem,
+        eliozo:TRM_RationalNumbers,
+        eliozo:TRM_StatementTruth,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:solutionID "SOLN.LV.NOL.2011.7.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2417,6 +2378,9 @@ $g_{B}+b-b_{B}=33 \\%$, $g_{C}+b-b_{C}=44 \\%$ un $g_{D}+b-b_{D}=55 \\%$.</p>
 $g=73\\%$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRelation ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2432,6 +2396,9 @@ iekavas $(a+b+c+d+e)$ saīsinās, bet atlikušās izteiksmes dalās ar $9$,
 jo $9,99,999,9999$ dalās ar $9$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.1.SUB2 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_DivisibilityRules ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.1.SUB2" ;
     eliozo:solutionNum 2 ;
     eliozo:solutionText """## Atrisinājums-2
@@ -2449,6 +2416,9 @@ Ja atņem divus skaitļus ar vienādiem atlikumiem, to starpība $B-A$
 dalās ar $9$ bez atlikuma.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_PolynomialAndRoots,
+        eliozo:TRM_QuadraticEquation,
+        eliozo:TRM_VariableExpression ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2458,6 +2428,9 @@ Ievietojot $x=1$, iegūstam $1+p+q=0$ jeb $p+q=-1$."""@lv ;
 <p>Ievietojot $x=1$, iegūstam $1+p+q=0$ jeb $p+q=-1$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Angle,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleAngleSum ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2476,6 +2449,11 @@ $\\triangle EBF$- vienādsānu un $BF=EF=FC$ (skat. 7.zīm.)</p>
 <p><img alt="" src="LV.NOL.2011.8.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_OptimumProofStructure,
+        eliozo:TRM_ProofByContradiction,
+        eliozo:TRM_QuadrilateralFamilies ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2508,6 +2486,10 @@ dažādo taisnstūru skaits, kuros figūru var sagriezt.</p>
 <p><img alt="" src="LV.NOL.2011.8.4A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.8.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ArithmeticMean,
+        eliozo:TRM_LinearEquation,
+        eliozo:TRM_StatementTruth,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:solutionID "SOLN.LV.NOL.2011.8.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2534,6 +2516,10 @@ un $b=16 \\%$. Tātad par partiju $A$ ir balsojuši $17 \\%$, par $B$- $28 \\%$,
 $C$- $39\\%$, par $D$- $16 \\%$ iedzīvotāju.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CoordinatePlane,
+        eliozo:TRM_FunctionConcept,
+        eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_QuadraticFunction ;
     eliozo:solutionID "SOLN.LV.NOL.2011.9.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2545,6 +2531,11 @@ un $(-1 ; 2010)$ pieder visu minēto funkciju grafikiem."""@lv ;
 un $(-1 ; 2010)$ pieder visu minēto funkciju grafikiem.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Angle,
+        eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_QuadrilateralFamilies,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleCongruence ;
     eliozo:solutionID "SOLN.LV.NOL.2011.9.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2576,6 +2567,10 @@ $\\sphericalangle ABE=15^{\\circ}$.</p>
 <p><img alt="" src="LV.NOL.2011.9.2A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_EvenOddParity,
+        eliozo:TRM_OptimumProofStructure ;
     eliozo:solutionID "SOLN.LV.NOL.2011.9.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2598,6 +2593,9 @@ arī ir $k$, tad $k$ jādalās ar $3$, tātad $k$ jādalās ar $12$.</p>
 <p><img alt="" src="LV.NOL.2011.9.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.9.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_LinearInequality,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.NOL.2011.9.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2616,6 +2614,10 @@ $7^{a}=7 \\cdot 7^{a-1}=4 \\cdot 7^{a-1}+7^{a-1}+7^{a-1}+7^{a-1} &gt; 7^{x}+7^{y
 nav tādu naturālu skaitļu $a, x, y, z$, ka $7^{a}=7^{x}+7^{y}+7^{z}$.</p>"""@lv .
 
 eliozo:SOLN.LV.NOL.2011.9.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSet,
+        eliozo:TRM_OptimumProofStructure,
+        eliozo:TRM_PigeonholePrinciple,
+        eliozo:TRM_TotalOrder ;
     eliozo:solutionID "SOLN.LV.NOL.2011.9.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1

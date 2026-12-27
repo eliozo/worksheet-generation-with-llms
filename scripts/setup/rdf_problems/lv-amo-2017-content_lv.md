@@ -12,7 +12,7 @@ $30~\mathrm{km}$?
 * questionType:A: QTY_FindAll
 * questionType:B:
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, DirectProportion, CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_DirectProportion,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -74,7 +74,7 @@ summa uz katras trijstūra malas būtu viena un tā pati!
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, MagicConfiguration, DivisibilityRelation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: SumOfArithmeticOrTriangularNumbers, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: 
@@ -116,7 +116,7 @@ citiem punktiem?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb,Geom
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, ParityInvariant
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -153,7 +153,7 @@ variantus un pamato, ka citu nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, DivisionWithRemainder
+* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_DivisionWithRemainder
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, LastDigitAnalysis, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -193,7 +193,7 @@ Ja mēneša $13.$ datums ir piektdiena, tad saka, ka tā ir melnā piektdiena.
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PeriodicSequence, ExhaustiveCheck, OptimumProofStructure, ExistenceVsUniversal
+* solutionConcept:1:TRM_PeriodicSequence,TRM_ExhaustiveCheck,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -263,7 +263,7 @@ soļu ir starp draugu mājām?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: DivisibilityRelation, LinearEquation, EvenOddParity
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_LinearEquation,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -297,7 +297,7 @@ summa visās rindās, visās kolonnās un abās diagonālēs būtu viena un tā 
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, MagicConfiguration, FiniteSet
+* solutionConcept:1:TRM_PositiveIntegers,TRM_MagicConfiguration,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: UncheckedConsistencyOfFoundValues, ConcreteToGeneralLeap
@@ -336,7 +336,7 @@ līnijām jāiet pa rūtiņu līnijām un stūrīši var būt pagriezti.
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LatticeGrid, OptimumProofStructure, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, SkippingCaseAnalysis
@@ -385,7 +385,7 @@ meiteņu." Cik zēnu sēž pie apaļā galda?
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: TruthTellersAndLiars, CaseAnalysis, ParityInvariant
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -433,7 +433,7 @@ dalās ar visiem skaitļiem no $1$ līdz $10$ bez atlikuma!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, LCM, DigitRepresentation, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LCM,TRM_DigitRepresentation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: ConfusingDivisorAndMultiple, WrongDivisibilityRule, NonCoprimeFactorDivisibility
@@ -471,7 +471,7 @@ ar nemainīgu ātrumu?
 * domain:Alg
 * subdomain:DOM_WordProblems
 * topic:LinearFunctions
-* _hasSolutionConcept: RationalNumbers, LinearEquation, DirectProportion
+* solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation,TRM_DirectProportion
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -521,7 +521,7 @@ summa visās joslās būtu viena un tā pati!
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:DoubleCounting
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, FiniteSet
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching
@@ -559,14 +559,14 @@ vienādmalu!
 
 <small>
 
-* concepts:equilateral-triangle
+* statementConcept:TRM_SpecialTriangles
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TrianglesIsosceles
 * topic:TrianglesEquilateral
 * topic:AlternateAngles
-* _hasSolutionConcept: Triangle, TriangleCongruence, ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelLinesAngleProperties, IsoscelesTriangleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption
@@ -616,7 +616,7 @@ un $2017$ melnas bumbiņas; **(B)** $2016$ baltas un $2018$ melnas bumbiņas?
 * subdomain:DOM_MakingMoves
 * method:MTH_FixedInvariant
 * topic:ModularParity
-* _hasSolutionConcept: ParityInvariant, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ImplicitParityOrModularAssumption, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -659,10 +659,10 @@ divas reizes mazāks nekā pats skaitlis?
 
 * questionType:QTY_FindValue
 * domain:NT
-* concepts:product
+* statementConcept:TRM_DigitProduct
 * subdomain:DOM_DigitManipulation
 * topic:NotationPolynomial
-* _hasSolutionConcept: DigitRepresentation, DigitProduct, LinearEquation, EvenOddParity
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitProduct,TRM_LinearEquation,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, ParityArgument, CompleteEnumeration, AlgebraicManipulationForInteger
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -716,7 +716,7 @@ vienādas; **(B)** ordināta ir divas reizes lielāka nekā abscisa?
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:LinearSystems
-* _hasSolutionConcept: LinearFunction, LinearEquation, CoordinatePlane, OrderedPair
+* solutionConcept:1:TRM_LinearFunction,TRM_LinearEquation,TRM_CoordinatePlane,TRM_OrderedPair
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -758,7 +758,7 @@ skaitļu summa uz katras trijstūra malas būtu **(A)** $22$; **(B)** $23$?
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
 * topic:ExpressionRegrouping
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, ProofByContradiction
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -812,7 +812,7 @@ malu garumi?
 * domain:Geom
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
-* _hasSolutionConcept: RectangleFamilies, Triangle, TriangleCongruence
+* solutionConcept:1:TRM_Rectangle,TRM_Triangle,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, WrongTriangleSimilarityOrCongruence
@@ -863,7 +863,7 @@ kauss ir smagāks nekā otrs.
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_ExhaustiveAlgorithms
 * topic:ProblemsWithHiddenInformation
-* _hasSolutionConcept: PositiveIntegers, FiniteSequenceArrangement, DecisionTree
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSequenceArrangement,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -944,11 +944,11 @@ reizinājumu?
 
 * questionType:QTY_Decide
 * domain:NT
-* concepts:product
+* statementConcept:TRM_DigitProduct
 * subdomain:DOM_DigitManipulation
 * topic:NumTheoryInequalitySideComparison
 * topic:NotationPolynomial
-* _hasSolutionConcept: DigitProduct, DigitRepresentation, LinearInequality
+* solutionConcept:1:TRM_DigitProduct,TRM_DigitRepresentation,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, PositionalNotation
 * _hasReasoningMistake: 
@@ -986,7 +986,7 @@ vienādas; **(B)** ordināta ir trīs reizes lielāka nekā abscisa?
 * domain:Alg
 * subdomain:DOM_EquationSystems
 * topic:SystemsSubstituteVariables
-* _hasSolutionConcept: QuadraticFunction, QuadraticEquation, CoordinatePlane, PolynomialAndRoots
+* solutionConcept:1:TRM_QuadraticFunction,TRM_QuadraticEquation,TRM_CoordinatePlane,TRM_PolynomialAndRoots
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -1025,7 +1025,7 @@ Pierādīt, ka $x^{6}+y^{6}+\frac{2}{x^{3}y^{3}}-4 \geq 0$, ja $x>0$, $y>0$.
 * domain:Alg
 * subdomain:DOM_ProvingInequalities
 * topic:AmGmInequality
-* _hasSolutionConcept: VariableExpression, ArithmeticMean
+* solutionConcept:1:TRM_VariableExpression,TRM_ArithmeticMean
 * _readingDifficulty: low
 * _hasReasoningMethod: UseTrivialInequalitiesAndAddThem, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1069,7 +1069,8 @@ Aprēķināt trijstūra $ABC$ leņķus!
 * topic:VerticalAngles
 * topic:TrianglesIsosceles
 * topic:TriangleInternalAngles
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleCongruence, EquationSystem, Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines,TRM_EquationSystem,TRM_Angle
 * _readingDifficulty: high
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -1151,7 +1152,7 @@ varētu izvietot saskaņā ar uzdevuma nosacījumiem?
 * subdomain:DOM_CombinatorialStructures
 * method:MTH_ContradictionForExistence
 * topic:TotalOrderRelations
-* _hasSolutionConcept: PositiveIntegers, LatticeGrid, DirectedGraph, WalkPathCycle, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_DirectedGraph,TRM_WalkPathCycle,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1198,13 +1199,14 @@ Atrisināt naturālos skaitļos vienādojumu $x^{3}+(x+1)^{3}=(x+3)^{3}+1$.
 
 <small>
 
-* concepts:equation
+* statementConcept:TRM_EquationConcept
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_IntegerEquations
 * topic:EquationFactorization
 * topic:NumTheoryEqualityToConstant
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, PerfectCubes, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
+* solutionConcept:2:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, AlgebraicManipulationForInteger, DiophantineEquations
 * _hasReasoningMistake: UnstatedNumberSetAssumption, FactoringWithoutIntegerCondition
@@ -1537,7 +1539,7 @@ pirmskaitļi, tad trešais skaitlis dalās ar $6$.
 * topic:ArithmeticSeriesAll
 * domain:NT
 * questionType:QTY_Prove
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1748,7 +1750,7 @@ elementiem.
 
 <small>
    
-* concepts:coprimes
+* statementConcept:TRM_CoprimeIntegers
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT

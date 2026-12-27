@@ -7,7 +7,7 @@ un 24:00 ieskaitīt vienu reizi.) Atbildi pamatot!
 
 * questionType:QTY_FindValue
 * domain:Alg
-* _hasSolutionConcept: PeriodicSequence, Invariant
+* solutionConcept:1:TRM_PeriodicSequence,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysisBySignOrInterval, NumericalEstimation
 * _hasReasoningMistake: CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues, IncorrectTranslationOfWordProblem
@@ -46,7 +46,7 @@ zemāk par $1.$ stāvu.)
 
 * questionType:QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: LinearDiophantine, GCD, Invariant
+* solutionConcept:1:TRM_LinearDiophantine,TRM_GCD,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -84,10 +84,10 @@ būtu viena un tā pati.
 
 <small>
 
-* concepts:sum
+* statementConcept:TRM_SumConcept
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: MagicConfiguration, DigitRepresentation, FiniteSet
+* solutionConcept:1:TRM_MagicConfiguration,TRM_DigitRepresentation,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -128,7 +128,7 @@ Figūras nedrīkst pārklāties un katra veida figūra jāizmanto vismaz vienu r
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, LatticeGrid, PlaneTransformation
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_PlaneTransformation
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -161,7 +161,7 @@ krāsā. Atbildi pamatot!
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* _hasSolutionConcept: Coloring, GraphConcept, BipartiteGraph, Counterexample
+* solutionConcept:1:TRM_Coloring,TRM_GraphConcept,TRM_BipartiteGraph,TRM_Counterexample
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -206,7 +206,7 @@ iegūts viens un tas pats skaitlis. Kāds tas ir?
 
 * questionType:QTY_Prove
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_PositiveIntegers,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, CircularReasoningOrAssumingTheConclusion
@@ -245,11 +245,11 @@ kuriem dalās ar $3$ un kuru
 
 <small>
 
-* concepts:divisibility,sum
+* statementConcept:TRM_DivisibilityRelation,TRM_DigitSum
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DigitSum, DigitProduct, DigitRepresentation, ProofByContradiction
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitSum,TRM_DigitProduct,TRM_DigitRepresentation,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -287,7 +287,7 @@ būt pagrieztas vai apgrieztas otrādi).
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, PlaneTransformation
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_PlaneTransformation
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, SymmetryStrategy
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -317,7 +317,7 @@ reizinājumi abās grupās ir vienādi?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PrimeFactorization, SetPartition
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_SetPartition
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: 
@@ -354,7 +354,7 @@ panākt savu uzvaru?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -393,7 +393,8 @@ skaitli ar tā ciparu reizinājumu, dalījums ir vismaz $\frac{11}{9}$.
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_NumeralSystems
-* _hasSolutionConcept: DigitRepresentation, DigitProduct, OptimumProofStructure, RationalNumbers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitProduct,TRM_OptimumProofStructure,TRM_RationalNumbers
+* solutionConcept:2:TRM_DigitRepresentation,TRM_DigitProduct,TRM_OptimumProofStructure,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof, MissingBoundOrExample
@@ -435,11 +436,11 @@ izveidot trijstūri (katra trijstūra mala ir viens vesels nogrieznis)?
 <small>
 
 * sameAs:LV.AMO.2012.7.2
-* concepts:triangle
+* statementConcept:TRM_Triangle
 * questionType:QTY_FindValue
 * domain:Geom
 * subdomain:DOM_Triangles
-* _hasSolutionConcept: Triangle, TriangleInequality, UnorderedSelection, FiniteSet
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality,TRM_UnorderedSelection,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase, SkippingCaseAnalysis
@@ -480,7 +481,8 @@ kvadrāts ir skaitļa reizinājums pašam ar sevi.)
 * questionType:QTY_Prove
 * domain:NT
 * subdomain:DOM_DigitManipulation
-* _hasSolutionConcept: PerfectSquares, PrimeFactorization, DivisibilityRules, DigitSum, DivisibilityRelation, DigitRepresentation
+* solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_DigitRepresentation
+* solutionConcept:2:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRules,TRM_DigitSum,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, DivisibilityRules, SumOfArithmeticOrTriangularNumbers, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule, CarelessModularComputation
@@ -540,7 +542,7 @@ figūru (tā var būt pagriezta vai apgāzta otrādi)?
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Tiling, Coloring, Invariant, LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, SkippingCaseAnalysis
@@ -577,7 +579,7 @@ panākt savu uzvaru?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_CombinatorialGames
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -614,7 +616,8 @@ to pirmo ciparu, samazinās $36$ reizes.
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_DigitManipulation
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, DivisibilityRelation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityDirection, FactoringWithoutIntegerCondition
@@ -661,11 +664,11 @@ perimetra.
 
 <small>
 
-* concepts:triangle,perimeter
+* statementConcept:TRM_Triangle,TRM_PerimeterConcept
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Triangles
-* _hasSolutionConcept: Triangle, TriangleInequality
+* solutionConcept:1:TRM_Triangle,TRM_TriangleInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -699,7 +702,7 @@ ka $t \geq 4 a$.
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_ParametrizedEquations
-* _hasSolutionConcept: IrrationalAndReals, QuadraticEquation, VariableExpression
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_QuadraticEquation,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: SubstitutionForSimplification
 * _hasReasoningMistake: ExtraneousRootsAfterSquaring, UncheckedConsistencyOfFoundValues
@@ -732,7 +735,7 @@ daudzstūros?
 * questionType:B: QTY_Decide
 * domain:Geom
 * subdomain:DOM_CuttingCoversColoring
-* _hasSolutionConcept: Polygon, DissectionIntoCongruent
+* solutionConcept:1:TRM_Polygon,TRM_DissectionIntoCongruent
 * _readingDifficulty: low
 * _hasReasoningMethod:
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -769,11 +772,11 @@ $x_{1} \geq x_{2} \geq x_{3} \geq x_{4}$ ).
 
 <small>
 
-* concepts:monotonic-sequence
+* statementConcept:TRM_MonotonicSequence
 * questionType:QTY_Prove
 * domain:Comb
 * subdomain:DOM_Logic
-* _hasSolutionConcept: FiniteSequenceArrangement, CaseAnalysis, DecisionTree
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_CaseAnalysis,TRM_DecisionTree
 * _readingDifficulty: high
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -813,12 +816,12 @@ sadalīt piecos vienlielos trijstūros.
 
 <small>
 
-* concepts:trapezoid,triangle
+* statementConcept:TRM_Trapezoid,TRM_Triangle
 * questionType:QTY_Prove
 * domain:Geom
 * sameAs:LV.AMO.2012.9.5
 * subdomain:DOM_Quadrilaterals,DOM_CuttingCoversColoring
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, Invariant
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, AreaCounting
 * _hasReasoningMistake: AreaWithoutPosition, RelyingOnDiagramAppearance
@@ -854,7 +857,7 @@ vienā krāsā un atrodas vienādsānu taisnleņķa trijstūra virsotnēs.
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, LatticeGrid, Triangle, PigeonholePrinciple, CaseAnalysis
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_Triangle,TRM_PigeonholePrinciple,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, PigeonholePrinciple
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -897,7 +900,7 @@ ciparus.
 * questionType:QTY_FindAll
 * domain:Alg
 * subdomain:DOM_NumeralSystems
-* _hasSolutionConcept: DigitRepresentation, DigitSum, CountingProductRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CountingProductRule
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, CountTheSameQuantityInTwoWays, EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -932,11 +935,11 @@ $x_{n+1}=x_{n}+\frac{2}{x_{n}}$ visiem $n \geq 0$. Pierādīt, ka $x_{100}>20$.
 
 <small>
 
-* concepts:sequence
+* statementConcept:TRM_NumberSequence
 * questionType:QTY_Prove
 * domain:Alg
 * subdomain:DOM_RealSequences
-* _hasSolutionConcept: NumberSequence, RecurrentSequence, Invariant, PerfectSquares
+* solutionConcept:1:TRM_NumberSequence,TRM_RecurrentSequence,TRM_Invariant,TRM_PerfectSquares
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, SubstitutionForSimplification, UseStandardIdentities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, UnjustifiedCancellationOrCombination
@@ -972,11 +975,11 @@ malas. Pierādīt, ka šie riņķi pilnībā pārklāj doto četrstūri.
 
 <small>
 
-* concepts:square-Geo,circle
+* statementConcept:TRM_QuadrilateralFamilies,TRM_CircleAndDisk
 * questionType:QTY_Prove
 * domain:Geom
 * subdomain:DOM_Quadrilaterals
-* _hasSolutionConcept: QuadrilateralFamilies, CircleAndDisk, Triangle, TriangleSpecialLines
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_CircleAndDisk,TRM_Triangle,TRM_TriangleSpecialLines
 * _readingDifficulty: low
 * _hasReasoningMethod: AuxiliaryLines, AngleAtCenterAndCircumference
 * _hasReasoningMistake: RelyingOnDiagramAppearance, UnstatedDirectionAssumption, AreaWithoutPosition
@@ -1014,7 +1017,7 @@ $x_{2} \leq x_{3} \leq x_{1}$).
 
 <small>
 
-* concepts:equation,root
+* statementConcept:TRM_EquationConcept,TRM_PolynomialAndRoots
 * questionType:QTY_Prove
 * domain:Alg
 * _questionType: QTY_ProveUniversal
@@ -1050,7 +1053,7 @@ attiecīgi punktos $P$ un $Q$. Pierādīt, ka $AB \parallel PQ$.
 
 <small>
 
-* concepts:circumference
+* statementConcept:TRM_CircleAndDisk
 * questionType:QTY_Prove
 * domain:Geom
 * _questionType: QTY_ProveUniversal
@@ -1123,7 +1126,7 @@ no tiem var izvēlēties divus, no kuriem viens dalās ar otru.
 * method:MTH_PigeonholePrincipleBasic
 * questionType:QTY_Prove
 * domain:NT
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1275,7 +1278,7 @@ $$\frac{1}{a_{1}}+\frac{1}{a_{2}}+\frac{1}{a_{3}}+\cdots+\frac{1}{a_{n}}<2.$$
 
 <small>
 
-* concepts:primes,divisibility
+* statementConcept:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1431,7 +1434,7 @@ riņķa līnijas krustojas vienā punktā.
 
 <small>
 
-* concepts:circumference
+* statementConcept:TRM_CircleAndDisk
 * questionType:QTY_Prove
 * domain:Geom
 * _questionType: QTY_ProveUniversal
@@ -1479,7 +1482,7 @@ $6^{x}+13^{y}=29^{z}$.
 
 <small>
 
-* concepts:equation
+* statementConcept:TRM_EquationConcept
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal

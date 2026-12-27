@@ -9,7 +9,7 @@ Strēmelītes nedrīkst pārklāties.
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, QuadrilateralFamilies, ExistenceVsUniversal
+* solutionConcept:1:TRM_Tiling,TRM_QuadrilateralFamilies,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -47,7 +47,7 @@ Pierādiet, ka mazākā iespējamā $n$ vērtība ir $13$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, PositiveIntegers, OptimumProofStructure, ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSet,TRM_PositiveIntegers,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -86,7 +86,7 @@ melnas rūtiņas?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, ExistenceVsUniversal
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -123,7 +123,7 @@ pārī meitene garāka par zēnu?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: TotalOrder, OrderedPair, Counterexample, ExistenceVsUniversal
+* solutionConcept:1:TRM_TotalOrder,TRM_OrderedPair,TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -174,7 +174,7 @@ dalās ar $61$.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DigitRepresentation, OptimumProofStructure, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DigitRepresentation,TRM_OptimumProofStructure,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample
@@ -210,7 +210,7 @@ meļu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: TruthTellersAndLiars, TruthValueAssignment, ProofByContradiction, CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_StatementTruth,TRM_ProofByContradiction,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -253,7 +253,7 @@ $n=11$, **(B)** $n=13$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: PerfectSquares, Permutation, ProofByContradiction
+* solutionConcept:1:TRM_PerfectSquares,TRM_Permutation,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -294,7 +294,7 @@ starpā nedrīkst pārklāties.
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, LatticeGrid, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: ProofByExampleForUniversalClaim
@@ -328,7 +328,7 @@ septītniekus?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRules, DigitSum, PrimeFactorization, PrimeNumbers, DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, PrimeFactorization, ProofByContradiction
 * _hasReasoningMistake: WrongDivisibilityRule, PrimeOnePointConfusion
@@ -359,7 +359,7 @@ vismaz divi no bērniem nopirka vienu un to pašu nosaukumu sieriņus.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, SetIntersection, PigeonholePrinciple, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSet,TRM_SetIntersection,TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -403,7 +403,7 @@ $x=a^{5},\ y=b^{3}$, $a$ un $b$ - naturāli skaitļi?
 * topic:StandardIdentities
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, RationalNumbers, PrimeFactorization, PrimeNumbers
+* solutionConcept:1:TRM_PositiveIntegers,TRM_RationalNumbers,TRM_PrimeFactorization,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, ExampleInsteadOfProof
@@ -440,7 +440,7 @@ summa ir pozitīva. Katru $3$ pēc kārtas uzrakstīto skaitļu summa ir negatī
 * questionType:A:
 * questionType:B:
 * domain: Alg
-* _hasSolutionConcept: WholeIntegers, PositiveAndNegative, FiniteSequenceArrangement, DivisionWithRemainder, ExistenceVsUniversal
+* solutionConcept:1:TRM_WholeIntegers,TRM_PositiveAndNegative,TRM_FiniteSequenceArrangement,TRM_DivisionWithRemainder,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _newReasoningMethodLabel: GroupingByFixedBlocks
@@ -482,7 +482,7 @@ katru soli šķērsojot kādu divu melnu rūtiņu kopējo malu?
 * questionType:A:
 * questionType:B:
 * domain: Geom,Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, GraphConcept, ConnectedGraph
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_GraphConcept,TRM_ConnectedGraph
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -514,7 +514,7 @@ Kuri naturālie skaitļi ir vienādi ar trīs savu dažādu pozitīvu dalītāju
 * topic:NumTheoryInequalityLargeIntervals
 * questionType:QTY_FindAll
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, DivisorsSet, PositiveIntegers, NecessarySufficient
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_PositiveIntegers,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation, IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother
 * _hasReasoningMistake: CaseAnalysisIncomplete, ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -560,7 +560,7 @@ noskaidrot vismaz vienu viltoto monētu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet, ExistenceVsUniversal
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -607,7 +607,7 @@ skolēni pareizi izpildīja sev doto uzdevumu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, CountingSumRule, SetPartition
+* solutionConcept:1:TRM_FiniteSet,TRM_CountingSumRule,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: CountTheSameQuantityInTwoWays, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -639,7 +639,7 @@ $$x^{3}\left(x^{2}-7\right)^{2}-36x=0$$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, PolynomialAndRoots, DiffOfSquaresFactoring
+* solutionConcept:1:TRM_VariableExpression,TRM_PolynomialAndRoots,TRM_DiffOfSquaresFactoring
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FactorAndUseZeroProductRule, UseStandardIdentities
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues
@@ -671,7 +671,7 @@ un $\sphericalangle OCA=\sphericalangle OAC$?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, Angle, ProofByContradiction
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ProofByContradiction, IsoscelesTriangleProperties
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -708,7 +708,8 @@ kārtas ņemtiem naturāliem skaitļiem.
 * topic:GcdAndLcm
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: LCM, DivisibilityRelation, CoprimeIntegers, PositiveIntegers, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_CoprimeIntegers,TRM_PositiveIntegers,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_LCM,TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, BoundingArgument
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple, MissingBoundOrExample
@@ -756,7 +757,7 @@ no $1$ rūtiņas, tad šo vienīgo rūtiņu uzskata par tā centrālo).
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: ChessboardColoring, Coloring, EvenOddParity, Invariant
+* solutionConcept:1:TRM_ChessboardColoring,TRM_Coloring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -788,7 +789,7 @@ $1;\ 2;\ 3;\ 4;\ 5;\ 6;\ 7;\ 9$, izmantojot katru no tiem tieši vienu reizi?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PrimeNumbers, DigitRepresentation, LastDigit
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, PositionalNotation, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -819,7 +820,7 @@ $2x^{2}+2y^{2} \leq 5xy$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, LinearInequality, IrrationalAndReals
+* solutionConcept:1:TRM_VariableExpression,TRM_LinearInequality,TRM_IrrationalAndReals
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, ProvingByEquivalenceChain, UseStandardIdentities
 * _hasReasoningMistake: CircularReasoningOrAssumingTheConclusion, SignFlipForgottenInInequality, WrongDirectionOfInequalityChain
@@ -851,7 +852,7 @@ $\triangle ABC$ leņķu lielumus.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, CircleAndDisk, ParallelPerpendicular, TriangleSimilarity
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CircleAndDisk,TRM_ParallelPerpendicular,TRM_TriangleSimilarity
 * _readingDifficulty: low
 * _hasReasoningMethod: SimilarTriangles, AngleAtCenterAndCircumference, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
@@ -889,7 +890,7 @@ $n$ reizes.
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: UnorderedSelection, FiniteSet, Polygon, Triangle
+* solutionConcept:1:TRM_UnorderedSelection,TRM_FiniteSet,TRM_Polygon,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, CountingViaSymmetryClasses
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -929,7 +930,7 @@ stūris, tad tajās ierakstīto skaitļu lielākais kopīgais dalītājs ir $1$.
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Prove
 * domain: Comb,NT
-* _hasSolutionConcept: GCD, CoprimeIntegers, EvenOddParity, PigeonholePrinciple, FiniteSet
+* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_EvenOddParity,TRM_PigeonholePrinciple,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholeInNT, ParityArgument, BoundingArgument
 * _hasReasoningMistake: ExampleInsteadOfProof

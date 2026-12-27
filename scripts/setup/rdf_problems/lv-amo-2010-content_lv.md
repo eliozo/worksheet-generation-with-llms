@@ -16,7 +16,7 @@ Kāds varēja būt **(A)** mazākais iegūtais skaitlis;
 * questionType:A:
 * questionType:B:
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, OptimumProofStructure, FiniteSequenceArrangement
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_OptimumProofStructure,TRM_FiniteSequenceArrangement
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: MissingBoundOrExample, WrongDigitSumRange
@@ -62,7 +62,7 @@ pa rūtiņu malām.
 
 * questionType:
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaCounting
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance
@@ -96,7 +96,7 @@ skaitļu summas būtu vienādas. Ir zināmi trīs rūtiņās ierakstītie skait�
 
 * questionType:
 * domain:Alg
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, EquationSystem
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -153,7 +153,7 @@ komplektā ir tieši viens kauliņš.)
 * questionType:A:
 * questionType:B:
 * domain:Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, Tiling, ProofByContradiction
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Tiling,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -224,7 +224,7 @@ tieši $6$ balti kaimiņi?
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: Coloring, FiniteSet, LatticeGrid, CaseAnalysis
+* solutionConcept:1:TRM_Coloring,TRM_FiniteSet,TRM_LatticeGrid,TRM_CaseAnalysis
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -255,7 +255,7 @@ reizes lielāks par mazāko. Atrodi šos skaitļus!
 
 * questionType:
 * domain:Alg
-* _hasSolutionConcept: PositiveIntegers, EvenOddParity, FiniteSequenceArrangement, LinearEquation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_FiniteSequenceArrangement,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, UncheckedConsistencyOfFoundValues
@@ -301,7 +301,7 @@ cipariem!
 
 * questionType:
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, EvenOddParity, DivisibilityRelation, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -340,7 +340,7 @@ Figūras var būt arī pagrieztas vai apgrieztas "uz mutes".
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, DivisibilityRelation, DissectionIntoCongruent, Coloring, Counterexample, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_DivisibilityRelation,TRM_DissectionIntoCongruent,TRM_Coloring,TRM_Counterexample,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
@@ -386,7 +386,7 @@ Vai, vairākkārt veicot šādus gājienus, var iegūt tabulu, kāda attēlota 9
 
 * questionType:
 * domain:Alg
-* _hasSolutionConcept: WholeIntegers, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_WholeIntegers,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParameterizedInvariantValue
 * _hasReasoningMistake: 
@@ -424,7 +424,7 @@ Nosaki, kāda ir mazākā iespējamā $n$ vērtība, pie kuras iespējams to izd
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: NumberPartitions, ParityInvariant, OptimumProofStructure, Tuple
+* solutionConcept:1:TRM_NumberPartitions,TRM_EvenOddParity,TRM_Invariant,TRM_OptimumProofStructure,TRM_Tuple
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ExhaustiveEnumerationOfCases, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingOrderedVsUnorderedSelections, ConfusingNecessaryWithSufficientCondition
@@ -477,12 +477,13 @@ Atrodi visus šos skaitļus!
 
 * topic:PrimesDistribution
 * topic:CanonicalFactorization
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * subdomain:DOM_NumericSets
 * questionType:QTY_FindAll
 * method:MTH_ExhaustiveAlgorithms
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, EvenOddParity, DigitRepresentation, EquationSystem
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_EvenOddParity,TRM_DigitRepresentation,TRM_EquationSystem
+* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -536,10 +537,10 @@ Vai var gadīties, ka $AB>AC$?
 
 <small>
 
-* concepts:equal-triangles
+* statementConcept:TRM_TriangleCongruence
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: Triangle, TriangleCongruence, TriangleInequality, ProofByContradiction
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleInequality,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, ProofByContradiction, CaseAnalysis, IsoscelesTriangleProperties, TriangleInequality
 * _hasReasoningMistake: SkippingCaseAnalysis, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -594,7 +595,8 @@ Pietiek parādīt vienu veidu, kā to var izdarīt.
 * questionType:QTY_ConstructExample
 * domain:Comb
 * subdomain:DOM_MagicConfigurations
-* _hasSolutionConcept: MagicConfiguration, LatinSquareSudoku, PositiveIntegers
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers
+* solutionConcept:2:TRM_MagicConfiguration,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -635,7 +637,8 @@ izmestas.)
 * topic:InvariantRemainder
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, Invariant
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_Invariant
+* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: InvariantMethod, PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -683,7 +686,7 @@ rūķīšiem?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: TruthTellersAndLiars, FiniteSequenceArrangement, OptimumProofStructure, CaseAnalysis
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_FiniteSequenceArrangement,TRM_OptimumProofStructure,TRM_CaseAnalysis
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -735,7 +738,7 @@ Vai to var izdarīt?
 * questionType:A:
 * questionType:B:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, FiniteSequenceArrangement, ExhaustiveCheck
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSequenceArrangement,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -770,7 +773,8 @@ vismaz astoņi būs savā starpā atšķirīgi!
 * topic:ExhaustionMethod
 * questionType:QTY_Prove
 * domain:Comb
-* _hasSolutionConcept: PositiveIntegers, FiniteSet, CartesianProduct, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_FiniteSet,TRM_CartesianProduct,TRM_ExhaustiveCheck
+* solutionConcept:2:TRM_PositiveIntegers,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -842,7 +846,7 @@ kvadrāts. Pierādi, ka $BDFH$ arī ir kvadrāts!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Polygon, QuadrilateralFamilies, TriangleCongruence, TriangleAngleSum
+* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_TriangleCongruence,TRM_TriangleAngleSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, ParallelogramProperties
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -919,7 +923,7 @@ pieejami tikai:
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: DivisionWithRemainder, LinearEquation, CaseAnalysis, Invariant
+* solutionConcept:1:TRM_DivisionWithRemainder,TRM_LinearEquation,TRM_CaseAnalysis,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -988,7 +992,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, FiniteSet, RationalNumbers, OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_FiniteSet,TRM_RationalNumbers,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -1025,11 +1029,11 @@ iespējams izdarīt, ja
 
 <small>
 
-* concepts:primes,sum
+* statementConcept:TRM_PrimeNumbers,TRM_SumConcept
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: PositiveIntegers, PrimeNumbers, SetPartition, ParityInvariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_SetPartition,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, NumberConstruction, SumOfArithmeticOrTriangularNumbers
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -1071,7 +1075,7 @@ vienlaicīgi gan $AB$, gan $CD$ viduspunkts!
 
 * questionType:
 * domain: Geom,Alg
-* _hasSolutionConcept: PointLineSegmentRay, QuadraticFunction, CoordinatePlane, ParallelogramProperties, ProofByContradiction
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_QuadraticFunction,TRM_CoordinatePlane,TRM_ParallelogramProperties,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, ParallelogramProperties, SlopesOnCoordinatePlane
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, ConflatingPropertyAndCriterion, FromSpecialToGeneral
@@ -1143,11 +1147,11 @@ $d(n)$.
 
 <small>
 
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * questionType:A: QTY_ConstructExample
 * questionType:B: QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisorsSet, EvenOddParity, PrimeNumbers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisorsSet,TRM_EvenOddParity,TRM_PrimeNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberOfDivisors, NumberConstruction, BoundingArgument, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: ExampleInsteadOfProof, PrimeOnePointConfusion
@@ -1191,7 +1195,7 @@ Piemēram, skaitlis $19$ ierakstīts ceturtajā rindā, trešajā kolonnā.
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
 * domain:Comb
-* _hasSolutionConcept: LatticeGrid, NumberSequence, Invariant, OrderedPair
+* solutionConcept:1:TRM_LatticeGrid,TRM_NumberSequence,TRM_Invariant,TRM_OrderedPair
 * _readingDifficulty: high
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -1252,7 +1256,7 @@ nevar, izpildot tikai atļautos gājienus?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, Coloring, Invariant
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1417,7 +1421,7 @@ sekojošu naturālu skaitļu summu? Saskaitāmo secība nav svarīga.
 * topic:ExhaustionMethod
 * questionType:QTY_FindValue
 * domain:NT
-* concepts:sum,consecutive-numbers
+* statementConcept:TRM_SumConcept,TRM_ConsecutiveIntegers
 * _questionType: QTY_FindValue
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1525,7 +1529,7 @@ dotajām virknēm!
 
 <small>
 
-* concepts:arithmetic-progression,sequence
+* statementConcept:TRM_ArithmeticProgression,TRM_NumberSequence
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_Prove
 * domain:NT
@@ -1683,7 +1687,7 @@ tas, kurš izdara otro gājienu?
 
 <small>
 
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideWinner
@@ -1885,7 +1889,7 @@ skaits.)
 
 <small>
 
-* concepts:arithmetic-progression,divisors
+* statementConcept:TRM_ArithmeticProgression,TRM_DivisorsSet
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll

@@ -12,7 +12,7 @@ vienu veidu, kā to var izdarīt.
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: PeriodicSequence, FiniteSequenceArrangement, VariableExpression, ArithmeticMean
+* solutionConcept:1:TRM_PeriodicSequence,TRM_FiniteSequenceArrangement,TRM_VariableExpression,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -68,7 +68,7 @@ taciņas var krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, EvenOddParity
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -112,7 +112,7 @@ ja tās var uzlikt vienu uz otras tā, ka abas figūras sakrīt
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Rotation
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -143,7 +143,7 @@ summu tā, lai katru divu šo skaitļu summa dalītos ar trešo skaitli!
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, NumberPartitions, PositiveIntegers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -182,7 +182,7 @@ sarkanās un zilās monētas, ja sākumā ir dota viena sarkana monēta?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: Invariant, EvenOddParity, StateSpaceProcess
+* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -221,7 +221,7 @@ būtu patiesa!
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: ContinuedFractions, PositiveIntegers, RationalNumbers
+* solutionConcept:1:TRM_ContinuedFractions,TRM_PositiveIntegers,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, FunctionalSubstitutionForRecurringExpression
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues
@@ -263,7 +263,7 @@ krustoties. Vai iespējams, ka no mājiņām iziet attiecīgi:
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: HandshakeLemma, GraphConcept, VertexDegree, EvenOddParity
+* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -306,7 +306,7 @@ otras tā, ka abas figūras pilnīgi sakrīt (figūras var pagriezt un apmest ot
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: DissectionIntoCongruent, Rotation, AxialSymmetry, LatticeGrid
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_Rotation,TRM_AxialSymmetry,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -338,7 +338,7 @@ ar atlikušo skaitli?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, PrimeNumbers, NumberPartitions, PositiveIntegers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityDirection, ConfusingDivisorAndMultiple
@@ -386,7 +386,7 @@ Vai, vairākkārt izpildot šādus gājienus, no skaitļa $17$ var iegūt:
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: Invariant, DivisibilityRules, DigitRepresentation, DivisibilityRelation
+* solutionConcept:1:TRM_Invariant,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: low
 * _hasReasoningMethod: InvariantMethod, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -437,7 +437,7 @@ būtu ierakstīti rūtiņās ar kopīgu malu?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: PositiveIntegers, LatticeGrid, GraphConcept, WalkPathCycle, HamiltonianPath
+* solutionConcept:1:TRM_PositiveIntegers,TRM_LatticeGrid,TRM_GraphConcept,TRM_WalkPathCycle,TRM_HamiltonianPath
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -470,7 +470,7 @@ $5$ citām lampiņām?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, EvenOddParity, SetPartition
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_EvenOddParity,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -515,7 +515,7 @@ un $AD=3$. Pierādīt, ka $CD>2$.
 * questionType:QTY_Prove
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* _hasSolutionConcept: TriangleInequality, Triangle, Angle, Polygon
+* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_Angle,TRM_Polygon
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, AuxiliaryLines
 * _newReasoningMethodLabel: LongerSideOppositeLargerAngle
@@ -553,7 +553,7 @@ ir tikpat ciparu, cik skaitlim $n^{3}$?
 
 * questionType:QTY_FindValue
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, PositiveIntegers, PerfectSquares, PerfectCubes, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_PerfectSquares,TRM_PerfectCubes,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -605,7 +605,7 @@ ja sākumā kastē atrodas:
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: EvenOddParity, Invariant, StateSpaceProcess
+* solutionConcept:1:TRM_EvenOddParity,TRM_Invariant,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption, ConfusingExistenceVsUniversalityQuantifier
@@ -653,7 +653,7 @@ Pietiek parādīt vienu veidu, kā to var izdarīt.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PeriodicSequence, LinearEquation, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PeriodicSequence,TRM_LinearEquation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, PrimePropertiesAndUniqueness, AlgebraicManipulationForInteger, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -713,7 +713,7 @@ nedraudzējas. Vai var gadīties, ka **(A)** $m=11$, **(B)** $m=10$?
 * questionType:B: QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: GraphConcept, VertexDegree, HandshakeLemma, BipartiteGraph, ProofByContradiction
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_HandshakeLemma,TRM_BipartiteGraph,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -767,7 +767,7 @@ ka $AM = AK = AC$. Zināms, ka $AK \perp MC$. Aprēḳināt trijstūra $ABC$ le�
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum, TriangleSpecialLines, ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum, AuxiliaryLines
 * _hasReasoningMistake: ConflatingPropertyAndCriterion, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -816,7 +816,7 @@ pagriezt un apmest otrādi).
 * questionType:QTY_ConstructExample
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Rotation, AxialSymmetry
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation,TRM_AxialSymmetry
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: 
@@ -850,7 +850,8 @@ Cik bieži Mārtiņš satiek Sandri?
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: DirectProportion, VariableExpression, LCM
+* solutionConcept:1:TRM_DirectProportion,TRM_VariableExpression
+* solutionConcept:2:TRM_DirectProportion,TRM_LCM
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, CountTheSameQuantityInTwoWays
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -919,7 +920,7 @@ $x$; $x+2$; $x+4$; $x+6$; $x+8$ vienlaicīgi var būt pirmskaitḷi?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, DivisibilityRules, LastDigit, OptimumProofStructure
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_DivisibilityRules,TRM_LastDigit,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: CompleteEnumeration, ParityArgument, LastDigitAnalysis, DivisibilityRules
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -972,7 +973,7 @@ katram rūķim ir tieši $9$ draugi?
 * questionType:QTY_Decide
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: HandshakeLemma, GraphConcept, VertexDegree, EvenOddParity, ProofByContradiction
+* solutionConcept:1:TRM_HandshakeLemma,TRM_GraphConcept,TRM_VertexDegree,TRM_EvenOddParity,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -1006,7 +1007,8 @@ Zināms, ka $CD \| BX$. Aprēķināt $AD$ garumu, ja $BX=3, BC=7$ un $CD=6$.
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* _hasSolutionConcept: ParallelogramProperties, TriangleSimilarity, ParallelPerpendicular, PointLineSegmentRay
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_ParallelPerpendicular,TRM_PointLineSegmentRay
+* solutionConcept:2:TRM_TriangleSimilarity,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties, AuxiliaryLines, SimilarTriangles, ParallelLinesAngleProperties
 * _hasReasoningMistake: MisuseOfMidpointOrParallel, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -1052,7 +1054,8 @@ $$\left(x^{4}+1\right)\left(y^{4}+1\right)=4 x^{2} y^{2}$$
 * questionType:QTY_FindAll
 * domain:Alg
 * method:MTH_PolynomialTransformations
-* _hasSolutionConcept: IrrationalAndReals, OrderedPair, VariableExpression, SquareOfSumIdentity, NecessarySufficient
+* solutionConcept:1:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_NecessarySufficient
+* solutionConcept:2:TRM_IrrationalAndReals,TRM_OrderedPair,TRM_VariableExpression,TRM_SquareOfSumIdentity,TRM_NecessarySufficient
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities, UseTrivialInequalitiesAndAddThem
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -1124,7 +1127,7 @@ negaisa?
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* _hasSolutionConcept: ArithmeticMean, PositiveIntegers, LinearEquation, OptimumProofStructure
+* solutionConcept:1:TRM_ArithmeticMean,TRM_PositiveIntegers,TRM_LinearEquation,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete

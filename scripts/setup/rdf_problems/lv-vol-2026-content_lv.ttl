@@ -1891,7 +1891,7 @@ eliozo:SOLN.LV.VOL.2026.12.3.SUB1 a eliozo:Solution ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
 
-![](LV.VOL.2026.12.3.png)
+![](LV.VOL.2026.12.3A.png)
 
 Tā kā $AE \\parallel BD$, tad $ABDE$ ir vienādsānu trapece, tāpēc $AB = DE$. 
 Ievērosim, ka $\\angle BAX = \\angle BDC = \\angle EDY = \\alpha$ un 
@@ -1921,7 +1921,7 @@ $$\\angle BCD = 180^\\circ - \\angle DBC - \\angle CDB = 180^\\circ - \\beta - \
 
 kā leņķi, kas balstās uz vienu un to pašu loku. Secinām, ka $\\angle BTD + \\angle ZYD = 180^\\circ$, kas nozīmē, ka ap četrstūri $ZTYD$ var apvilkt riņķa līniju. Esam ieguvuši, ka četrstūri $OYTZ$ un $ZTYD$ ir ievilkti. Tādā gadījumā punkti $O$ un $D$ pieder trijstūrim $ZTY$ apvilktai riņķa līnijai, tāpēc visi pieci punkti $Z,T,Y,O,D$ atrodas uz vienas riņķa līnijas. Secinām, ka ap četrstūri $OYDT$ var apvilkt riņķa līniju, kas atrisina uzdevumu."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p><img alt="" src="LV.VOL.2026.12.3.png" /></p>
+<p><img alt="" src="LV.VOL.2026.12.3A.png" /></p>
 <p>Tā kā $AE \\parallel BD$, tad $ABDE$ ir vienādsānu trapece, tāpēc $AB = DE$. 
 Ievērosim, ka $\\angle BAX = \\angle BDC = \\angle EDY = \\alpha$ un 
 $\\angle ABX = \\angle DBC = \\angle DEY = \\beta$, kur mēs izmantojām to, 

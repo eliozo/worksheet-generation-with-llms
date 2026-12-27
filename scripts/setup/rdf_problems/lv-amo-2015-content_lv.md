@@ -6,7 +6,7 @@ Izsaki skaitli $1$ kā piecu atšķirīgu daļu summu, kuru saucēji ir vienādi
 
 * questionType:QTY_ConstructExample
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, NumberPartitions
+* solutionConcept:1:TRM_RationalNumbers,TRM_NumberPartitions
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: 
@@ -38,7 +38,7 @@ redzamo figūru un $28$ figūrām, kādas redzamas 2.att.? Figūras drīkst pagr
 
 * questionType:QTY_Decide
 * domain:Geom
-* _hasSolutionConcept: Tiling, ChessboardColoring, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, SkippingCaseAnalysis
@@ -76,7 +76,7 @@ bet **(A)** laukums ir pirmskaitlis; **(B)** perimetrs ir pirmskaitlis?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Geom,NT
-* _hasSolutionConcept: PositiveIntegers, PrimeNumbers, EvenOddParity, DivisibilityRelation, ExistenceVsUniversal
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_DivisibilityRelation,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim
@@ -114,7 +114,7 @@ Atrodi visus tādus skaitļus un pamato, ka citu nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DigitSum, DigitRepresentation, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitSum,TRM_DigitRepresentation,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, CompleteEnumeration, PositionalNotation
 * _hasReasoningMistake: WrongDigitSumRange, ExampleInsteadOfProof
@@ -166,7 +166,7 @@ atsvariem atrast abas viltotās monētas?
 
 * questionType:QTY_ConstructProcedure
 * domain:Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, FiniteSet
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -233,7 +233,7 @@ bet pārējās - veseli skaitļi?
 * questionType:A: QTY_Prove
 * questionType:B: QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, WholeIntegers, VariableExpression, CaseAnalysis
+* solutionConcept:1:TRM_RationalNumbers,TRM_WholeIntegers,TRM_VariableExpression,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -272,7 +272,7 @@ taisnstūriem, kuru izmēri ir $1 \times 2$ rūtiņas?
 * questionType:QTY_Decide
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, ChessboardColoring, ParityInvariant, ProofByContradiction
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -313,7 +313,7 @@ gadīties, ka visi seši trijstūros ierakstītie skaitļi ir vienādi?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: MagicConfiguration, DivisibilityRelation, DigitSum, ExistenceVsUniversal
+* solutionConcept:1:TRM_MagicConfiguration,TRM_DivisibilityRelation,TRM_DigitSum,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, FixedInvariantNumeric, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -357,7 +357,7 @@ nullēm! (Skaitļa kvadrāts ir skaitļa reizinājums pašam ar sevi).
 
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: PerfectSquares, PrimeFactorization, DivisibilityRelation, DigitRepresentation
+* solutionConcept:1:TRM_PerfectSquares,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_DigitRepresentation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -405,7 +405,7 @@ katram no pārējiem bērniem - samazinājās?
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: Invariant, FiniteSequenceArrangement, ExistenceVsUniversal
+* solutionConcept:1:TRM_Invariant,TRM_FiniteSequenceArrangement,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -446,7 +446,7 @@ vienādas cepures maksā vairāk nekā $11$ eiro. Cik maksā viena cepure?
 * domain:Alg
 * subdomain:DOM_Inequalities
 * topic:RationalOperations
-* _hasSolutionConcept: RationalNumbers, LinearInequality
+* solutionConcept:1:TRM_RationalNumbers,TRM_LinearInequality
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -486,7 +486,7 @@ apgrieztas spoguļattēlā.
 * subdomain:DOM_GridCut
 * method:MTH_FixedInvariant
 * topic:ColoringProblems
-* _hasSolutionConcept: Tiling, ChessboardColoring, ParityInvariant, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -532,9 +532,9 @@ divi cipari ir $11$ un kurš dalās ar $11$?
 * questionType:B: QTY_Decide
 * domain:NT
 * subdomain:DOM_NumeralSystems
-* concepts:sum
+* statementConcept:TRM_DigitSum
 * method:MTH_ContradictionForExistence
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, DivisibilityRules, DigitSum, DigitRepresentation, ProofByContradiction
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, ProofByContradiction, PositionalNotation, CoprimeFactorsDivisibility, ParityArgument, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, NonCoprimeFactorDivisibility, ExampleInsteadOfProof
@@ -593,14 +593,14 @@ Atrodi visus gadījumus un pamato, ka citu nav!
 
 <small>
 
-* concepts:isosceles-triangle
+* statementConcept:TRM_SpecialTriangles
 * questionType:QTY_FindAll
 * domain:Geom
 * subdomain:DOM_Triangles
 * method:MTH_ExhaustiveAlgorithms
 * topic:TriangleAngles
 * topic:TriangleInequality
-* _hasSolutionConcept: Triangle, TriangleCongruence, TriangleAngleSum, TriangleInequality, CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_TriangleAngleSum,TRM_TriangleInequality,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum, TriangleInequality, SymmetryStrategy
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -672,7 +672,7 @@ atsvariem, kur katrā kausā drīkst ielikt tieši divas bumbiņas, iespējams
 * subdomain:DOM_CombinatorialAlgorithms
 * method:MTH_ExhaustiveAlgorithms
 * topic:ProblemsWithHiddenInformation
-* _hasSolutionConcept: ExhaustiveCheck, FiniteSet, DecisionTree
+* solutionConcept:1:TRM_ExhaustiveCheck,TRM_FiniteSet,TRM_DecisionTree
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -727,8 +727,8 @@ racionāls skaitlis!
 * questionType:QTY_Decide
 * domain:Alg
 * subdomain:DOM_NumberRepresentation
-* concepts:rational-numbers
-* _hasSolutionConcept: RationalNumbers, IrrationalAndReals, SquareOfSumIdentity, PositiveAndNegative
+* statementConcept:TRM_RationalNumbers
+* solutionConcept:1:TRM_RationalNumbers,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity,TRM_PositiveAndNegative
 * _readingDifficulty: low
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, MissedSolutionsWhenSquareRootOfSquare
@@ -771,7 +771,7 @@ apgrieztas spoguļattēlā.
 * subdomain:DOM_GridCut
 * method:MTH_FixedInvariant
 * topic:ColoringProblems
-* _hasSolutionConcept: Tiling, ChessboardColoring, EvenOddParity, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_EvenOddParity,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -812,8 +812,8 @@ naturāla skaitļa kvadrāta un pirmskaitļa summu.
 * questionType:QTY_ConstructExample
 * domain:NT
 * subdomain:DOM_SpecialNumbers
-* concepts:primes,sum,square-Alg
-* _hasSolutionConcept: PositiveIntegers, PrimeNumbers, PerfectSquares, DiffOfSquaresFactoring, ProofByContradiction
+* statementConcept:TRM_PrimeNumbers,TRM_SumConcept,TRM_PerfectSquares
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeNumbers,TRM_PerfectSquares,TRM_DiffOfSquaresFactoring,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: FactoringAlgebraicExpressions, PrimePropertiesAndUniqueness, ProofByContradiction, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, UnstatedNumberSetAssumption
@@ -861,7 +861,7 @@ paralēlskaldņa tilpums?
 * method:MTH_ExtremeElements
 * topic:FindingExtremesWithFunctionProperties
 * topic:ArithmeticOperations
-* _hasSolutionConcept: PositiveIntegers, BasicSolids, Counterexample, ExistenceVsUniversal
+* solutionConcept:1:TRM_PositiveIntegers,TRM_BasicSolids,TRM_Counterexample,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -908,7 +908,8 @@ $ABC$ ir vienādmalu!
 * subdomain:DOM_Triangles
 * topic:TriangleCongruence
 * topic:TrianglesIsosceles
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, TriangleCongruence, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
+* solutionConcept:2:TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence,TRM_TriangleAngleSum
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AreaCounting, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, ConflatingPropertyAndCriterion
@@ -969,7 +970,7 @@ reizinājums ir vismazākais!
 * domain:Alg
 * subdomain:DOM_Extremes
 * topic:FindingExtremesWithFunctionProperties
-* _hasSolutionConcept: WholeIntegers, QuadraticFunction, OptimumProofStructure
+* solutionConcept:1:TRM_WholeIntegers,TRM_QuadraticFunction,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: ExpressOneUnknownThroughAnother, UseFunctionGraphForRootsAndComparisons, IntroduceVariablesAndFormEquation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap, UncheckedConsistencyOfFoundValues
@@ -1011,7 +1012,7 @@ ar izmēriem $1 \times 1 \times 3$ ?
 * subdomain:DOM_GridOther
 * method:MTH_FixedInvariant
 * topic:ColoringProblems
-* _hasSolutionConcept: Tiling, Coloring, Invariant
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant, ProofByContradiction
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -1047,7 +1048,7 @@ Pierādi, ka $x^{5}-5x^{3}+4x$ dalās ar $120$, ja $x$ ir vesels skaitlis!
 * domain:NT
 * subdomain:DOM_Divisibility
 * topic:EquationFactorization
-* _hasSolutionConcept: WholeIntegers, DivisibilityRelation, PrimeNumbers
+* solutionConcept:1:TRM_WholeIntegers,TRM_DivisibilityRelation,TRM_PrimeNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityByConsecutive, FactoringAlgebraicExpressions
 * _hasReasoningMistake: NonCoprimeFactorDivisibility, UnstatedNumberSetAssumption, ExampleInsteadOfProof
@@ -1093,7 +1094,7 @@ $G$. Nosaki $\sphericalangle CGD$ lielumu, ja $\sphericalangle CAD=\alpha$!
 * topic:TrianglesIsosceles
 * topic:IsoscelesTrapezoid
 * topic:TriangleInternalAngles
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, Angle, CircleAndDisk, InscribedCentralAngle
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_Angle,TRM_CircleAndDisk,TRM_InscribedCentralAngle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, TriangleAngleSum, CyclicQuadrilateral, IsoscelesTriangleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -1135,7 +1136,7 @@ skaitlis $1$ ir vidējais ($n$-tais), ja **(A)** $n=5$; **(B)** $n=1008$.
 * domain:Comb
 * subdomain:DOM_CombinatorialCounterexamples
 * topic:SequenceGaps
-* _hasSolutionConcept: FiniteSequenceArrangement, PositiveIntegers, Invariant
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_PositiveIntegers,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim, IncompleteCaseAnalysisInCombinatorialBranching
@@ -1285,7 +1286,7 @@ viencipara skaitļa ciparu reizinājumu sauc tā vienīgo ciparu.)
 * topic:InequalityProvingStronger
 * questionType:QTY_FindAll
 * domain:NT
-* concepts:product
+* statementConcept:TRM_DigitProduct
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1409,7 +1410,7 @@ tādu, kas dalās ar $3$, bet nedalās ar $5$.
 
 <small>
 
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1492,7 +1493,7 @@ bezgalīgi daudz tādu $n$, ka $M(n)$ dalās ar $n$.
 
 <small>
 
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1829,7 +1830,7 @@ ar $b$.
 
 <small>
 
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll

@@ -13,7 +13,7 @@ tā, lai katru divu blakus uzrakstītu skaitļu starpība būtu vismaz $10$?
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, WalkPathCycle, PositiveIntegers, ExistenceVsUniversal
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_WalkPathCycle,TRM_PositiveIntegers,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -52,7 +52,7 @@ var sadalīt grupās tā, lai katras grupas skaitļu summa dalītos ar $3$?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, SetPartition, PositiveIntegers
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_SetPartition,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, SumOfArithmeticOrTriangularNumbers, ProofByContradiction
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -88,7 +88,7 @@ sastāv šī figūra, ir tikpat lielas kā tās, kurās sadalīta kuba virsma.)
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, BasicSolids, LatticeGrid, Rotation
+* solutionConcept:1:TRM_Tiling,TRM_BasicSolids,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -123,7 +123,7 @@ viens kopīgs punkts ar kādu jau iekrāsoto taisnstūri?
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Tiling, LatticeGrid, FiniteSet, Counterexample, ExhaustiveCheck
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_FiniteSet,TRM_Counterexample,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, RelyingOnDiagramAppearance, UpperBoundWithoutExample
@@ -161,7 +161,7 @@ iegūt virkni $\mathbf{aaaaabbbbb}$?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Invariant, Monovariant, FiniteSequenceArrangement, OptimumProofStructure
+* solutionConcept:1:TRM_Invariant,TRM_Monovariant,TRM_FiniteSequenceArrangement,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, FixedInvariantNumeric
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -205,7 +205,7 @@ vai Jānim?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, EquationSystem, LinearEquation
+* solutionConcept:1:TRM_VariableExpression,TRM_EquationSystem,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -237,7 +237,7 @@ spoguļattēli, uzskata par vienādiem.)
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: OptimumProofStructure, Tiling, ExhaustiveCheck, AxialSymmetry, FiniteSet
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_Tiling,TRM_ExhaustiveCheck,TRM_AxialSymmetry,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -271,7 +271,7 @@ reizinājumu, iegūst tā ciparu summu. Kuri divciparu naturāli skaitļi ir lab
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, DigitSum, DigitProduct, LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DigitProduct,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger
 * _hasReasoningMistake: 
@@ -302,7 +302,7 @@ tabulā ierakstīto skaitļu summa?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, PositiveIntegers, EvenOddParity, LatticeGrid
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_PositiveIntegers,TRM_EvenOddParity,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, FixedInvariantNumeric, DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -342,7 +342,7 @@ ir tāds cilvēks, kurš pazīst visus pārējos ap galdu sēdošos.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, BinaryRelation, ExistenceVsUniversal
+* solutionConcept:1:TRM_GraphConcept,TRM_BinaryRelation,TRM_ExistenceVsUniversal
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -373,13 +373,13 @@ lai katru divu atlikušo summa būtu salikts skaitlis?
 
 <small>
 
-* concepts:composite-numbers
+* statementConcept:TRM_CompositeNumbers
 * topic:BipartiteGraphs
 * topic:PrimesDistribution
 * topic:InvariantParity
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, OptimumProofStructure, FiniteSet
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_OptimumProofStructure,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -419,7 +419,7 @@ $y=f(x)$ un $y=g(x)$ abas ir lineāras funkcijas.
 * questionType:A:
 * questionType:B:
 * domain: Alg
-* _hasSolutionConcept: LinearFunction, FunctionConcept, Counterexample, VariableExpression
+* solutionConcept:1:TRM_LinearFunction,TRM_FunctionConcept,TRM_Counterexample,TRM_VariableExpression
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap
@@ -454,7 +454,7 @@ Cik garš ir nogrieznis $BD$?
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: TriangleInequality, Triangle, CaseAnalysis, PointLineSegmentRay
+* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_CaseAnalysis,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -493,7 +493,7 @@ vienāds ar abu pārējo reizinājumu?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: PigeonholePrinciple, LinearInequality, PositiveIntegers, LatticeGrid
+* solutionConcept:1:TRM_PigeonholePrinciple,TRM_LinearInequality,TRM_PositiveIntegers,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, MisusingPigeonholeWithWrongCounts, IncompleteCaseAnalysisInCombinatorialBranching
@@ -526,7 +526,7 @@ jāizgriež taisnstūrus ar izmēriem $1 \times 9$ rūtiņas. Kādu lielāko dau
 * questionType:
 * domain: Comb,Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, Coloring, Invariant, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_Coloring,TRM_Invariant,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -566,7 +566,8 @@ skaitļu reizinājums vienāds ar otras grupas visu skaitļu reizinājumu?
 * seeAlso:LV.NOL.2003.8.3
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PrimeFactorization, DivisibilityRelation, EvenOddParity, OptimumProofStructure
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_EvenOddParity,TRM_OptimumProofStructure
+* solutionConcept:2:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimePropertiesAndUniqueness, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, WrongDivisibilityDirection
@@ -618,7 +619,7 @@ decimālais pieraksts sākas ar ciparu $1$?
 * questionType:QTY_FindValue
 * domain:NT
 * seeAlso:LV.NOL.2005.8.1
-* _hasSolutionConcept: DigitRepresentation, NumberSequence, FiniteSet, PigeonholePrinciple
+* solutionConcept:1:TRM_DigitRepresentation,TRM_NumberSequence,TRM_FiniteSet,TRM_PigeonholePrinciple
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument
 * _newReasoningMethodLabel: GroupingByDigitLength
@@ -667,7 +668,7 @@ ka piecstūris var arī nebūt izliekts.)
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Polygon, PointLineSegmentRay, CountingSumRule, OptimumProofStructure
+* solutionConcept:1:TRM_Polygon,TRM_PointLineSegmentRay,TRM_CountingSumRule,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, SkippingCaseAnalysis, RelyingOnDiagramAppearance
@@ -709,7 +710,7 @@ nekā vienā veidā, tad jāuzrāda tos visus.)
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: OptimumProofStructure, FiniteSequenceArrangement, VariableExpression, PositiveIntegers
+* solutionConcept:1:TRM_OptimumProofStructure,TRM_FiniteSequenceArrangement,TRM_VariableExpression,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -752,7 +753,7 @@ mērķi? (Atbilde **varbūt** ir atkarīga no $a$ un $b$ vērtībām.)
 
 * questionType:
 * domain: Comb,Geom
-* _hasSolutionConcept: TriangleInequality, Triangle, GamePosition, WinningLosingPositions, CaseAnalysis
+* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_GamePosition,TRM_WinningLosingPositions,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: TriangleInequality, CaseAnalysis
 * _hasReasoningMistake: SkippingCaseAnalysis, ProofByExampleForUniversalClaim, ConcludingFromZeroOrEdgeCase
@@ -792,7 +793,7 @@ $$a^{2}+a b+b^{2} \geq 9(a+b-3)$$
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: VariableExpression, IrrationalAndReals, SquareOfSumIdentity
+* solutionConcept:1:TRM_VariableExpression,TRM_IrrationalAndReals,TRM_SquareOfSumIdentity
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CompleteTheSquareForNonNegativity, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, WrongDirectionOfInequalityChain, CircularReasoningOrAssumingTheConclusion
@@ -824,7 +825,7 @@ var vienlaicīgi būt pirmskaitļi?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, EvenOddParity, LastDigit, CaseAnalysis
+* solutionConcept:1:TRM_PrimeNumbers,TRM_EvenOddParity,TRM_LastDigit,TRM_CaseAnalysis
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, CompleteEnumeration, ParityArgument
 * _hasReasoningMistake: PrimeOnePointConfusion, IncompleteResidueCases, MissingBoundOrExample
@@ -856,7 +857,7 @@ līnijai $W_{2}$ un kas nesakrīt ar $AB$, ir paralēlas savā starpā.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: CircleAndDisk, ChordTangentSecant, TriangleCongruence, Angle, ParallelPerpendicular
+* solutionConcept:1:TRM_CircleAndDisk,TRM_ChordTangentSecant,TRM_TriangleCongruence,TRM_Angle,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, CongruentTriangles, TriangleAngleSum
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
@@ -893,7 +894,7 @@ uzrakstīti $2004$ skaitļi, kas visi vienādi ar $1$?
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: StateSpaceProcess, Invariant, WholeIntegers
+* solutionConcept:1:TRM_StateSpaceProcess,TRM_Invariant,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveAlgorithm, EquivalentTransformationsOfEquationsAndInequalities
 * _newReasoningMethodLabel: ConstructiveAlgorithm
@@ -930,7 +931,7 @@ draudzētos. Kāds ir mazākais iespējamais cilvēku skaits šajā kolektīvā?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, VertexDegree, OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ExtremalElementArgument
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -996,7 +997,7 @@ blakus uzrakstītu palindromu starpība, ja zināms, ka tā ir pirmskaitlis?
 
 <small>
 
-* concepts:palindrome
+* statementConcept:TRM_PalindromeNumbers
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll

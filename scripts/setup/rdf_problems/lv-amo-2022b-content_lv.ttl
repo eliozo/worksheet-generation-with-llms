@@ -7,8 +7,6 @@ eliozo:LV.AMO.2022B.10.1 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-last-digit,
-        eliozo:TRM-power ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -26,6 +24,8 @@ eliozo:LV.AMO.2022B.10.1 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_LastDigit,
+        eliozo:TRM_PowerConcept ;
     eliozo:subdomain eliozo:DOM_Congruences ;
     eliozo:suffix "LV.AMO.2022B.10" ;
     eliozo:suggestedGrade 10 .
@@ -36,10 +36,6 @@ eliozo:LV.AMO.2022B.10.2 a eliozo:Problem ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-disjoint-sets,
-        eliozo:TRM-natural-numbers,
-        eliozo:TRM-primes,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -65,6 +61,10 @@ grupas skaitļu summa ir pirmskaitlis, ja <strong>(A)</strong> $n = 8$,
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_PrimeNumbers,
+        eliozo:TRM_SetPartition,
+        eliozo:TRM_SumConcept ;
     eliozo:subdomain eliozo:DOM_NumberRepresentation ;
     eliozo:suffix "LV.AMO.2022B.10" ;
     eliozo:suggestedGrade 10 ;
@@ -76,11 +76,6 @@ eliozo:LV.AMO.2022B.10.3 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-area,
-        eliozo:TRM-circle,
-        eliozo:TRM-legs-in-right-triangle,
-        eliozo:TRM-right-triangle,
-        eliozo:TRM-tangent ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -103,6 +98,10 @@ abām katetēm. Aprēķināt trijstūra $ACB$ laukumu, ja $OB = 5$.</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_AreaConcept,
+        eliozo:TRM_ChordTangentSecant,
+        eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_SpecialTriangles ;
     eliozo:suffix "LV.AMO.2022B.10" ;
     eliozo:suggestedGrade 10 .
 
@@ -112,9 +111,6 @@ eliozo:LV.AMO.2022B.10.4 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-equation,
-        eliozo:TRM-real-numbers,
-        eliozo:TRM-root ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -138,6 +134,9 @@ nav reālu sakņu!"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_EquationConcept,
+        eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_PolynomialAndRoots ;
     eliozo:subdomain eliozo:DOM_Equations ;
     eliozo:suffix "LV.AMO.2022B.10" ;
     eliozo:suggestedGrade 10 .
@@ -148,9 +147,6 @@ eliozo:LV.AMO.2022B.10.5 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-edge,
-        eliozo:TRM-graph,
-        eliozo:TRM-vertex ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -191,9 +187,6 @@ eliozo:LV.AMO.2022B.11.1 a eliozo:Problem ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-cube-Alg,
-        eliozo:TRM-integer-numbers,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -211,6 +204,9 @@ eliozo:LV.AMO.2022B.11.1 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PerfectCubes,
+        eliozo:TRM_SumConcept,
+        eliozo:TRM_WholeIntegers ;
     eliozo:subdomain eliozo:DOM_Congruences ;
     eliozo:suffix "LV.AMO.2022B.11" ;
     eliozo:suggestedGrade 11 .
@@ -221,10 +217,6 @@ eliozo:LV.AMO.2022B.11.2 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-equation,
-        eliozo:TRM-square-Alg,
-        eliozo:TRM-sum,
-        eliozo:TRM-value ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -243,6 +235,9 @@ eliozo:LV.AMO.2022B.11.2 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PowerConcept,
+        eliozo:TRM_QuadraticEquation,
+        eliozo:TRM_SumConcept ;
     eliozo:subdomain eliozo:DOM_Equations ;
     eliozo:suffix "LV.AMO.2022B.11" ;
     eliozo:suggestedGrade 11 .
@@ -253,10 +248,6 @@ eliozo:LV.AMO.2022B.11.3 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-angle,
-        eliozo:TRM-inscribed-circle,
-        eliozo:TRM-tangent,
-        eliozo:TRM-triangle ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -278,6 +269,10 @@ garumu, ja trijstūra leņķa $B$ lielums ir $120^{\\circ}$.</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_Angle,
+        eliozo:TRM_ChordTangentSecant,
+        eliozo:TRM_IncircleCircumcircle,
+        eliozo:TRM_Triangle ;
     eliozo:subdomain eliozo:DOM_CirclesAndRelatedAngles ;
     eliozo:suffix "LV.AMO.2022B.11" ;
     eliozo:suggestedGrade 11 .
@@ -288,9 +283,6 @@ eliozo:LV.AMO.2022B.11.4 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-inequality,
-        eliozo:TRM-natural-numbers,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -317,6 +309,9 @@ $x$, $y$, $z$ izpildītos nevienādība</p>
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_InequalityRelation,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_SumConcept ;
     eliozo:suffix "LV.AMO.2022B.11" ;
     eliozo:suggestedGrade 11 .
 
@@ -326,10 +321,6 @@ eliozo:LV.AMO.2022B.11.5 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-grid,
-        eliozo:TRM-path,
-        eliozo:TRM-rectangle,
-        eliozo:TRM-square-side ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -369,6 +360,9 @@ Muzeja vadītājs vēlas izveidot apmeklētāju maršrutu, kuram izpildās šād
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Rectangle,
+        eliozo:TRM_WalkPathCycle ;
     eliozo:subdomain eliozo:DOM_Graphs ;
     eliozo:suffix "LV.AMO.2022B.11" ;
     eliozo:suggestedGrade 11 .
@@ -379,9 +373,6 @@ eliozo:LV.AMO.2022B.12.1 a eliozo:Problem ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-cube-Alg,
-        eliozo:TRM-integer-numbers,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -399,6 +390,9 @@ eliozo:LV.AMO.2022B.12.1 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PerfectCubes,
+        eliozo:TRM_SumConcept,
+        eliozo:TRM_WholeIntegers ;
     eliozo:subdomain eliozo:DOM_Congruences ;
     eliozo:suffix "LV.AMO.2022B.12" ;
     eliozo:suggestedGrade 12 .
@@ -409,9 +403,6 @@ eliozo:LV.AMO.2022B.12.2 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-cube-Alg,
-        eliozo:TRM-equation,
-        eliozo:TRM-real-numbers ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -429,6 +420,9 @@ eliozo:LV.AMO.2022B.12.2 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_PowerConcept,
+        eliozo:TRM_QuadraticEquation ;
     eliozo:subdomain eliozo:DOM_Equations ;
     eliozo:suffix "LV.AMO.2022B.12" ;
     eliozo:suggestedGrade 12 .
@@ -439,10 +433,6 @@ eliozo:LV.AMO.2022B.12.3 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-altitude,
-        eliozo:TRM-area,
-        eliozo:TRM-median,
-        eliozo:TRM-triangle ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -464,6 +454,9 @@ augstuma no virsotnes $B$ garums ir $\\sqrt{3}$. Kāds var būt šī trijstūra 
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_AreaConcept,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleSpecialLines ;
     eliozo:subdomain eliozo:DOM_Triangles ;
     eliozo:suffix "LV.AMO.2022B.12" ;
     eliozo:suggestedGrade 12 .
@@ -474,10 +467,6 @@ eliozo:LV.AMO.2022B.12.4 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-cosine,
-        eliozo:TRM-equation,
-        eliozo:TRM-real-numbers,
-        eliozo:TRM-sine ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -498,6 +487,9 @@ eliozo:LV.AMO.2022B.12.4 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_EquationConcept,
+        eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_TrigonometricFunctions ;
     eliozo:subdomain eliozo:DOM_Equations ;
     eliozo:suffix "LV.AMO.2022B.12" ;
     eliozo:suggestedGrade 12 .
@@ -508,12 +500,6 @@ eliozo:LV.AMO.2022B.12.5 a eliozo:Problem ;
     eliozo:_questionType "QTY_DecideWinner" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-column,
-        eliozo:TRM-game,
-        eliozo:TRM-product,
-        eliozo:TRM-row,
-        eliozo:TRM-table,
-        eliozo:TRM-winning-strategy ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -550,6 +536,10 @@ punktu. Kuram spēlētājam ir uzvaroša stratēģija, ja <strong>(A)</strong> $
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_DecideWinner" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_GamePosition,
+        eliozo:TRM_ProductConcept,
+        eliozo:TRM_StrategyConcept,
+        eliozo:TRM_TableConcept ;
     eliozo:subdomain eliozo:DOM_CombinatorialGames ;
     eliozo:suffix "LV.AMO.2022B.12" ;
     eliozo:suggestedGrade 12 .
@@ -562,17 +552,11 @@ eliozo:LV.AMO.2022B.5.1 a eliozo:Problem ;
         "DivisibilityRules" ;
     eliozo:_hasReasoningMistake "MissingBoundOrExample",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRelation",
-        "DivisibilityRules" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-digit,
-        eliozo:TRM-divisibility ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -591,6 +575,8 @@ cipari $0$ un $2$ un kurš dalās ar $15$?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DivisibilityRelation ;
     eliozo:subdomain eliozo:DOM_NumeralSystems ;
     eliozo:suffix "LV.AMO.2022B.5" ;
     eliozo:suggestedGrade 5 ;
@@ -601,19 +587,11 @@ cipari $0$ un $2$ un kurš dalās ar $15$?</p>"""@lv ;
 eliozo:LV.AMO.2022B.5.2 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "FiniteSet",
-        "LatticeGrid",
-        "Polygon" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-area,
-        eliozo:TRM-grid,
-        eliozo:TRM-hexagon,
-        eliozo:TRM-perimeter,
-        eliozo:TRM-square-side ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -634,6 +612,10 @@ rūtiņu malu, kas pilnībā atrodas uz robežas, skaits.</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_ConstructExample" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_AreaConcept,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_PerimeterConcept,
+        eliozo:TRM_Polygon ;
     eliozo:subdomain eliozo:DOM_Polygons ;
     eliozo:suffix "LV.AMO.2022B.5" ;
     eliozo:suggestedGrade 5 ;
@@ -648,16 +630,11 @@ eliozo:LV.AMO.2022B.5.3 a eliozo:Problem ;
         "CoprimeFactorsDivisibility" ;
     eliozo:_hasReasoningMistake "ConfusingDivisorAndMultiple",
         "WrongDivisibilityDirection" ;
-    eliozo:_hasSolutionConcept "DivisibilityRelation",
-        "LCM",
-        "RationalNumbers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-at-least,
-        eliozo:TRM-fractions ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -680,6 +657,8 @@ septītdaļa – pensionāri. Cik biļetes tika pārdotas?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_FractionOfQuantity,
+        eliozo:TRM_InequalityRelation ;
     eliozo:subdomain eliozo:DOM_Divisibility ;
     eliozo:suffix "LV.AMO.2022B.5" ;
     eliozo:suggestedGrade 5 ;
@@ -692,16 +671,11 @@ eliozo:LV.AMO.2022B.5.4 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ExpressOneUnknownThroughAnother" ;
     eliozo:_hasReasoningMistake "IncorrectTranslationOfWordProblem",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "EquationSystem",
-        "PositiveIntegers",
-        "VariableExpression" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-equality,
-        eliozo:TRM-pentagon ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -724,6 +698,7 @@ līdzsvarā? Atbildi pamatot!<br />
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_EquationConcept ;
     eliozo:subdomain eliozo:DOM_EquationSystems ;
     eliozo:suffix "LV.AMO.2022B.5" ;
     eliozo:suggestedGrade 5 ;
@@ -735,15 +710,11 @@ eliozo:LV.AMO.2022B.5.5 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ContradictionForImpossibility" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "ConsistencyCheck",
-        "SelfReferentialStatements" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "high" ;
-    eliozo:concepts eliozo:TRM-true-statement ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -776,6 +747,7 @@ bet abas pārējās krāsas nepatīk. Zināms, ka tieši viens no apgalvojumiem 
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_StatementTruth ;
     eliozo:subdomain eliozo:DOM_Logic ;
     eliozo:suffix "LV.AMO.2022B.5" ;
     eliozo:suggestedGrade 5 ;
@@ -787,17 +759,11 @@ eliozo:LV.AMO.2022B.6.1 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "CoprimeFactorsDivisibility",
         "InclusionExclusionCounting" ;
     eliozo:_hasReasoningMistake "ConfusingDivisorAndMultiple" ;
-    eliozo:_hasSolutionConcept "DivisibilityRelation",
-        "InclusionExclusion",
-        "MultiplesSet",
-        "PositiveIntegers" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-divisibility,
-        eliozo:TRM-natural-numbers ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -822,6 +788,8 @@ Cik ir tādu skaitļu, kas ir apvilkti ar vismaz divām dažādām krāsām?</p>
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:subdomain eliozo:DOM_Divisibility ;
     eliozo:suffix "LV.AMO.2022B.6" ;
     eliozo:suggestedGrade 6 ;
@@ -834,18 +802,11 @@ eliozo:LV.AMO.2022B.6.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AuxiliaryLines" ;
     eliozo:_hasReasoningMistake "FromSpecialToGeneral",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "DissectionIntoCongruent",
-        "LatticeGrid",
-        "Rotation",
-        "Tiling" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-grid,
-        eliozo:TRM-rotation,
-        eliozo:TRM-shape ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -868,6 +829,9 @@ Figūras var būt arī pagrieztas.<br />
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_ConstructExample" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Polyomino,
+        eliozo:TRM_Rotation ;
     eliozo:subdomain eliozo:DOM_CuttingCoversColoring,
         eliozo:DOM_GridCut ;
     eliozo:suffix "LV.AMO.2022B.6" ;
@@ -884,18 +848,11 @@ eliozo:LV.AMO.2022B.6.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CarelessModularComputation",
         "ExampleInsteadOfProof",
         "IncompleteResidueCases" ;
-    eliozo:_hasSolutionConcept "LastDigit",
-        "NumberSequence",
-        "PeriodicSequence",
-        "PositiveIntegers" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-last-digit,
-        eliozo:TRM-natural-numbers,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -920,6 +877,9 @@ Vai var gadīties, ka Māris ieguva summu, kuras pēdējais cipars ir
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_LastDigit,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_SumConcept ;
     eliozo:subdomain eliozo:DOM_Congruences ;
     eliozo:suffix "LV.AMO.2022B.6" ;
     eliozo:suggestedGrade 6 ;
@@ -933,15 +893,11 @@ eliozo:LV.AMO.2022B.6.4 a eliozo:Problem ;
         "ExpressOneUnknownThroughAnother" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap",
         "IncorrectTranslationOfWordProblem" ;
-    eliozo:_hasSolutionConcept "EquationSystem",
-        "FiniteSet",
-        "LinearEquation" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-equality ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -964,6 +920,7 @@ līdzsvarā? Atbildi pamatot!<br />
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_EquationConcept ;
     eliozo:subdomain eliozo:DOM_EquationSystems ;
     eliozo:suffix "LV.AMO.2022B.6" ;
     eliozo:suggestedGrade 6 ;
@@ -975,17 +932,11 @@ eliozo:LV.AMO.2022B.6.5 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "DoubleCountingSameQuantityTwoWays" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "TruthTellersAndLiars",
-        "TruthValueAssignment",
-        "WholeIntegers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-falsehood,
-        eliozo:TRM-mapping,
-        eliozo:TRM-truth ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1020,6 +971,8 @@ sestdiena – $56$, svētdiena – $57$. Cik ciema iedzīvotāji visu laiku melo
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_FunctionConcept,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:subdomain eliozo:DOM_Logic ;
     eliozo:suffix "LV.AMO.2022B.6" ;
     eliozo:suggestedGrade 6 ;
@@ -1034,18 +987,11 @@ eliozo:LV.AMO.2022B.7.1 a eliozo:Problem ;
         "DivisibilityRules" ;
     eliozo:_hasReasoningMistake "WrongDigitSumRange",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRules" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-digit,
-        eliozo:TRM-divisibility,
-        eliozo:TRM-variable ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1068,6 +1014,9 @@ Cik dažādos veidos to var izdarīt?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_Cryptarithm,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DivisibilityRelation ;
     eliozo:subdomain eliozo:DOM_NumeralSystems ;
     eliozo:suffix "LV.AMO.2022B.7" ;
     eliozo:suggestedGrade 7 ;
@@ -1080,16 +1029,11 @@ eliozo:LV.AMO.2022B.7.2 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "NumericalEstimation" ;
     eliozo:_hasReasoningMistake "ConcreteToGeneralLeap",
         "UncheckedConsistencyOfFoundValues" ;
-    eliozo:_hasSolutionConcept "ExistenceVsUniversal",
-        "NumberPartitions",
-        "PositiveIntegers" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-product,
-        eliozo:TRM-sum ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1111,6 +1055,8 @@ eliozo:LV.AMO.2022B.7.2 a eliozo:Problem ;
     eliozo:questionType "QTY_Decide",
         "QTY_DecideExistence" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_ProductConcept,
+        eliozo:TRM_SumConcept ;
     eliozo:subdomain eliozo:DOM_Equations ;
     eliozo:suffix "LV.AMO.2022B.7" ;
     eliozo:suggestedGrade 7 ;
@@ -1122,16 +1068,11 @@ eliozo:LV.AMO.2022B.7.3 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "AuxiliaryLines" ;
     eliozo:_hasReasoningMistake "ProofByExampleForUniversalClaim",
         "RelyingOnDiagramAppearance" ;
-    eliozo:_hasSolutionConcept "FiniteSet",
-        "PointLineSegmentRay" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ConstructExample" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-line,
-        eliozo:TRM-plane,
-        eliozo:TRM-point ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1150,6 +1091,7 @@ lai uz katras no taisnēm būtu atzīmēti tieši trīs punkti!</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_ConstructExample" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PointLineSegmentRay ;
     eliozo:subdomain eliozo:DOM_ObjectSystemsGeometry ;
     eliozo:suffix "LV.AMO.2022B.7" ;
     eliozo:suggestedGrade 7 ;
@@ -1161,19 +1103,11 @@ eliozo:LV.AMO.2022B.7.4 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "GameInvariantsInNT",
         "InvariantMethod" ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof" ;
-    eliozo:_hasSolutionConcept "GamePosition",
-        "Invariant",
-        "SymmetryStrategy",
-        "WinningLosingPositions" ;
     eliozo:_mistakesFit "low" ;
     eliozo:_questionType "QTY_DecideWinner" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-game,
-        eliozo:TRM-remove,
-        eliozo:TRM-set,
-        eliozo:TRM-to-win ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1205,6 +1139,8 @@ ja sākumā kaudzē ir <strong>(A)</strong> $6$ konfektes;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_ConstructProcedure" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_GamePosition,
+        eliozo:TRM_WinningLosingPositions ;
     eliozo:subdomain eliozo:DOM_Divisibility,
         eliozo:FixedInvariant ;
     eliozo:suffix "LV.AMO.2022B.7" ;
@@ -1217,18 +1153,11 @@ eliozo:LV.AMO.2022B.7.5 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "DoubleCountingSameQuantityTwoWays" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "FiniteSet",
-        "LinearEquation",
-        "TruthTellersAndLiars",
-        "TruthValueAssignment" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-falsehood,
-        eliozo:TRM-mapping,
-        eliozo:TRM-truth ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1265,6 +1194,8 @@ Cik ciema iedzīvotāju visu laiku melo?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_FunctionConcept,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:subdomain eliozo:DOM_Logic ;
     eliozo:suffix "LV.AMO.2022B.7" ;
     eliozo:suggestedGrade 7 ;
@@ -1279,18 +1210,11 @@ eliozo:LV.AMO.2022B.8.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "NonCoprimeFactorDivisibility",
         "WrongDigitSumRange",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRules",
-        "ExhaustiveCheck" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-digit,
-        eliozo:TRM-divisibility,
-        eliozo:TRM-variable ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1313,6 +1237,9 @@ Cik dažādos veidos to var izdarīt?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_Cryptarithm,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DivisibilityRelation ;
     eliozo:subdomain eliozo:DOM_NumeralSystems ;
     eliozo:suffix "LV.AMO.2022B.8" ;
     eliozo:suggestedGrade 8 ;
@@ -1327,16 +1254,11 @@ eliozo:LV.AMO.2022B.8.2 a eliozo:Problem ;
         "DiophantineEquations",
         "ParityArgument" ;
     eliozo:_hasReasoningMistake "UnstatedNumberSetAssumption" ;
-    eliozo:_hasSolutionConcept "EvenOddParity",
-        "ExhaustiveCheck",
-        "LinearEquation" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-add,
-        eliozo:TRM-subtract ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1364,6 +1286,7 @@ ja kopā viņš ieguva $13$ punktus?</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_ArithmeticOperations ;
     eliozo:subdomain eliozo:DOM_IntegerEquations ;
     eliozo:suffix "LV.AMO.2022B.8" ;
     eliozo:suggestedGrade 8 ;
@@ -1378,15 +1301,11 @@ eliozo:LV.AMO.2022B.8.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "RelyingOnDiagramAppearance",
         "UnstatedDirectionAssumption",
         "WrongAngleDecomposition" ;
-    eliozo:_hasSolutionConcept "Triangle",
-        "TriangleAngleSum",
-        "TriangleCongruence" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-triangle ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1405,6 +1324,7 @@ ka $AD = BD$ un $AB = DC = AC$. Aprēķināt trijstūra $ABC$ leņķus!</p>"""@l
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_Triangle ;
     eliozo:subdomain eliozo:DOM_AnglesParallelsSimilarity ;
     eliozo:suffix "LV.AMO.2022B.8" ;
     eliozo:suggestedGrade 8 ;
@@ -1419,16 +1339,11 @@ eliozo:LV.AMO.2022B.8.4 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
         "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "FiniteSequenceArrangement",
-        "Invariant",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-distance,
-        eliozo:TRM-integer-numbers ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1454,6 +1369,8 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?</p>
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_DifferenceConcept,
+        eliozo:TRM_WholeIntegers ;
     eliozo:subdomain eliozo:DOM_Graphs ;
     eliozo:suffix "LV.AMO.2022B.8" ;
     eliozo:suggestedGrade 8 ;
@@ -1465,17 +1382,11 @@ eliozo:LV.AMO.2022B.8.5 a eliozo:Problem ;
     eliozo:_hasReasoningMethod "ExhaustiveEnumerationOfCases" ;
     eliozo:_hasReasoningMistake "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "ConsistencyCheck",
-        "SelfReferentialStatements",
-        "TruthTellersAndLiars" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-falsehood,
-        eliozo:TRM-truth ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1508,6 +1419,7 @@ Cik draugu saka taisnību?"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_TruthTellersAndLiars ;
     eliozo:subdomain eliozo:DOM_Logic ;
     eliozo:suffix "LV.AMO.2022B.8" ;
     eliozo:suggestedGrade 8 ;
@@ -1522,18 +1434,11 @@ eliozo:LV.AMO.2022B.9.1 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ExampleInsteadOfProof",
         "WrongDigitSumRange",
         "WrongDivisibilityRule" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DigitSum",
-        "DivisibilityRules",
-        "PalindromeNumbers" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "low" ;
-    eliozo:concepts eliozo:TRM-digit,
-        eliozo:TRM-divisibility,
-        eliozo:TRM-variable ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1554,6 +1459,9 @@ var atbilst arī vienādi cipari.)</p>"""@lv ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_FindValue" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_Cryptarithm,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DivisibilityRelation ;
     eliozo:subdomain eliozo:DOM_NumeralSystems ;
     eliozo:suffix "LV.AMO.2022B.9" ;
     eliozo:suggestedGrade 9 ;
@@ -1569,16 +1477,11 @@ eliozo:LV.AMO.2022B.9.2 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "CircularReasoningOrAssumingTheConclusion",
         "ConcreteToGeneralLeap",
         "WrongDirectionOfInequalityChain" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "Counterexample",
-        "RationalNumbers",
-        "VariableExpression" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-inequality ;
     eliozo:country "LV" ;
     eliozo:domain "Alg" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1598,6 +1501,7 @@ eliozo:LV.AMO.2022B.9.2 a eliozo:Problem ;
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_InequalityRelation ;
     eliozo:subdomain eliozo:DOM_Inequalities ;
     eliozo:suffix "LV.AMO.2022B.9" ;
     eliozo:suggestedGrade 9 ;
@@ -1612,19 +1516,11 @@ eliozo:LV.AMO.2022B.9.3 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "RelyingOnDiagramAppearance",
         "UnstatedDirectionAssumption",
         "WrongAngleDecomposition" ;
-    eliozo:_hasSolutionConcept "Triangle",
-        "TriangleAngleSum",
-        "TriangleCongruence",
-        "TriangleSpecialLines" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-altitude,
-        eliozo:TRM-line,
-        eliozo:TRM-right-triangle,
-        eliozo:TRM-segment ;
     eliozo:country "LV" ;
     eliozo:domain "Geom" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1647,6 +1543,9 @@ Pierādīt, ka taisne $CH$ dala nogriezni $BK$ divās vienādās daļās!</p>"""
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_SpecialTriangles,
+        eliozo:TRM_TriangleSpecialLines ;
     eliozo:subdomain eliozo:DOM_AnglesParallelsSimilarity ;
     eliozo:suffix "LV.AMO.2022B.9" ;
     eliozo:suggestedGrade 9 ;
@@ -1660,16 +1559,11 @@ eliozo:LV.AMO.2022B.9.4 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
         "ConfusingNecessaryWithSufficientCondition",
         "IncompleteCaseAnalysisInCombinatorialBranching" ;
-    eliozo:_hasSolutionConcept "FiniteSequenceArrangement",
-        "Invariant",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "medium" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "medium" ;
-    eliozo:concepts eliozo:TRM-distance,
-        eliozo:TRM-integer-numbers ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1696,6 +1590,8 @@ tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$; $4$ vai $5$?</p>
     eliozo:questionType "QTY_Decide",
         "QTY_DecideExistence" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_DifferenceConcept,
+        eliozo:TRM_WholeIntegers ;
     eliozo:subdomain eliozo:DOM_Graphs ;
     eliozo:suffix "LV.AMO.2022B.9" ;
     eliozo:suggestedGrade 9 ;
@@ -1710,19 +1606,11 @@ eliozo:LV.AMO.2022B.9.5 a eliozo:Problem ;
     eliozo:_hasReasoningMistake "ConfusingExistenceVsUniversalityQuantifier",
         "ConfusingNecessaryWithSufficientCondition",
         "ImplicitParityOrModularAssumption" ;
-    eliozo:_hasSolutionConcept "ChessboardColoring",
-        "HamiltonianPath",
-        "Invariant",
-        "ProofByContradiction" ;
     eliozo:_mistakesFit "high" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
     eliozo:_readingDifficulty "high" ;
-    eliozo:concepts eliozo:TRM-grid,
-        eliozo:TRM-path,
-        eliozo:TRM-rectangle,
-        eliozo:TRM-square-side ;
     eliozo:country "LV" ;
     eliozo:domain "Comb" ;
     eliozo:event "LV.AMO.2022B" ;
@@ -1764,6 +1652,9 @@ kuram izpildās šādas īpašības:</p>
     eliozo:problem_number "None" ;
     eliozo:questionType "QTY_Decide" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Rectangle,
+        eliozo:TRM_WalkPathCycle ;
     eliozo:subdomain eliozo:DOM_Graphs ;
     eliozo:suffix "LV.AMO.2022B.9" ;
     eliozo:suggestedGrade 9 ;
@@ -2104,6 +1995,7 @@ Tā kā vienādojuma kreisās puses vērtība ir vismaz $1$, jo kvadrātu vērt�
 ir nenegatīva, tad dotajam vienādojumam nav reālu sakņu.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.10.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_GraphConcept ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.10.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2192,6 +2084,7 @@ Turpmāk šos divus deputātus sauksim par $A$ un $C$.</p>
 </ul>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.10.5.SUB2 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_GraphConcept ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.10.5.SUB2" ;
     eliozo:solutionNum 2 ;
     eliozo:solutionText """## Atrisinājums-2
@@ -2952,6 +2845,10 @@ $1011$ kolonnas, kas viņam dod ne vairāk kā $1011$ punktus.
 Tātad Kims uzvarēs.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.5.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_DivisibilityRules ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.5.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2973,6 +2870,9 @@ tā pēdējam ciparam jābūt $0$. Līdz ar to meklētajam skaitlim ir vismaz $4
 cipari un šis skaitlis ir $2220$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.5.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSet,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Polygon ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.5.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2987,6 +2887,9 @@ $20$ un arī laukums ir $20$.</p>
 <p><img alt="" src="LV.AMO.2022B.5.2A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.5.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_LCM,
+        eliozo:TRM_RationalNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.5.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3004,6 +2907,9 @@ Tā kā vismaz puse no biļetēm tika pārdotas, tad tika pārdotas
 $105 \\cdot 2=210$ biļetes.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.5.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EquationSystem,
+        eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_VariableExpression ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.5.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3033,6 +2939,9 @@ masa ir tikpat, cik desmit bultiņu masa. Tātad piecstūra masa ir
 tikpat, cik sešu bultiņu masa.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.5.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_ConsistencyCheck,
+        eliozo:TRM_StatementTruth ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.5.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3058,6 +2967,10 @@ būtu patiesi, kas nav iespējams. Tā kā Gunai patīk oranžā krāsa,
 tad secinām, ka Elīnai patīk zalā krāsa. Tātad Marutai patīk dzeltenā krāsa.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.6.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_InclusionExclusion,
+        eliozo:TRM_MultiplesSet,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.6.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3104,6 +3017,10 @@ Secinām, ka kopā ir $134+96+57-38 = 249$ skaitļi, kas dalās ar
 vismaz diviem skaitlliem, tātad tie ir apvilkti ar vismaz divu krāsu zīmuļiem.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.6.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DissectionIntoCongruent,
+        eliozo:TRM_LatticeGrid,
+        eliozo:TRM_Rotation,
+        eliozo:TRM_Tiling ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.6.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3116,6 +3033,10 @@ Skat., piemēram, 4. att.
 <p><img alt="" src="LV.AMO.2022B.6.2A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.6.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_LastDigit,
+        eliozo:TRM_NumberSequence,
+        eliozo:TRM_PeriodicSequence,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.6.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3282,6 +3203,9 @@ periodiski atkārtoties. Cipars $9$ nav tabulas otrajā kolonnā,
 tāpēc tas nevar būt summas pēdējais cipars.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.6.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EquationSystem,
+        eliozo:TRM_FiniteSet,
+        eliozo:TRM_LinearEquation ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.6.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3311,6 +3235,9 @@ aplīšiem un katru bultiņu ar diviem aplīšiem, iegūstam, ka
 Tātad četrstūra masa ir tikpat, cik piecu aplīšu masa.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.6.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_StatementTruth,
+        eliozo:TRM_TruthTellersAndLiars,
+        eliozo:TRM_WholeIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.6.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3346,6 +3273,10 @@ $378-273=105$ atbildes "jā". Tātad par meļiem mums
 jāpārvērš $105:5=21$ ciema iedzīvotājs.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.7.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRules ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.7.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3394,6 +3325,9 @@ $A=5$ un $B=5$;
 $A=8$ un $B=5$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.7.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ExistenceVsUniversal,
+        eliozo:TRM_NumberPartitions,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.7.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3413,6 +3347,8 @@ $1 \\cdot 1 \\cdot 2 \\cdot 2 \\cdot 2=8$</p>
 <p><em>Piezīme.</em> <strong>(A)</strong> gadījumā der arī $1, 1, 1, 3, 3$ vai $1,1,1,2,5$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.7.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSet,
+        eliozo:TRM_PointLineSegmentRay ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.7.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3426,6 +3362,10 @@ Skat., piemēram, 5. att.
 <p><img alt="" src="LV.AMO.2022B.7.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.7.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_GamePosition,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_SymmetryStrategy,
+        eliozo:TRM_WinningLosingPositions ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.7.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3455,6 +3395,10 @@ tas kļūs vienāds ar $0$, tātad Brālītis uzvarēs.</p>
 bet <strong>(B)</strong> gadījumā Brālítis uzvarēs pēc $2022: 3=674$. gājiena.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.7.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSet,
+        eliozo:TRM_LinearEquation,
+        eliozo:TRM_StatementTruth,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.7.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3488,6 +3432,10 @@ ir $392$ atbildes "jā", tad mums "liekas" ir $392-272=120$
 atbildes "jā". Tātad par meļiem mums jāpārvērš $120:5=24$ ciema iedzīvotāji.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRules,
+        eliozo:TRM_ExhaustiveCheck ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.8.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3534,6 +3482,9 @@ ierakstīt $M$ un $N$ vietā: $(N,M)=(1,2)$; $(N,M)=(4,2)$;
 $(N,M)=(7,2)$; $(N,M)=(3,6)$; $(N,M)=(6,6)$; $(N,M)=(9,6)$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_EvenOddParity,
+        eliozo:TRM_ExhaustiveCheck,
+        eliozo:TRM_LinearEquation ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.8.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3592,6 +3543,9 @@ nepareizi atrisināja $7$ uzdevumus, bet $7$ uzdevumus nerisināja.
 | $\\mathbf{11}$ | Nē |</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleAngleSum,
+        eliozo:TRM_TriangleCongruence ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.8.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3648,6 +3602,9 @@ $$\\begin{aligned}
 <p><img alt="" src="LV.AMO.2022B.8.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.8.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.8.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3681,6 +3638,10 @@ ierakstīts, par cik atškiras skaitļi.</p>
 <p><img alt="" src="LV.AMO.2022B.8.4A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.8.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_ConsistencyCheck,
+        eliozo:TRM_StatementTruth,
+        eliozo:TRM_TruthTellersAndLiars ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.8.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3704,6 +3665,10 @@ No tā izriet, ka gan Guna, gan Maruta, gan Emīls melo.
 Tātad tikai viens no draugiem saka taisnību.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DigitSum,
+        eliozo:TRM_DivisibilityRules,
+        eliozo:TRM_PalindromeNumbers ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.9.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3741,6 +3706,10 @@ tad iespējami divi gadījumi: $A+B=9$ vai $A+B=18$.</p>
 Ja $A+B=18$, tad iespējams tikai viens gadijums $A+B=9+9$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_Counterexample,
+        eliozo:TRM_RationalNumbers,
+        eliozo:TRM_VariableExpression ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.9.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3782,6 +3751,10 @@ $$0 &lt; (xy-9)(x-y)=x^{2}y - xy^{2} -9x + 9y$$</p>
 <p>Līdz ar to esam ieguvuši vajadzīgo.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleAngleSum,
+        eliozo:TRM_TriangleCongruence,
+        eliozo:TRM_TriangleSpecialLines ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.9.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3828,6 +3801,9 @@ dala nogriezni $BK$ divās vienādās daļās</p>
 <p><img alt="" src="LV.AMO.2022B.9.3A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.9.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.9.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -3878,6 +3854,10 @@ nevar uzrakstīt tā, lai katri divi blakus esoši skaitļi atšķirtos par $3$;
 par cik atšķiras skaitļi.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2022B.9.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ChessboardColoring,
+        eliozo:TRM_HamiltonianPath,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_ProofByContradiction ;
     eliozo:solutionID "SOLN.LV.AMO.2022B.9.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1

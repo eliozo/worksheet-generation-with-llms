@@ -5,9 +5,6 @@ eliozo:WW.IMOSHL.2022.A1 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-real-numbers,
-        eliozo:TRM-sequence ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -32,6 +29,9 @@ for all positive integers $n$. Show that $a_{2022}\\leq 1$.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Nigeria" ;
+    eliozo:statementConcept eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_NumberSequence,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -39,7 +39,6 @@ eliozo:WW.IMOSHL.2022.A2 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -61,6 +60,7 @@ sum of $k$ other distinct elements of the set.</p>"""@en ;
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Slovakia" ;
+    eliozo:statementConcept eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -68,8 +68,6 @@ eliozo:WW.IMOSHL.2022.A3 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-function,
-        eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -94,6 +92,8 @@ $y \\in \\mathbb{R}^+$ satisfying $$xf(y)+yf(x) \\leq 2$$</p>"""@en ;
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Netherlands" ;
+    eliozo:statementConcept eliozo:TRM_FunctionConcept,
+        eliozo:TRM_IrrationalAndReals ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -101,8 +101,6 @@ eliozo:WW.IMOSHL.2022.A4 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -127,6 +125,8 @@ Prove that there exist integers $i$ and $j$ with $1 \\leqslant i&lt;j \\leqslant
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Trinidad and Tobago" ;
+    eliozo:statementConcept eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -134,8 +134,6 @@ eliozo:WW.IMOSHL.2022.A5 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -159,6 +157,8 @@ $r^1,r^2,\\ldots,r^{\\frac{1}{2}n(n-1)}$.</p>"""@en ;
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Czech Republic" ;
+    eliozo:statementConcept eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -166,9 +166,6 @@ eliozo:WW.IMOSHL.2022.A6 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-function,
-        eliozo:TRM-rational-numbers,
-        eliozo:TRM-real-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -197,6 +194,9 @@ for every function $f\\in\\mathcal F$, there exists some $z\\in\\mathbb R$ satis
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Indonesia" ;
+    eliozo:statementConcept eliozo:TRM_FunctionConcept,
+        eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_RationalNumbers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -204,7 +204,6 @@ eliozo:WW.IMOSHL.2022.A7 a eliozo:Problem ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -230,6 +229,7 @@ and $s(P(k))$ have the same parity?</p>"""@en ;
     eliozo:questionType "ProveDisprove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Belarus" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -237,9 +237,6 @@ eliozo:WW.IMOSHL.2022.A8 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-real-numbers,
-        eliozo:TRM-sequence ;
     eliozo:country "WW" ;
     eliozo:domain "Alg" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -270,6 +267,9 @@ for all positive integers $n$.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Canada" ;
+    eliozo:statementConcept eliozo:TRM_IrrationalAndReals,
+        eliozo:TRM_NumberSequence,
+        eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -309,7 +309,6 @@ eliozo:WW.IMOSHL.2022.C2 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -348,6 +347,7 @@ at some moment during the process, the leftmost $n$ coins will all be of the sam
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "France" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -356,8 +356,6 @@ eliozo:WW.IMOSHL.2022.C3 a eliozo:Problem ;
         "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-game,
-        eliozo:TRM-square-Alg ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -399,6 +397,8 @@ no matter how the lumberjack plays.</p>"""@en ;
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Colombia" ;
+    eliozo:statementConcept eliozo:TRM_GamePosition,
+        eliozo:TRM_LatticeGrid ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -406,7 +406,6 @@ eliozo:WW.IMOSHL.2022.C4 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -437,6 +436,7 @@ each child has exactly one coin.</p>"""@en ;
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Israel" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -444,9 +444,6 @@ eliozo:WW.IMOSHL.2022.C5 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-function,
-        eliozo:TRM-integer-numbers,
-        eliozo:TRM-subset ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -475,6 +472,9 @@ Prove that the number of nice functions is at least $n^n$.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Germany" ;
+    eliozo:statementConcept eliozo:TRM_FunctionConcept,
+        eliozo:TRM_SubsetConcept,
+        eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -483,8 +483,6 @@ eliozo:WW.IMOSHL.2022.C6 a eliozo:Problem ;
         "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-sequence ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -512,6 +510,8 @@ performing a finite sequence of moves of this form.</p>"""@en ;
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Croatia" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_StateSpaceProcess ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -519,7 +519,6 @@ eliozo:WW.IMOSHL.2022.C7 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -566,6 +565,7 @@ What is the smallest possible number $s$ of tuples that she initially wrote?</p>
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Czech Republic" ;
+    eliozo:statementConcept eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -574,9 +574,6 @@ eliozo:WW.IMOSHL.2022.C8 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-function,
-        eliozo:TRM-integer-numbers,
-        eliozo:TRM-sequence ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -612,6 +609,8 @@ An uphill path is a sequence of one or more cells such that:</p>
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Serbia" ;
+    eliozo:statementConcept eliozo:TRM_FiniteSequenceArrangement,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -619,8 +618,6 @@ eliozo:WW.IMOSHL.2022.C9 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-pair ;
     eliozo:country "WW" ;
     eliozo:domain "Comb" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -651,6 +648,8 @@ such that $f(x,y)$ is odd. Find the smallest and largest possible values of $N$.
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "U.S.A." ;
+    eliozo:statementConcept eliozo:TRM_OrderedPair,
+        eliozo:TRM_WholeIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -658,9 +657,6 @@ eliozo:WW.IMOSHL.2022.G1 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-angle,
-        eliozo:TRM-line,
-        eliozo:TRM-point ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -691,6 +687,8 @@ Prove that the points $P,S,Q,R$ lie on a circle.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Slovakia" ;
+    eliozo:statementConcept eliozo:TRM_Angle,
+        eliozo:TRM_PointLineSegmentRay ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -698,12 +696,6 @@ eliozo:WW.IMOSHL.2022.G2 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-altitude,
-        eliozo:TRM-angle,
-        eliozo:TRM-circle,
-        eliozo:TRM-point,
-        eliozo:TRM-segment,
-        eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -733,6 +725,11 @@ respectively, such that $DA = DX$ and $EA = EY$.</p>
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Netherlands" ;
+    eliozo:statementConcept eliozo:TRM_Angle,
+        eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleSpecialLines ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -740,10 +737,6 @@ eliozo:WW.IMOSHL.2022.G3 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-circle,
-        eliozo:TRM-point,
-        eliozo:TRM-segments,
-        eliozo:TRM-tangent ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -774,6 +767,9 @@ and the tangent to circle $BMP$ at point $B$.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Slovakia" ;
+    eliozo:statementConcept eliozo:TRM_ChordTangentSecant,
+        eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_PointLineSegmentRay ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -781,11 +777,6 @@ eliozo:WW.IMOSHL.2022.G4 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-circle,
-        eliozo:TRM-line,
-        eliozo:TRM-point,
-        eliozo:TRM-segment,
-        eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -813,6 +804,9 @@ The circumcircles of triangles $AXY$ and $ABC$ intersect again at $Z \\ne A$.</p
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "United Kingdom" ;
+    eliozo:statementConcept eliozo:TRM_CircleAndDisk,
+        eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Triangle ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -820,8 +814,6 @@ eliozo:WW.IMOSHL.2022.G5 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-line,
-        eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -850,6 +842,8 @@ Prove that the circumcircles of $\\Delta_1$ and $\\Delta_2$ are tangent.</p>"""@
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Vietnam" ;
+    eliozo:statementConcept eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Triangle ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -857,10 +851,6 @@ eliozo:WW.IMOSHL.2022.G6 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-altitude,
-        eliozo:TRM-angle,
-        eliozo:TRM-point,
-        eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -888,6 +878,10 @@ line $PQ$ passes through a fixed point.</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Iran" ;
+    eliozo:statementConcept eliozo:TRM_Angle,
+        eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleSpecialLines ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -895,7 +889,6 @@ eliozo:WW.IMOSHL.2022.G7 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -917,6 +910,7 @@ $AA’, BB’, CC’$, prove that the circumcenter of $PQR$ lies on $OH$.</p>"""
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Denmark" ;
+    eliozo:statementConcept eliozo:TRM_Triangle ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -924,11 +918,6 @@ eliozo:WW.IMOSHL.2022.G8 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-hexagon,
-        eliozo:TRM-inscribed-circle,
-        eliozo:TRM-line,
-        eliozo:TRM-tangent,
-        eliozo:TRM-triangle ;
     eliozo:country "WW" ;
     eliozo:domain "Geom" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -955,6 +944,11 @@ $X$ and let the lines $BC$ and $B'C'$ meet at $Y$.</p>
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Australia" ;
+    eliozo:statementConcept eliozo:TRM_ChordTangentSecant,
+        eliozo:TRM_IncircleCircumcircle,
+        eliozo:TRM_PointLineSegmentRay,
+        eliozo:TRM_Polygon,
+        eliozo:TRM_Triangle ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -962,8 +956,6 @@ eliozo:WW.IMOSHL.2022.N1 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-divisors,
-        eliozo:TRM-sum ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -987,6 +979,8 @@ is allowed to be larger than $3$.)</p>"""@en ;
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Cyprus" ;
+    eliozo:statementConcept eliozo:TRM_DivisorsSet,
+        eliozo:TRM_SumConcept ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -994,7 +988,6 @@ eliozo:WW.IMOSHL.2022.N2 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1015,6 +1008,7 @@ $$n! \\mid \\prod_{ p<q \\leq n, p,q \\, \\text{primes}} (p+q).$$"""@en ;
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Nigeria" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1022,9 +1016,6 @@ eliozo:WW.IMOSHL.2022.N3 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-coprimes,
-        eliozo:TRM-divisibility,
-        eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1061,6 +1052,9 @@ for which there exists an index $k$ such that $x_k$ is divisible by $a^n$.</p>""
     eliozo:questionType "FindOptimal" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Croatia" ;
+    eliozo:statementConcept eliozo:TRM_CoprimeIntegers,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1068,7 +1062,6 @@ eliozo:WW.IMOSHL.2022.N4 a eliozo:Problem ;
     eliozo:_questionType "QTY_FindAll" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1091,6 +1084,7 @@ $p$ prime and $a^p=b!+p$.</p>"""@en ;
     eliozo:questionType "FindAll" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Belgium" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1098,7 +1092,6 @@ eliozo:WW.IMOSHL.2022.N5 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-digit ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1127,6 +1120,7 @@ precisely two distinct values among $d_1(T)$, $d_2(T)$, $\\dots$, $d_9(T)$.</p>"
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "United Kingdom" ;
+    eliozo:statementConcept eliozo:TRM_DigitRepresentation ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1134,8 +1128,6 @@ eliozo:WW.IMOSHL.2022.N6 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveExistence" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-primes ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1174,6 +1166,8 @@ $q(63)=3$, $p(2022)=3$, $q(2022)=1$.)</p>"""@en ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Costa Rica" ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_PrimeNumbers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1181,8 +1175,6 @@ eliozo:WW.IMOSHL.2022.N7 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-integer-numbers,
-        eliozo:TRM-primes ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1206,6 +1198,8 @@ of any two neighbors is of the form $x^2+x+k$ for some positive integer $x$.</p>
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "U.S.A." ;
+    eliozo:statementConcept eliozo:TRM_PositiveIntegers,
+        eliozo:TRM_PrimeNumbers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -1213,8 +1207,6 @@ eliozo:WW.IMOSHL.2022.N8 a eliozo:Problem ;
     eliozo:_questionType "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-5.5" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-divisibility,
-        eliozo:TRM-integer-numbers ;
     eliozo:country "WW" ;
     eliozo:domain "NT" ;
     eliozo:event "WW.IMOSHL.2022" ;
@@ -1233,6 +1225,8 @@ eliozo:WW.IMOSHL.2022.N8 a eliozo:Problem ;
     eliozo:questionType "Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
     eliozo:source "Belgium" ;
+    eliozo:statementConcept eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:suffix "WW.IMOSHL.2022" ;
     eliozo:suggestedGrade 12 .
 
@@ -2698,7 +2692,7 @@ Now, to show that $f(n)&gt;c_{1} \\lambda^{n}$ for some $c_{1}$, we note that
 
 $$f(n)&gt;g\\left(k+1,\\left\\lfloor\\frac{k+1}{3}\\right\\rfloor\\right) \\geqslant 3^{\\lfloor(k+1) / 3\\rfloor}&gt;3^{n / 6}-1$$
 
-To show that $f(n)<c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
+To show that $f(n)&lt;c_{2} \\lambda^{n}$ for some $c_{2}$, it actually suffices 
 to show that there is a positive real number $c_{3}$ such that for all positive integers $x$,
 
 $$\\sum_{d=1}^{x} g(x, d) \\leqslant c_{3} 3^{x / 3}$$
@@ -2760,7 +2754,7 @@ from which the second claim follows.
 ### Common remarks
 
 The best possible value of $c_{1}$ is constrained by $n=1$: 
-in this case, $f(1)=2$, which means that $c_{1}>2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
+in this case, $f(1)=2$, which means that $c_{1}&gt;2 \\cdot 3^{-1 / 6} \\approx 1.66537$.
 
 With a careful analysis one can show that the best possible value of $c_{2}$ is 
 $\\frac{236567}{4930} 3^{1 / 3} \\approx$ 69.20662$.</p>"""@en .
@@ -6872,7 +6866,7 @@ multiple of $m$, smaller than $m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|5 a^{2}-3 b^{2}\\right|$, then 
   $\\left|\\left(\\frac{5 a-3 b}{2}\\right)^{2}-15\\left(\\frac{a-b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
 - If $2 \\mid m_{1}$ and $m_{1}=\\left|a^{2}-15 b^{2}\\right|$, then 
-  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}<m_{1}$.
+  $\\left|5\\left(\\frac{a-3 b}{2}\\right)^{2}-3\\left(\\frac{a-5 b}{2}\\right)^{2}\\right|=\\frac{m_{1}}{2}&lt;m_{1}$.
 
 (The last two expressions can be obtained from 
 $(\\sqrt{5} a+\\sqrt{3} b)(\\sqrt{5}-\\sqrt{3})=(5 a-3 b)+\\sqrt{15}(b-a)$ and $(a+\\sqrt{15} b)(\\sqrt{5}-\\sqrt{3})=\\sqrt{5}(a-3 b)+\\sqrt{3}(5 b-a)$.)
@@ -6900,7 +6894,7 @@ We found a contradiction in all cases, that completes the solution.
 
 **Comment 1.** Part I is a standard application of Thue's lemma:
 
-**Lemma (Thue):** Suppose that $m>1$ and $c$ are integers, and $X, Y$ are 
+**Lemma (Thue):** Suppose that $m&gt;1$ and $c$ are integers, and $X, Y$ are 
 positive integers such that $X \\leqslant m&lt;X Y$. Then there exist some 
 integers $x, y$ with $|x|&lt;X$ and $0&lt;y<Y$, such that $x \\equiv c y(\\bmod m)$.
 
@@ -6908,7 +6902,7 @@ It is a well-known corollary that if $c, d$ are coprime to $m$, the congruence
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that $x, y$ are coprime 
 to $m$, and $X, Y$ are positive integers such that $X Y>m$, then 
 $c x^{2} \\equiv d y^{2}(\\bmod m)$ has a solution such that at least one of 
-$x, y$ is nonzero, $|x|&lt;X$ and $|y|<Y$.
+$x, y$ is nonzero, $|x|&lt;X$ and $|y|&lt;Y$.
 
 In the solution we applied this corollary with $c=5, d=3, X=Y=\\lfloor\\sqrt{m}\\rfloor+1$.
 
@@ -6919,7 +6913,7 @@ In other words, if $m \\equiv 13$ or $37(\\bmod 60)$, then 15 is not a
 quadratic residue modulo $m$. Using the tools of quadratic reciprocity, 
 the solution can be significantly shortened.
 
-Suppose that $a$ and $b$ are coprime. For every prime divisor $p>5$ of 
+Suppose that $a$ and $b$ are coprime. For every prime divisor $p&gt;5$ of 
 $5 a^{2}-3 b^{2}$ or $a^{2}-15 b^{2}$, we have
 
 $$\\begin{equation*}

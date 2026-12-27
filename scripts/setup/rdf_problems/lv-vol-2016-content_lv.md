@@ -526,7 +526,7 @@ pakāpe!
 * domain:NT
 * topic:FactorizationAndProperties
 * topic:LinearSystemsTransforms
-* concepts:full-power
+* statementConcept:TRM_PerfectPowers
 * _subdomain: DOM_PrimeFactors
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1

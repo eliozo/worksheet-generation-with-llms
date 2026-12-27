@@ -9,7 +9,7 @@ visi pieci ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $2$.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, LastDigit, ExhaustiveCheck
+* solutionConcept:1:TRM_DigitRepresentation,TRM_LastDigit,TRM_ExhaustiveCheck
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -42,7 +42,7 @@ Kāds mazākais skaits punktu jānodzēš, lai nekādi trīs no atlikušajiem pu
 * questionType:QTY_FindOptimal
 * domain:Geom
 * method:MTH_PigeonholePrincipleBasic
-* _hasSolutionConcept: PointLineSegmentRay, LatticeGrid, FiniteSet, OptimumProofStructure
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_LatticeGrid,TRM_FiniteSet,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -84,7 +84,7 @@ sakrīt (figūras var pagriezt un apmest otrādi).
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Rotation
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -118,7 +118,7 @@ $4 \cdot 1+23=27$). Kāds ir pēdējais uzrakstītais skaitlis?
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: PeriodicSequence, DigitProduct, NumberSequence, DivisionWithRemainder
+* solutionConcept:1:TRM_PeriodicSequence,TRM_DigitProduct,TRM_NumberSequence,TRM_DivisionWithRemainder
 * _readingDifficulty: low
 * _hasReasoningMethod: PeriodicSequence
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -159,7 +159,7 @@ Vai iespējams, ka pēc atkārtotas automāta izmantošanas viṇai palika:
 * questionType:B:
 * domain:Comb
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: Invariant, EvenOddParity, StateSpaceProcess
+* solutionConcept:1:TRM_Invariant,TRM_EvenOddParity,TRM_StateSpaceProcess
 * _readingDifficulty: medium
 * _hasReasoningMethod: FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -204,7 +204,7 @@ visi seši ierakstītie cipari būtu dažādi un neviens no tiem nebūtu $3$.
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, ExhaustiveCheck, CountingProductRule
+* solutionConcept:1:TRM_DigitRepresentation,TRM_ExhaustiveCheck,TRM_CountingProductRule
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -236,7 +236,7 @@ ja jābūt izgrieztām arī tieši divām 6.att. figūrām?
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* _hasSolutionConcept: Tiling, ChessboardColoring, Invariant, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_ChessboardColoring,TRM_Invariant,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringInvariant
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -285,7 +285,7 @@ ka abas figūras sakrīt (figūras var pagriezt un apmest otrādi).
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: DissectionIntoCongruent, LatticeGrid, Rotation
+* solutionConcept:1:TRM_DissectionIntoCongruent,TRM_LatticeGrid,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -318,7 +318,7 @@ Kāds ir pēdējais uzrakstītais skaitlis?
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: PeriodicSequence, DigitProduct, NumberSequence, DivisionWithRemainder
+* solutionConcept:1:TRM_PeriodicSequence,TRM_DigitProduct,TRM_NumberSequence,TRM_DivisionWithRemainder
 * _readingDifficulty: low
 * _hasReasoningMethod: PeriodicSequence, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -361,7 +361,7 @@ ko sauc par posmiem. Lauztu līniju, kuras galapunkti sakrīt, sauc par slēgtu 
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_FixedInvariant
-* _hasSolutionConcept: Polygon, EvenOddParity, SetPartition, ExistenceVsUniversal
+* solutionConcept:1:TRM_Polygon,TRM_EvenOddParity,TRM_SetPartition,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityInvariant
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, ConcludingFromZeroOrEdgeCase
@@ -401,7 +401,7 @@ katru ciparu tieši vienu reizi! (Iekavas lietot nedrīkst un jāievēro darbīb
 
 * questionType:QTY_ConstructExample
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, MissingBoundOrExample
@@ -431,7 +431,7 @@ Kāda lielākā ciparu summa var būt desmitciparu skaitlim, kas dalās ar $18$?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* _hasSolutionConcept: DivisibilityRules, DigitSum, DigitRepresentation, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CoprimeFactorsDivisibility, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, WrongDigitSumRange, WrongDivisibilityRule
@@ -469,7 +469,7 @@ Kāds var būt nogriežņa $AC$ garums, ja zināms, ka tas ir naturāls skaitlis
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: TriangleInequality, Triangle, PositiveIntegers, PointLineSegmentRay
+* solutionConcept:1:TRM_TriangleInequality,TRM_Triangle,TRM_PositiveIntegers,TRM_PointLineSegmentRay
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleInequality
 * _hasReasoningMistake: ConcludingFromZeroOrEdgeCase, SkippingCaseAnalysis, UnstatedDirectionAssumption
@@ -519,7 +519,7 @@ salikt taisnstūri, kurā 16. att. figūras nesaskaras ne ar malu, ne ar stūri!
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Tiling, Rotation, QuadrilateralFamilies
+* solutionConcept:1:TRM_Tiling,TRM_Rotation,TRM_QuadrilateralFamilies
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -556,7 +556,7 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 * topic:LinearOptimization
 * method:MTH_ExtremeElements
 * method:MTH_PigeonholePrincipleBasic
-* _hasSolutionConcept: PigeonholePrinciple, ProofByContradiction, CountingProductRule
+* solutionConcept:2:TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility, PigeonholePrincipleBasic
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -597,7 +597,7 @@ Vai iespējams, sareizinot sešus dažādus pirmskaiț̣us, iegūt sešciparu sk
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DigitRepresentation, DivisibilityRelation, PrimeFactorization
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_PrimeFactorization
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction, PrimeFactorization
 * _hasReasoningMistake: PrimeOnePointConfusion, WrongDivisibilityRule
@@ -628,7 +628,7 @@ $D$ un $E$ tā, lai $AE=AD$ un $\sphericalangle BAD=30^{\circ}$. Aprēk̄ināt l
 
 * questionType:QTY_ConstructExample
 * domain:Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, UnstatedDirectionAssumption
@@ -677,7 +677,7 @@ kolonnā vai diagonālē, bet arī, piemēram, punkti $A, B, C$ (skat. 20. att.)
 * questionType:QTY_FindOptimal
 * domain:Comb
 * method:MTH_PigeonholePrincipleBasic
-* _hasSolutionConcept: LatticeGrid, PointLineSegmentRay, FiniteSet, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay,TRM_FiniteSet,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -715,7 +715,7 @@ Pierādīt, ka pēc gardēžu apmeklējuma vismaz viena torte vēl palika nenopi
 * domain:Comb
 * method:MTH_ExtremeElements
 * method:MTH_PigeonholePrincipleBasic
-* _hasSolutionConcept: PigeonholePrinciple, ProofByContradiction, CountingProductRule
+* solutionConcept:2:TRM_PigeonholePrinciple,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: PigeonholePrincipleBasic, ContradictionForImpossibility, ExtremalElementArgument
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, MisusingPigeonholeWithWrongCounts
@@ -765,7 +765,7 @@ viens skaitlis un katrā rindā un katrā kolonnā skaitli pieaugtu bultiņas no
 * questionType:B:
 * domain:Comb
 * method:MTH_ContradictionForExistence
-* _hasSolutionConcept: TotalOrder, DirectedGraph, ProofByContradiction, PositiveIntegers
+* solutionConcept:1:TRM_TotalOrder,TRM_DirectedGraph,TRM_ProofByContradiction,TRM_PositiveIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: ContradictionForImpossibility, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -805,7 +805,7 @@ un malu $K L$ un $M N$ vidusperpendikulu krustpunkts $X$ atrodas uz malas $K N$.
 
 * questionType:QTY_Prove
 * domain:Geom
-* _hasSolutionConcept: TriangleCongruence, Triangle, Angle, PointLineSegmentRay
+* solutionConcept:1:TRM_TriangleCongruence,TRM_Triangle,TRM_Angle,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, PerpendicularBisector, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, WrongTriangleSimilarityOrCongruence, RelyingOnDiagramAppearance
@@ -846,7 +846,8 @@ Pierādīt, ka $\sqrt{17-12 \sqrt{2}}+\sqrt{3-2 \sqrt{2}}+\sqrt{3+2 \sqrt{2}}=3$
 * questionType:QTY_Prove
 * domain:Alg
 * method:MTH_PolynomialTransformations
-* _hasSolutionConcept: SquareOfSumIdentity, PositiveAndNegative, IrrationalAndReals
+* solutionConcept:1:TRM_SquareOfSumIdentity,TRM_PositiveAndNegative,TRM_IrrationalAndReals
+* solutionConcept:2:TRM_SquareOfSumIdentity,TRM_PositiveAndNegative,TRM_IrrationalAndReals
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, UseStandardIdentities, CaseAnalysisBySignOrInterval, NumericalEstimation
 * _hasReasoningMistake: MissedSolutionsWhenSquareRootOfSquare, ExtraneousRootsAfterSquaring, CircularReasoningOrAssumingTheConclusion
@@ -912,7 +913,7 @@ Uz kvadrāta $ABCD$ diagonāles $BD$ atlikts punkts $E$. Pierādīt, ka $ED \cdo
 * questionType:QTY_Prove
 * domain:Geom
 * method:MTH_AugmentationWithNewElements
-* _hasSolutionConcept: QuadrilateralFamilies, PythagoreanTheorem, ParallelPerpendicular, AxialSymmetry
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_PythagoreanTheorem,TRM_ParallelPerpendicular,TRM_AxialSymmetry
 * _readingDifficulty: low
 * _hasReasoningMethod: PythagoreanTheorem, ParallelogramProperties
 * _hasReasoningMistake: UnstatedDirectionAssumption, SkippingCaseAnalysis, RelyingOnDiagramAppearance
@@ -961,7 +962,7 @@ Vai var gadīties, ka tagad visi kaķi atrodas tieši: **(A)** $8$ rūtiņās; *
 * questionType:A: QTY_Decide
 * questionType:B:
 * domain:Comb
-* _hasSolutionConcept: LatticeGrid, Coloring, Invariant, GraphConcept
+* solutionConcept:1:TRM_LatticeGrid,TRM_Coloring,TRM_Invariant,TRM_GraphConcept
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1007,7 +1008,7 @@ Pierādīt, ka $9$ reizes lielāka skaitļa ciparu summa ir $9$.
 
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: DigitRepresentation, DigitSum, PositiveIntegers
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: AlgebraicManipulationForInteger, TelescopingAndIdentity, PositionalNotation
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof

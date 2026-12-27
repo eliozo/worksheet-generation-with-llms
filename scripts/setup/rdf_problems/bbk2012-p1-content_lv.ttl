@@ -683,8 +683,6 @@ un kuri dalās ar $3$?</p>"""@lv ;
         eliozo:SequencePeriodicity .
 
 eliozo:BBK2012.P1.126 a eliozo:Problem ;
-    eliozo:concepts eliozo:TRM-gcd,
-        eliozo:TRM-mutual-primes ;
     eliozo:domain "NT" ;
     eliozo:olympiadType "Book" ;
     eliozo:problemBook "BBK2012" ;
@@ -702,6 +700,8 @@ Pietiek uzrādīt vienu šādu $1328$ skaitļu komplektu.</p>"""@lv ;
     eliozo:problem_number 126 ;
     eliozo:questionType "QTY_ConstructExample" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_CoprimeIntegers,
+        eliozo:TRM_GCD ;
     eliozo:suffix "BBK2012.P1" ;
     eliozo:suggestedGrade 10,
         11,
@@ -2216,6 +2216,31 @@ kura pēdējie trīs cipari veido sākotnējo skaitli.</p>"""@lv ;
     eliozo:problem_number 71 ;
     eliozo:questionType "QTY_ConstructExample" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "BBK2012.P1" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:BBK2012.P1.72 a eliozo:Problem ;
+    eliozo:domain "NT" ;
+    eliozo:olympiadType "Book" ;
+    eliozo:problemBook "BBK2012" ;
+    eliozo:problemBookSection "P1" ;
+    eliozo:problemID "BBK2012.P1.72" ;
+    eliozo:problemSolution eliozo:SOLN.BBK2012.P1.72.SUB1 ;
+    eliozo:problemText """Atrodiet visas tādas naturālu skaitļu virknes $(a_n)$, 
+kurām izpildās sekojošas īpašības:
+
+a. visiem naturāliem $n$, $a_n \\leq n\\sqrt{n}$,  
+b. visiem naturāliem $m$ un $n$ starpība $a_m - a_n$ dalās ar $m-n$."""@lv ;
+    eliozo:problemTextHtml """<p>Atrodiet visas tādas naturālu skaitļu virknes $(a_n)$, 
+kurām izpildās sekojošas īpašības:</p>
+<p>a. visiem naturāliem $n$, $a_n \\leq n\\sqrt{n}$,<br />
+b. visiem naturāliem $m$ un $n$ starpība $a_m - a_n$ dalās ar $m-n$.</p>"""@lv ;
+    eliozo:problem_number 72 ;
+    eliozo:questionType "QTY_FindAll" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_SquareRoot ;
     eliozo:suffix "BBK2012.P1" ;
     eliozo:suggestedGrade 10,
         11,
@@ -5975,30 +6000,21 @@ a. $8 \\mid N$ un $125 \\mid(N-1)$, jeb $N=376$;
 b. $125 \\mid N$ un $8 \\mid(N-1)$, jeb $N=625$.
 
 Tā kā jebkuram naturālam $k \\quad N^{k}-N=N\\left(N^{k-1}-1\\right)$ dalās ar $N(N-1)$, 
-tad abas iegūtās $N$ vērtības apmierina uzdevuma nosacījumus.
+tad abas iegūtās $N$ vērtības apmierina uzdevuma nosacījumus."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim meklējamo skaitli ar $N$. Tad $1000 \\mid \\left(N^{2}-N\\right)$ un
+$8 \\cdot 125 \\mid (N-1) \\cdot N$.</p>
+<p>Tā kā $N$ un $N-1$ ir savstarpēji pirmskaiţ̦i, un neviens no tiem nevar dalīties ar 
+$8 \\cdot 125$, tad pastāv divas iespējas:</p>
+<p>a. $8 \\mid N$ un $125 \\mid(N-1)$, jeb $N=376$;
+b. $125 \\mid N$ un $8 \\mid(N-1)$, jeb $N=625$.</p>
+<p>Tā kā jebkuram naturālam $k \\quad N^{k}-N=N\\left(N^{k-1}-1\\right)$ dalās ar $N(N-1)$, 
+tad abas iegūtās $N$ vērtības apmierina uzdevuma nosacījumus.</p>"""@lv .
 
-
-
-
-
-# <lo-sample/>BBK2012.P1.72
-
-Atrodiet visas tādas naturālu skaitļu virknes $(a_n)$, 
-kurām izpildās sekojošas īpašības:
-
-a. visiem naturāliem $n$, $a_n \\leq n\\sqrt{n}$,  
-b. visiem naturāliem $m$ un $n$ starpība $a_m - a_n$ dalās ar $m-n$.
-
-
-
-<small>
-
-* questionType:QTY_FindAll
-* domain:NT
-* concepts:square-root
-
-</small>"""@lv,
-        """## Atrisinājums-1
+eliozo:SOLN.BBK2012.P1.72.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.BBK2012.P1.72.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
 
 No dotā seko, ka $a_{1}=1, a_{2}=1$ vai $2$. Aplūkosim abus gadījumus:
 
@@ -6013,27 +6029,6 @@ a. $a_{1}=1, a_{2}=1$; tad $(n-1) \\mid \\left(a_{n}-1\\right)$ un
 
 b. Otrajā gadījumā analoǵiski pierāda, ka $a_{n}=n$ visiem naturāliem $n$."""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
-<p>Apzīmēsim meklējamo skaitli ar $N$. Tad $1000 \\mid \\left(N^{2}-N\\right)$ un
-$8 \\cdot 125 \\mid (N-1) \\cdot N$.</p>
-<p>Tā kā $N$ un $N-1$ ir savstarpēji pirmskaiţ̦i, un neviens no tiem nevar dalīties ar 
-$8 \\cdot 125$, tad pastāv divas iespējas:</p>
-<p>a. $8 \\mid N$ un $125 \\mid(N-1)$, jeb $N=376$;
-b. $125 \\mid N$ un $8 \\mid(N-1)$, jeb $N=625$.</p>
-<p>Tā kā jebkuram naturālam $k \\quad N^{k}-N=N\\left(N^{k-1}-1\\right)$ dalās ar $N(N-1)$, 
-tad abas iegūtās $N$ vērtības apmierina uzdevuma nosacījumus.</p>
-<h1><lo-sample/>BBK2012.P1.72</h1>
-<p>Atrodiet visas tādas naturālu skaitļu virknes $(a_n)$, 
-kurām izpildās sekojošas īpašības:</p>
-<p>a. visiem naturāliem $n$, $a_n \\leq n\\sqrt{n}$,<br />
-b. visiem naturāliem $m$ un $n$ starpība $a_m - a_n$ dalās ar $m-n$.</p>
-<p><small></p>
-<ul>
-<li>questionType:QTY_FindAll</li>
-<li>domain:NT</li>
-<li>concepts:square-root</li>
-</ul>
-<p></small></p>"""@lv,
-        """<h2>Atrisinājums-1</h2>
 <p>No dotā seko, ka $a_{1}=1, a_{2}=1$ vai $2$. Aplūkosim abus gadījumus:</p>
 <p>a. $a_{1}=1, a_{2}=1$; tad $(n-1) \\mid \\left(a_{n}-1\\right)$ un 
    $(n-2) \\mid\\left(a_{n}-1\\right)$. Tas nozīmē, ka $a_{n}=1$ vai $a_{n}&gt;(n-1)(n-2)$. 

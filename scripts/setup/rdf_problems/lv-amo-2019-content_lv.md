@@ -14,7 +14,7 @@ perimetrs?
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Polygon, QuadrilateralFamilies, DirectProportion, RationalNumbers
+* solutionConcept:1:TRM_Polygon,TRM_QuadrilateralFamilies,TRM_DirectProportion,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: ParallelogramProperties,ScalingByLinearRatio
 * _hasReasoningMistake: WrongAreaProportionality
@@ -59,7 +59,7 @@ pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, Invariant, WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_Invariant,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition, ConfusingExistenceVsUniversalityQuantifier
@@ -96,7 +96,7 @@ kopā būtu tieši $6$ krustpunkti?
 
 * questionType:QTY_Decide
 * domain:Comb,Geom
-* _hasSolutionConcept: PointLineSegmentRay, FiniteSet, GraphConcept, ExistenceVsUniversal
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_FiniteSet,TRM_GraphConcept,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -127,7 +127,7 @@ Pamato, ka tas ir mazākais iespējamais skaits!
 
 * questionType:QTY_FindOptimal
 * domain:Comb
-* _hasSolutionConcept: Coloring, LatticeGrid, OptimumProofStructure
+* solutionConcept:1:TRM_Coloring,TRM_LatticeGrid,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -166,7 +166,7 @@ visi tādi skaitļi un citu vairs nav!
 
 * questionType:QTY_FindAll
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PrimeFactorization, DigitRepresentation, DivisibilityRelation, ExhaustiveCheck
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimeFactorization, PositionalNotation, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -207,7 +207,8 @@ $$\frac{16}{17}; \frac{441}{439}; \frac{11}{12}; \frac{391}{389}; \frac{21}{23}$
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, TotalOrder
+* solutionConcept:1:TRM_RationalNumbers,TRM_TotalOrder
+* solutionConcept:2:TRM_RationalNumbers,TRM_TotalOrder
 * _readingDifficulty: low
 * _hasReasoningMethod: NumericalEstimation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -266,7 +267,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, WinningLosingPositions, Invariant
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -309,7 +310,7 @@ plkst. 14:00; **(B)** plkst. 13:40?
 * questionType:A: QTY_FindAll
 * questionType:B: QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Angle, Rotation
+* solutionConcept:1:TRM_Angle,TRM_Rotation
 * _readingDifficulty: low
 * _hasReasoningMethod: AngleChasing
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -356,7 +357,7 @@ apgāztas otrādi.
 * questionType:B:
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -389,7 +390,7 @@ naturālie skaitļi no $1$ līdz $99$) dalās ar $9$?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitSum, DigitRepresentation
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitSum,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, CountingWithDigitalConstraints
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -433,7 +434,7 @@ pozitīvs, negatīvs skaitlis vai nulle!
 * domain:Alg
 * subdomain:DOM_RealFunctions
 * topic:LinearFunctions
-* _hasSolutionConcept: LinearFunction, LinearInequality, ParallelPerpendicular
+* solutionConcept:1:TRM_LinearFunction,TRM_LinearInequality,TRM_ParallelPerpendicular
 * _readingDifficulty: low
 * _hasReasoningMethod: UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: ConcreteToGeneralLeap, CaseAnalysisIncomplete
@@ -470,7 +471,7 @@ spēlētājs - pirmais vai otrais - vienmēr var uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, SymmetryStrategy
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -518,7 +519,7 @@ mazāki nekā $180^{\circ}$.
 * topic:TrianglesIsosceles
 * topic:TriangleSideBisector
 * topic:TriangleAngleBisector
-* _hasSolutionConcept: QuadrilateralFamilies, Triangle, TriangleSpecialLines, TriangleCongruence
+* solutionConcept:1:TRM_QuadrilateralFamilies,TRM_Triangle,TRM_TriangleSpecialLines,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: PointOnSegmentConstruction, IsoscelesTriangleProperties, PerpendicularBisector, AuxiliaryLines
 * _hasReasoningMistake: UnjustifiedAuxiliaryLineExists, ConflatingPropertyAndCriterion, RelyingOnDiagramAppearance
@@ -557,7 +558,7 @@ no vienādiem regulāriem trijstūriem. Uzzīmē šādu piecstūri!
 * domain:Geom
 * subdomain:DOM_GridReorder
 * topic:PolygonsInLattices
-* _hasSolutionConcept: Polygon, Triangle, DissectionIntoCongruent, Tiling
+* solutionConcept:1:TRM_Polygon,TRM_Triangle,TRM_DissectionIntoCongruent,TRM_Tiling
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: FromSpecialToGeneral, ProofByExampleForUniversalClaim
@@ -592,13 +593,13 @@ ciparu)?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* concepts:product
+* statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
 * method:MTH_PigeonholePrincipleBasic
 * topic:FactorizationAndDivisibility
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesLastDigits
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, LastDigit, DivisibilityRelation, PrimeFactorization, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, LastDigitAnalysis, DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof, CarelessModularComputation
@@ -665,7 +666,8 @@ malējiem stabiem. Cik bija stabu, ja viņš nostaigāja $840~\mathrm{m}$?
 * subdomain:DOM_WordProblems
 * topic:SeriesArithmeticSum
 * topic:QuadraticEquationRootConditions
-* _hasSolutionConcept: PositiveIntegers, EvenOddParity, ArithmeticProgression, QuadraticEquation, ExhaustiveCheck
+* solutionConcept:1:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_ArithmeticProgression,TRM_QuadraticEquation
+* solutionConcept:2:TRM_PositiveIntegers,TRM_EvenOddParity,TRM_ArithmeticProgression,TRM_QuadraticEquation
 * _readingDifficulty: high
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -739,7 +741,7 @@ uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, WinningLosingPositions
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_WinningLosingPositions
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -780,7 +782,7 @@ $DE$ ir perpendikulārs $AF$.
 * topic:AlternateAngles
 * topic:TrianglesIsosceles
 * topic:Parallelograms
-* _hasSolutionConcept: ParallelogramProperties, TriangleSpecialLines, ParallelPerpendicular, TriangleCongruence
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_TriangleCongruence
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParallelLinesAngleProperties, IsoscelesTriangleProperties, ParallelogramProperties
 * _hasReasoningMistake: UnstatedDirectionAssumption, RelyingOnDiagramAppearance, WrongAngleDecomposition
@@ -824,7 +826,7 @@ naturāla skaitļa kubs. Kādām $m$ vērtībām tas ir iespējams?
 * subdomain:DOM_Graphs
 * method:MTH_InductiveAlgorithms
 * topic:HandshakingLemma
-* _hasSolutionConcept: GraphConcept, VertexDegree, PerfectCubes, EvenOddParity, HandshakeLemma
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_PerfectCubes,TRM_EvenOddParity,TRM_HandshakeLemma
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, HandshakingLemmaSumOfDegreesEven, ContradictionForImpossibility
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -876,13 +878,13 @@ nesakrīt ar kāda cita skaitļa pēdējo ciparu)?
 
 * questionType:QTY_FindOptimal
 * domain:NT
-* concepts:product
+* statementConcept:TRM_ProductConcept
 * subdomain:DOM_NumeralSystems
 * method:MTH_PigeonholePrincipleBasic
 * topic:FactorizationAndProperties
 * topic:DivisibilityRulesFor2And4
 * topic:DivisibilityRulesFor5And25
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, PrimeFactorization, LastDigit, OptimumProofStructure
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_LastDigit,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: PrimeFactorization, LastDigitAnalysis, DivisibilityRules, BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ExampleInsteadOfProof
@@ -945,7 +947,7 @@ slīpas taisnes. Cik paralelogramu izveido šīs taisnes?
 * topic:StandardCombinatorialNumbers
 * topic:RuleOfProduct
 * topic:RuleOfSum
-* _hasSolutionConcept: ParallelogramProperties, ParallelPerpendicular, UnorderedSelection, CountingProductRule
+* solutionConcept:1:TRM_ParallelogramProperties,TRM_ParallelPerpendicular,TRM_UnorderedSelection,TRM_CountingProductRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: RuleOfSumDisjointCases, RuleOfProductIndependentChoices
 * _hasReasoningMistake: ConfusingOrderedVsUnorderedSelections, IncompleteCaseAnalysisInCombinatorialBranching, DoubleCountingTheSameObject
@@ -998,7 +1000,7 @@ otrais - vienmēr var uzvarēt?
 * subdomain:DOM_CombinatorialGames
 * method:MTH_FixedInvariant
 * topic:GamesSymmetry
-* _hasSolutionConcept: Coloring, SymmetryStrategy, Invariant, GamePosition
+* solutionConcept:1:TRM_Coloring,TRM_SymmetryStrategy,TRM_Invariant,TRM_GamePosition
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategyInTwoPlayerGames, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -1047,7 +1049,7 @@ $QNBC$ ir rombs!
 * topic:Rhombus
 * topic:AlternateAngles
 * topic:TrianglesRight
-* _hasSolutionConcept: Triangle, QuadrilateralFamilies, TriangleCongruence, ParallelogramProperties, TriangleSpecialLines
+* solutionConcept:1:TRM_Triangle,TRM_QuadrilateralFamilies,TRM_TriangleCongruence,TRM_ParallelogramProperties,TRM_TriangleSpecialLines
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, IsoscelesTriangleProperties, ParallelLinesAngleProperties, ParallelogramProperties, AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, MisuseOfMidpointOrParallel
@@ -1112,7 +1114,7 @@ būtu par $500290$ lielāks nekā sākotnējais. Atrast doto sešciparu skaitli!
 * method:MTH_FixedInvariant
 * method:MTH_PolynomialTransformations
 * topic:NotationPolynomial
-* _hasSolutionConcept: DigitRepresentation, EvenOddParity, Invariant, LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_EvenOddParity,TRM_Invariant,TRM_LinearEquation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, AlgebraicManipulationForInteger, InvariantMethod
 * _hasReasoningMistake: 
@@ -1170,11 +1172,11 @@ $$(\sqrt{2020}-2 \sqrt{2019}+\sqrt{2018})(\sqrt{2020}+\sqrt{2019})(\sqrt{2019}+\
 
 * questionType:QTY_Decide
 * domain:Alg
-* concepts:quadratic-equation
+* statementConcept:TRM_QuadraticEquation
 * subdomain:DOM_AlgebraicOperations
 * topic:StandardIdentities
 * topic:VietaFormulas
-* _hasSolutionConcept: QuadraticEquation, IrrationalAndReals, DiffOfSquaresFactoring, SquareOfSumIdentity, ExistenceVsUniversal
+* solutionConcept:1:TRM_QuadraticEquation,TRM_IrrationalAndReals,TRM_DiffOfSquaresFactoring,TRM_SquareOfSumIdentity,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: UseStandardIdentities, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination, UncheckedConsistencyOfFoundValues
@@ -1221,7 +1223,7 @@ $$6+24+60+\cdots+n(n+1)(n+2)=\frac{n(n+1)(n+2)(n+3)}{4}$$
 * topic:NumTheoryMathInduction
 * questionType:QTY_Prove
 * domain:Alg
-* concepts:equation
+* statementConcept:TRM_EquationConcept
 * method:MTH_InductionWithStepOne
 * _questionType: QTY_ProveUniversal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
@@ -1341,7 +1343,7 @@ kvadrāts?
 * topic:StandardIdentities
 * questionType:QTY_FindAll
 * domain:NT
-* concepts:square-Alg
+* statementConcept:TRM_PerfectSquares
 * _questionType: QTY_FindAll
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1465,7 +1467,7 @@ $$\frac{(x-20)^{19} \cdot(x+4)}{\left(\sqrt{x^{2}+4}\right)\left(9-x^{2}\right)}
 
 <small>
 
-* concepts:inequality
+* statementConcept:TRM_InequalityRelation
 * questionType:QTY_FindAll
 * domain:Alg
 * _questionType: QTY_FindAll
@@ -1513,7 +1515,7 @@ otrais - vienmēr var uzvarēt?
 * topic:FactorizationAndDivisibility
 * topic:GameInvariant
 * seeAlso:LV.AMO.2019.12.2
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideWinner
@@ -1570,7 +1572,7 @@ $FH=GH$.
 
 <small>
 
-* concepts:triangle,circumscribed-circle
+* statementConcept:TRM_Triangle,TRM_IncircleCircumcircle
 * questionType:QTY_Prove
 * domain:Geom
 * _questionType: QTY_ProveUniversal
@@ -1615,7 +1617,7 @@ ir lielākais iespējamais šo skaitļu reizinājums?
 <small>
 
 * topic:InequalityProvingStronger
-* concepts:product
+* statementConcept:TRM_ProductConcept
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
 * domain:Alg
@@ -1767,7 +1769,7 @@ otrais - vienmēr var uzvarēt?
 <small>
 
 * seeAlso:LV.AMO.2019.11.2
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideWinner
@@ -1835,7 +1837,7 @@ punktos $E$ un $F$ un nogriezni $BD$ punktā $G$. Pierādīt, ka $EG=FG$.
 
 <small>
 
-* concepts:rectangle
+* statementConcept:TRM_QuadrilateralFamilies
 * questionType:QTY_Prove
 * domain:Geom
 * _questionType: QTY_ProveUniversal

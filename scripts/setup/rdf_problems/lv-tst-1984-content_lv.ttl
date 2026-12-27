@@ -1,0 +1,794 @@
+@prefix eliozo: <http://www.dudajevagatve.lv/eliozo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eliozo:LV.TST.1984.10.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.TST.1984.10.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.10.1.SUB1 ;
+    eliozo:problemText "Dots, ka $ABCD$ – izliekts četrstūris, bet $M_1$, $M_2$, $M_3$, $M_4$ ir atbilstoši trijstūru $BCD$, $ACD$, $ABD$ un $ABC$ mediānu krustpunkti. Pierādīt, ka $ABCD$ un $M_1M_2M_3M_4$ ir līdzīgi četrstūri."@lv ;
+    eliozo:problemTextHtml "<p>Dots, ka $ABCD$ – izliekts četrstūris, bet $M_1$, $M_2$, $M_3$, $M_4$ ir atbilstoši trijstūru $BCD$, $ACD$, $ABD$ un $ABC$ mediānu krustpunkti. Pierādīt, ka $ABCD$ un $M_1M_2M_3M_4$ ir līdzīgi četrstūri.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.TST.1984.10.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.TST.1984.10.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.10.2.SUB1 ;
+    eliozo:problemText """Dots, ka $x_1$, $x_2$, $\\ldots$, $x_n$ ir dažādi naturāli skaitļi, kas lielāki par $1$. Pierādīt, ka
+$$
+\\frac{1}{x_1^2}+\\frac{1}{x_2^2}+\\cdots+\\frac{1}{x_n^2}<\\frac{3}{4}.
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka $x_1$, $x_2$, $\\ldots$, $x_n$ ir dažādi naturāli skaitļi, kas lielāki par $1$. Pierādīt, ka
+$$
+\\frac{1}{x_1^2}+\\frac{1}{x_2^2}+\\cdots+\\frac{1}{x_n^2}&lt;\\frac{3}{4}.
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.TST.1984.10.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.TST.1984.10.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.10.3.SUB1 ;
+    eliozo:problemText "Dots, ka $A$, $B$, $C$ – pozitīvi skaitļi un $A+B+C=\\pi$. Pierādīt, ka $A\\cos B+\\sin A\\cdot\\cos C>0$."@lv ;
+    eliozo:problemTextHtml "<p>Dots, ka $A$, $B$, $C$ – pozitīvi skaitļi un $A+B+C=\\pi$. Pierādīt, ka $A\\cos B+\\sin A\\cdot\\cos C&gt;0$.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.TST.1984.10.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.TST.1984.10.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.10.4.SUB1 ;
+    eliozo:problemText "Tenisa turnīrā katrs spēlētājs spēlē ar katru vienu reizi, neizšķirtu nav. Saka, ka spēlētājs $A$ pārspēj $B$, ja $A$ vai nu uzvarējis $B$, vai arī uzvarējis tādu spēlētāju $C$, kas savukārt uzvarējis $B$. Par čempionu sauc tādu spēlētāju, kas pārspēj visus citus. Vai ir iespējams tāds turnīrs, kurā ir tieši divi čempioni?"@lv ;
+    eliozo:problemTextHtml "<p>Tenisa turnīrā katrs spēlētājs spēlē ar katru vienu reizi, neizšķirtu nav. Saka, ka spēlētājs $A$ pārspēj $B$, ja $A$ vai nu uzvarējis $B$, vai arī uzvarējis tādu spēlētāju $C$, kas savukārt uzvarējis $B$. Par čempionu sauc tādu spēlētāju, kas pārspēj visus citus. Vai ir iespējams tāds turnīrs, kurā ir tieši divi čempioni?</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.TST.1984.10.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "NT" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 10 ;
+    eliozo:problemID "LV.TST.1984.10.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.10.5.SUB1 ;
+    eliozo:problemText "Funkcija $f(x)$ ir stingri augoša, definēta naturālām argumenta vērtībām, tās vērtības ir naturāli skaitļi, $f(2)=2$. Ja $m$ un $n$ ir tādi naturāli skaitļi, kuru lielākais kopīgais dalītājs ir $1$, tad $f(m\\cdot n)=f(m)\\cdot f(n)$. Pierādīt, ka visiem $x$ pastāv vienādība $f(x)=x$."@lv ;
+    eliozo:problemTextHtml "<p>Funkcija $f(x)$ ir stingri augoša, definēta naturālām argumenta vērtībām, tās vērtības ir naturāli skaitļi, $f(2)=2$. Ja $m$ un $n$ ir tādi naturāli skaitļi, kuru lielākais kopīgais dalītājs ir $1$, tad $f(m\\cdot n)=f(m)\\cdot f(n)$. Pierādīt, ka visiem $x$ pastāv vienādība $f(x)=x$.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.10" ;
+    eliozo:suggestedGrade 10 .
+
+eliozo:LV.TST.1984.11.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "NT" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.TST.1984.11.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.11.1.SUB1 ;
+    eliozo:problemText "Ar kādu lielāko skaitu vienādu, no nulles atšķirīgu ciparu, var beigties naturāla skaitļa kvadrāts?"@lv ;
+    eliozo:problemTextHtml "<p>Ar kādu lielāko skaitu vienādu, no nulles atšķirīgu ciparu, var beigties naturāla skaitļa kvadrāts?</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.TST.1984.11.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.TST.1984.11.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.11.2.SUB1 ;
+    eliozo:problemText """Dots, ka $\\alpha$ un $\\beta$ ir dažādi šauri leņķi, bet $k$ – naturāls skaitlis. Pierādīt, ka
+
+$$
+\\left|\\frac{\\cos k\\alpha\\cdot\\cos\\beta-\\cos k\\beta\\cdot\\cos\\alpha}{\\cos\\alpha-\\cos\\beta}\\right|<k^2-1.
+$$"""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka $\\alpha$ un $\\beta$ ir dažādi šauri leņķi, bet $k$ – naturāls skaitlis. Pierādīt, ka</p>
+<p>$$
+\\left|\\frac{\\cos k\\alpha\\cdot\\cos\\beta-\\cos k\\beta\\cdot\\cos\\alpha}{\\cos\\alpha-\\cos\\beta}\\right|&lt;k^2-1.
+$$</p>"""@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.TST.1984.11.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Alg" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.TST.1984.11.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.11.3.SUB1 ;
+    eliozo:problemText "Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms, $n>1$. Pierādīt, ka ne no viena Dekarta koordinātu plaknes punkta funkcijas $y=P(x)$ grafikam nevar novilkt vairāk nekā $n$ pieskares."@lv ;
+    eliozo:problemTextHtml "<p>Dots, ka $P(x)$ ir $n$-tās pakāpes polinoms, $n&gt;1$. Pierādīt, ka ne no viena Dekarta koordinātu plaknes punkta funkcijas $y=P(x)$ grafikam nevar novilkt vairāk nekā $n$ pieskares.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.TST.1984.11.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.TST.1984.11.4" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.11.4.SUB1 ;
+    eliozo:problemText "Apskatīsim slēgtu lauztu līniju ar $2n$ posmiem, kuras virsotnes atrodas regulāra $2n$-stūra virsotnēs. Pierādīt, ka starp tās posmiem ir vismaz divi, kas ir paralēli savā starpā."@lv ;
+    eliozo:problemTextHtml "<p>Apskatīsim slēgtu lauztu līniju ar $2n$ posmiem, kuras virsotnes atrodas regulāra $2n$-stūra virsotnēs. Pierādīt, ka starp tās posmiem ir vismaz divi, kas ir paralēli savā starpā.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.TST.1984.11.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_FindValue" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 11 ;
+    eliozo:problemID "LV.TST.1984.11.5" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.11.5.SUB1 ;
+    eliozo:problemText """Dots, ka trijstūru $\\triangle AC_1D_1$, $\\triangle BD_1E_1$, $\\triangle CE_1A_1$, $\\triangle DA_1B_1$ un $\\triangle EB_1C_1$ laukumi ir $1$. Aprēķināt piecstūra $A_1B_1C_1D_1E_1$ laukumu (skat. 34.2. zīm.).
+
+![](LV.TST.1984.11.5.png){ width=250px }
+
+34.2. zīm."""@lv ;
+    eliozo:problemTextHtml """<p>Dots, ka trijstūru $\\triangle AC_1D_1$, $\\triangle BD_1E_1$, $\\triangle CE_1A_1$, $\\triangle DA_1B_1$ un $\\triangle EB_1C_1$ laukumi ir $1$. Aprēķināt piecstūra $A_1B_1C_1D_1E_1$ laukumu (skat. 34.2. zīm.).</p>
+<p><img alt="" src="LV.TST.1984.11.5.png" />{ width=250px }</p>
+<p>34.2. zīm.</p>"""@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindValue" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.11" ;
+    eliozo:suggestedGrade 11 .
+
+eliozo:LV.TST.1984.8_9.1 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "NT" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.TST.1984.8_9.1" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.8_9.1.SUB1 ;
+    eliozo:problemText "Pierādīt, ka katrā augošā aritmētiskā progresijā ir bezgalīgi daudz skaitļu, kas nav vesela skaitļa pakāpes ar kāpinātāju, lielāku par $1$."@lv ;
+    eliozo:problemTextHtml "<p>Pierādīt, ka katrā augošā aritmētiskā progresijā ir bezgalīgi daudz skaitļu, kas nav vesela skaitļa pakāpes ar kāpinātāju, lielāku par $1$.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.8_9" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:LV.TST.1984.8_9.2 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_ProveUniversal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.TST.1984.8_9.2" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.8_9.2.SUB1 ;
+    eliozo:problemText "Riņķa līnija $\\omega_1$ pieskaras riņķa līnijai $\\omega$ punktā $B$ un atrodas tās iekšpusē. Riņķa līnija $\\omega_2$, vienāda ar $\\omega_1$, pieskaras tai ārēji punktā $A$ un krusto $\\omega$ divos punktos $P$ un $Q$. Zināms, ka $\\omega$ rādiuss ir divas reizes lielāks par $\\omega_1$ rādiusu. Pierādīt, ka $A$, $B$ un viens punktiem $P$ un $Q$ atrodas uz vienas taisnes."@lv ;
+    eliozo:problemTextHtml "<p>Riņķa līnija $\\omega_1$ pieskaras riņķa līnijai $\\omega$ punktā $B$ un atrodas tās iekšpusē. Riņķa līnija $\\omega_2$, vienāda ar $\\omega_1$, pieskaras tai ārēji punktā $A$ un krusto $\\omega$ divos punktos $P$ un $Q$. Zināms, ka $\\omega$ rādiuss ir divas reizes lielāks par $\\omega_1$ rādiusu. Pierādīt, ka $A$, $B$ un viens punktiem $P$ un $Q$ atrodas uz vienas taisnes.</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_ProveUniversal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.8_9" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:LV.TST.1984.8_9.3 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_FindOptimal" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Geom" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.TST.1984.8_9.3" ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.8_9.3.SUB1 ;
+    eliozo:problemText "Kādu lielāko daudzumu vienādu kvadrātu var novietot tā, lai tie nepārklātos un nesaskartos, bet katrs no tiem krustotu Dekarta koordinātu sistēmas $Oxy$ abas asis?"@lv ;
+    eliozo:problemTextHtml "<p>Kādu lielāko daudzumu vienādu kvadrātu var novietot tā, lai tie nepārklātos un nesaskartos, bet katrs no tiem krustotu Dekarta koordinātu sistēmas $Oxy$ abas asis?</p>"@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_FindOptimal" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.8_9" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:LV.TST.1984.8_9.4 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.TST.1984.8_9.4" ;
+    eliozo:problemPart eliozo:PART.LV.TST.1984.8_9.4.A,
+        eliozo:PART.LV.TST.1984.8_9.4.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.8_9.4.SUB1 ;
+    eliozo:problemText """Šaha zirdziņam jāapstaigā kvadrāts ar izmēriem $5\\times 5$ rūtiņas, katrā rūtiņā nonākot tieši vienu reizi (izejas pozīcijā nav jānonāk). Vai to var izdarīt, ja zirdziņš sākumā atrodas
+
+**(A)** rūtiņā $A$,
+
+**(B)** rūtiņā $B$ (skat. 34.1. zīm.)
+
+![](LV.TST.1984.8_9.4.png){ width=100px }
+
+34.1. zīm."""@lv ;
+    eliozo:problemTextHtml """<p>Šaha zirdziņam jāapstaigā kvadrāts ar izmēriem $5\\times 5$ rūtiņas, katrā rūtiņā nonākot tieši vienu reizi (izejas pozīcijā nav jānonāk). Vai to var izdarīt, ja zirdziņš sākumā atrodas</p>
+<p><strong>(A)</strong> rūtiņā $A$,</p>
+<p><strong>(B)</strong> rūtiņā $B$ (skat. 34.1. zīm.)</p>
+<p><img alt="" src="LV.TST.1984.8_9.4.png" />{ width=100px }</p>
+<p>34.1. zīm.</p>"""@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideExistence" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.8_9" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:LV.TST.1984.8_9.5 a eliozo:Problem ;
+    eliozo:_domainModel "gpt-6.1-terra" ;
+    eliozo:_domainSource "domains/prompt-v1" ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:country "LV" ;
+    eliozo:domain "Comb" ;
+    eliozo:event "LV.TST.1984" ;
+    eliozo:olympiad "LV.TST" ;
+    eliozo:olympiadCode "TST" ;
+    eliozo:olympiadType "TeamSelection" ;
+    eliozo:problemGrade 8 ;
+    eliozo:problemID "LV.TST.1984.8_9.5" ;
+    eliozo:problemPart eliozo:PART.LV.TST.1984.8_9.5.A,
+        eliozo:PART.LV.TST.1984.8_9.5.B ;
+    eliozo:problemSolution eliozo:SOLN.LV.TST.1984.8_9.5.SUB1 ;
+    eliozo:problemText """Pilsētā ir seši uz abām pusēm bezgalīgi bulvāri, kurus krusto bezgalīgi daudz tiem perpendikulāru galīgu ielu, veidojot kvadrātiskus kvartālus (tādējādi pilsētas plāns atgādina rūtiņu lapas joslu ar platumu $5$ rūtiņas, kas ir bezgalīga uz abām pusēm).
+
+Punktā $M$ atrodas divi miliči, bet kaut kur pilsētā slēpjas noziedznieks. Miliči pamana noziedznieku, ja atrodas ar to uz vienas ielas vai viena bulvāra. Miliču un noziedznieka maksimālie ātrumi ir vienādi. Vai miliči var rīkoties tā, lai garantēti pamanītu noziedznieku, ja
+
+**(A)** zināms, ka sākumā noziedznieks nav vairāk kā $1000$ kvartālu malas garumu attālumā;
+
+**(B)** par noziedznieka atrašanās vietu nekas nav zināms?"""@lv ;
+    eliozo:problemTextHtml """<p>Pilsētā ir seši uz abām pusēm bezgalīgi bulvāri, kurus krusto bezgalīgi daudz tiem perpendikulāru galīgu ielu, veidojot kvadrātiskus kvartālus (tādējādi pilsētas plāns atgādina rūtiņu lapas joslu ar platumu $5$ rūtiņas, kas ir bezgalīga uz abām pusēm).</p>
+<p>Punktā $M$ atrodas divi miliči, bet kaut kur pilsētā slēpjas noziedznieks. Miliči pamana noziedznieku, ja atrodas ar to uz vienas ielas vai viena bulvāra. Miliču un noziedznieka maksimālie ātrumi ir vienādi. Vai miliči var rīkoties tā, lai garantēti pamanītu noziedznieku, ja</p>
+<p><strong>(A)</strong> zināms, ka sākumā noziedznieks nav vairāk kā $1000$ kvartālu malas garumu attālumā;</p>
+<p><strong>(B)</strong> par noziedznieka atrašanās vietu nekas nav zināms?</p>"""@lv ;
+    eliozo:problemTimeID "1984" ;
+    eliozo:problemYear 1984 ;
+    eliozo:problem_number "None" ;
+    eliozo:questionType "QTY_DecideWinner" ;
+    eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:suffix "LV.TST.1984.8_9" ;
+    eliozo:suggestedGrade 10,
+        11,
+        12 .
+
+eliozo:PART.LV.TST.1984.8_9.4.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_DecideExistence" .
+
+eliozo:PART.LV.TST.1984.8_9.4.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideExistence" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_DecideExistence" .
+
+eliozo:PART.LV.TST.1984.8_9.5.A a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "A" ;
+    eliozo:partNumber 1 ;
+    eliozo:questionType "QTY_DecideWinner" .
+
+eliozo:PART.LV.TST.1984.8_9.5.B a eliozo:ProblemPart ;
+    eliozo:_questionType "QTY_DecideWinner" ;
+    eliozo:_questionTypeModel "gpt-5.5" ;
+    eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
+    eliozo:partLabel "B" ;
+    eliozo:partNumber 2 ;
+    eliozo:questionType "QTY_DecideWinner" .
+
+eliozo:SOLN.LV.TST.1984.10.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.10.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Novietosim punktos $A$, $B$, $C$, $D$ pa $1$ kg masai; ar $O$ apzīmēsim to masu centru. Punkts $M_1$ ir $B$, $C$, $D$ masu centrs; tajā koncentrējas $3$ kg. Punktu $O$ var iegūt kā $M_1$ un $A$ masas centru; pēc Arhimēda likuma $O$ atrodas uz nogriežņa $M_1A$ un $M_1O:OA=1:3$. Līdzīgas sakarības izpildās arī pārējiem punktiem. Tātad $O$ ir $ABCD$ un $M_1M_2M_3M_4$ homotētijas centrs ar koeficientu $-\\frac{1}{3}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Novietosim punktos $A$, $B$, $C$, $D$ pa $1$ kg masai; ar $O$ apzīmēsim to masu centru. Punkts $M_1$ ir $B$, $C$, $D$ masu centrs; tajā koncentrējas $3$ kg. Punktu $O$ var iegūt kā $M_1$ un $A$ masas centru; pēc Arhimēda likuma $O$ atrodas uz nogriežņa $M_1A$ un $M_1O:OA=1:3$. Līdzīgas sakarības izpildās arī pārējiem punktiem. Tātad $O$ ir $ABCD$ un $M_1M_2M_3M_4$ homotētijas centrs ar koeficientu $-\\frac{1}{3}$.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.10.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.10.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Skaidrs, ka
+
+$$
+\\frac{1}{x_1^2}+\\frac{1}{x_2^2}+\\cdots+\\frac{1}{x_n^2}\\leq \\frac{1}{2^2}+\\frac{1}{3^2}+\\cdots+\\frac{1}{(n+1)^2}<\\frac{1}{4}+\\frac{1}{2\\cdot 3}+\\frac{1}{3\\cdot 4}+\\cdots+\\frac{1}{n\\cdot(n+1)}=
+$$
+
+$$
+=\\frac{1}{4}+\\left(\\frac{1}{2}-\\frac{1}{3}\\right)+\\left(\\frac{1}{3}-\\frac{1}{4}\\right)+\\cdots+\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right)=\\frac{1}{4}+\\frac{1}{2}-\\frac{1}{n+1}<\\frac{3}{4}.
+$$"""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Skaidrs, ka</p>
+<p>$$
+\\frac{1}{x_1^2}+\\frac{1}{x_2^2}+\\cdots+\\frac{1}{x_n^2}\\leq \\frac{1}{2^2}+\\frac{1}{3^2}+\\cdots+\\frac{1}{(n+1)^2}&lt;\\frac{1}{4}+\\frac{1}{2\\cdot 3}+\\frac{1}{3\\cdot 4}+\\cdots+\\frac{1}{n\\cdot(n+1)}=
+$$
+
+$$
+=\\frac{1}{4}+\\left(\\frac{1}{2}-\\frac{1}{3}\\right)+\\left(\\frac{1}{3}-\\frac{1}{4}\\right)+\\cdots+\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right)=\\frac{1}{4}+\\frac{1}{2}-\\frac{1}{n+1}&lt;\\frac{3}{4}.
+$$</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.10.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.10.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Aplūkosim divus gadījumus.
+
+**(A)** $0<B<\\frac{\\pi}{2}$. Tad $\\cos B>0$, $A>\\sin A>0$ un $A\\cdot\\cos B>\\sin A\\cdot\\cos B$.
+
+Tā kā $0<C=\\pi-(A+B)<\\pi-B<\\pi$, tad $\\cos C>\\cos(\\pi-B)=-\\cos B$. Tāpēc $A\\cdot\\cos B+\\sin A\\cdot\\cos C>\\sin A\\cdot(\\cos B+\\cos C)>0$.
+
+**(B)** Līdzīgi aplūko gadījumu, kad $\\frac{\\pi}{2}\\le B<\\pi$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Aplūkosim divus gadījumus.</p>
+<p><strong>(A)</strong> $0&lt;B&lt;\\frac{\\pi}{2}$. Tad $\\cos B&gt;0$, $A&gt;\\sin A&gt;0$ un $A\\cdot\\cos B&gt;\\sin A\\cdot\\cos B$.</p>
+<p>Tā kā $0&lt;C=\\pi-(A+B)&lt;\\pi-B&lt;\\pi$, tad $\\cos C&gt;\\cos(\\pi-B)=-\\cos B$. Tāpēc $A\\cdot\\cos B+\\sin A\\cdot\\cos C&gt;\\sin A\\cdot(\\cos B+\\cos C)&gt;0$.</p>
+<p><strong>(B)</strong> Līdzīgi aplūko gadījumu, kad $\\frac{\\pi}{2}\\le B&lt;\\pi$.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.10.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.10.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+*Lemma.* Spēlētājs ar vislielāko uzvaru skaitu turnīrā ir šī turnīra čempions.
+
+Pieņemsim, ka $A$ ir visvairāk uzvaru, bet viņš nav čempions. Ar $X$ apzīmēsim to cilvēku grupu, kas uzvarējuši $A$, bet ar $Y$ --, kas zaudējuši $A$. Tad $A$ nav pārspējis kādu spēlētāju $B$ no grupas $X$. Tas nozīmē, ka $B$ ir uzvarējis visus spēlētājus no $Y$, kā arī spēlētāju $A$; bet tas nozīmē, ka $B$ ir izcīnījis vairāk uzvaru par $A$. Tas ir pretrunā ar $A$ izvēli.
+
+Pieņemsim tagad, ka kādā turnīrā ir $2$ čempioni $X$ un $Y$, pie tam $X$ ir uzvarējis pret $Y$. Aplūkosim to spēlētāju grupu, kas uzvarējuši $X$ (tādi eksistē, jo $Y$ ir čempions). Viegli pārbaudīt, ka šīs spēlētāju grupas apakšturnīra čempions arī ir visa turnīra čempions. Tātad ir vismaz $3$ čempioni."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><em>Lemma.</em> Spēlētājs ar vislielāko uzvaru skaitu turnīrā ir šī turnīra čempions.</p>
+<p>Pieņemsim, ka $A$ ir visvairāk uzvaru, bet viņš nav čempions. Ar $X$ apzīmēsim to cilvēku grupu, kas uzvarējuši $A$, bet ar $Y$ --, kas zaudējuši $A$. Tad $A$ nav pārspējis kādu spēlētāju $B$ no grupas $X$. Tas nozīmē, ka $B$ ir uzvarējis visus spēlētājus no $Y$, kā arī spēlētāju $A$; bet tas nozīmē, ka $B$ ir izcīnījis vairāk uzvaru par $A$. Tas ir pretrunā ar $A$ izvēli.</p>
+<p>Pieņemsim tagad, ka kādā turnīrā ir $2$ čempioni $X$ un $Y$, pie tam $X$ ir uzvarējis pret $Y$. Aplūkosim to spēlētāju grupu, kas uzvarējuši $X$ (tādi eksistē, jo $Y$ ir čempions). Viegli pārbaudīt, ka šīs spēlētāju grupas apakšturnīra čempions arī ir visa turnīra čempions. Tātad ir vismaz $3$ čempioni.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.10.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.10.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Tā kā $f(1)<f(2)=2$, tad $f(1)=1$. Tā kā $f(x)$ ir stingri augoša, tad
+$$
+f(n+m)\\ge f(n)+m.
+$$
+
+Apzīmēsim $f(3)=a$. Tad
+$$
+f(5)\\ge a+2,
+$$
+$$
+f(15)=f(3\\cdot 5)=f(3)\\cdot f(5)\\ge a(a+2)=a^2+2a,
+$$
+$$
+f(18)=f(15+3)\\ge a^2+2a+3.
+$$
+
+No otras puses,
+$$
+f(6)=f(3)\\cdot f(2)=2a,
+$$
+$$
+f(5)\\le f(6)-1=2a-1,
+$$
+$$
+f(10)=f(2)\\cdot f(5)\\le 4a-2,
+$$
+$$
+f(9)\\le 4a-3,
+$$
+$$
+f(18)=f(2)\\cdot f(9)\\le 2(4a-3)=8a-6.
+$$
+
+Tātad, $a^2+2a+3\\le 8a-6\\ \\Rightarrow\\ a^2-6a+9\\le 0\\ \\Rightarrow\\ (a-3)^2\\le 0\\ \\Rightarrow\\ a=3$.
+
+Tālāk ar matemātisko indukciju pierādīsim, ka $f(2^k+1)=2^k+1$.
+
+Bāze, kad $k=1$, ir pierādīta.
+
+Induktīvā pāreja: $f(2^{k+1}+2)=f(2)\\cdot f(2^k+1)=2(2^k+1)=2^{k+1}+2$; tāpēc
+$$
+f(2^{k+1}+1)\\le 2^{k+1}+1.
+$$
+
+Tā kā $f(n)\\ge n$, tad $f(2^{k+1}+1)=2^{k+1}+1$. Prasītais pierādīts.
+
+Tā kā $f(x)$ ir stingri augoša funkcija, tad vienādība $f(n)=n$ izpildās visām naturālām $n$ vērtībām."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Tā kā $f(1)&lt;f(2)=2$, tad $f(1)=1$. Tā kā $f(x)$ ir stingri augoša, tad
+$$
+f(n+m)\\ge f(n)+m.
+$$
+
+Apzīmēsim $f(3)=a$. Tad
+$$
+f(5)\\ge a+2,
+$$
+$$
+f(15)=f(3\\cdot 5)=f(3)\\cdot f(5)\\ge a(a+2)=a^2+2a,
+$$
+$$
+f(18)=f(15+3)\\ge a^2+2a+3.
+$$
+
+No otras puses,
+$$
+f(6)=f(3)\\cdot f(2)=2a,
+$$
+$$
+f(5)\\le f(6)-1=2a-1,
+$$
+$$
+f(10)=f(2)\\cdot f(5)\\le 4a-2,
+$$
+$$
+f(9)\\le 4a-3,
+$$
+$$
+f(18)=f(2)\\cdot f(9)\\le 2(4a-3)=8a-6.
+$$
+
+Tātad, $a^2+2a+3\\le 8a-6\\ \\Rightarrow\\ a^2-6a+9\\le 0\\ \\Rightarrow\\ (a-3)^2\\le 0\\ \\Rightarrow\\ a=3$.
+
+Tālāk ar matemātisko indukciju pierādīsim, ka $f(2^k+1)=2^k+1$.
+
+Bāze, kad $k=1$, ir pierādīta.
+
+Induktīvā pāreja: $f(2^{k+1}+2)=f(2)\\cdot f(2^k+1)=2(2^k+1)=2^{k+1}+2$; tāpēc
+$$
+f(2^{k+1}+1)\\le 2^{k+1}+1.
+$$
+
+Tā kā $f(n)\\ge n$, tad $f(2^{k+1}+1)=2^{k+1}+1$. Prasītais pierādīts.
+
+Tā kā $f(x)$ ir stingri augoša funkcija, tad vienādība $f(n)=n$ izpildās visām naturālām $n$ vērtībām.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.11.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.11.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Kvadrāti var beigties ar $0$, $1$, $4$, $5$, $6$, $9$; mums $0$ neder. Skaitlis $k^2$, dalot ar $4$, dod atlikumus $0$ vai $1$. Tāpēc kvadrāti nevar beigties ar cipariem $11$, $55$, $66$, $99$.
+
+Atliek tikai $44$. Ievērosim, ka $38^2=1444$. Četri četrinieki kvadrāta beigās nevar būt, jo tāds skaitlis, dalot ar $16$, dod atlikumu $12$, bet kvadrāts šādu atlikumu pēc moduļa $16$ nepieņem (pārbaudiet to!)."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Kvadrāti var beigties ar $0$, $1$, $4$, $5$, $6$, $9$; mums $0$ neder. Skaitlis $k^2$, dalot ar $4$, dod atlikumus $0$ vai $1$. Tāpēc kvadrāti nevar beigties ar cipariem $11$, $55$, $66$, $99$.</p>
+<p>Atliek tikai $44$. Ievērosim, ka $38^2=1444$. Četri četrinieki kvadrāta beigās nevar būt, jo tāds skaitlis, dalot ar $16$, dod atlikumu $12$, bet kvadrāts šādu atlikumu pēc moduļa $16$ nepieņem (pārbaudiet to!).</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.11.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.11.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Apzīmēsim $x=\\frac{\\alpha+\\beta}{2}$, $y=\\frac{\\alpha-\\beta}{2}$. Aplūkojamās daļas skaitītāju var pārveidot formā  
+$-\\sin(k+1)y\\cdot\\sin(k-1)x-\\sin(k-1)y\\cdot\\sin(k+1)x$,  
+bet saucēju formā $-2\\sin x\\sin y$.
+
+Tātad apskatāmā izteiksme
+$$
+S\\leq \\frac{1}{2}\\left(\\left|\\frac{\\sin(k-1)x}{\\sin x}\\right|\\cdot\\left|\\frac{\\sin(k+1)y}{\\sin y}\\right|+\\left|\\frac{\\sin(k-1)y}{\\sin y}\\right|\\cdot\\left|\\frac{\\sin(k+1)x}{\\sin x}\\right|\\right)<
+$$
+$$
+<\\frac{1}{2}\\left((k-1)(k+1)+(k-1)(k+1)\\right)=k^2-1.
+$$
+
+Šeit izmantota nevienādība $|\\sin nt|<n|\\sin t|$, ko pierāda ar matemātisko indukciju."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Apzīmēsim $x=\\frac{\\alpha+\\beta}{2}$, $y=\\frac{\\alpha-\\beta}{2}$. Aplūkojamās daļas skaitītāju var pārveidot formā<br />
+$-\\sin(k+1)y\\cdot\\sin(k-1)x-\\sin(k-1)y\\cdot\\sin(k+1)x$,<br />
+bet saucēju formā $-2\\sin x\\sin y$.</p>
+<p>Tātad apskatāmā izteiksme
+$$
+S\\leq \\frac{1}{2}\\left(\\left|\\frac{\\sin(k-1)x}{\\sin x}\\right|\\cdot\\left|\\frac{\\sin(k+1)y}{\\sin y}\\right|+\\left|\\frac{\\sin(k-1)y}{\\sin y}\\right|\\cdot\\left|\\frac{\\sin(k+1)x}{\\sin x}\\right|\\right)&lt;
+$$
+$$
+&lt;\\frac{1}{2}\\left((k-1)(k+1)+(k-1)(k+1)\\right)=k^2-1.
+$$
+
+Šeit izmantota nevienādība $|\\sin nt|&lt;n|\\sin t|$, ko pierāda ar matemātisko indukciju.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.11.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.11.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pieņemsim, ka $A$ – koordinātu sistēmas punkts, no kura tiek vilktas pieskares. Pārnesīsim koordinātu sistēmas sākumpunktu uz punktu $A$. Pieņemsim, ka novilkta pieskare polinoma grafikam, un tā pieskaras grafikam punktā $(z_0, Q(z_0))$. Pieskares vienādojums ir $t=Q'(z_0)\\cdot z$. Tā kā pieskaršanās punkts pieder pieskarei, tad iegūstam vienādību $Q'(z_0)\\cdot z_0=Q(z_0)$. Abās vienādības pusēs ir $n$-tās pakāpes polinomi. Šādam vienādojumam nevar būt vairāk par $n$ saknēm. Atsevišķi jāpierāda, ka dotā vienādība nav identitāte."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pieņemsim, ka $A$ – koordinātu sistēmas punkts, no kura tiek vilktas pieskares. Pārnesīsim koordinātu sistēmas sākumpunktu uz punktu $A$. Pieņemsim, ka novilkta pieskare polinoma grafikam, un tā pieskaras grafikam punktā $(z_0, Q(z_0))$. Pieskares vienādojums ir $t=Q'(z_0)\\cdot z$. Tā kā pieskaršanās punkts pieder pieskarei, tad iegūstam vienādību $Q'(z_0)\\cdot z_0=Q(z_0)$. Abās vienādības pusēs ir $n$-tās pakāpes polinomi. Šādam vienādojumam nevar būt vairāk par $n$ saknēm. Atsevišķi jāpierāda, ka dotā vienādība nav identitāte.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.11.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.11.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Sanumurēsim regulāra $2n$-stūra virsotnes pēc kārtas ar numuriem $1$, $2$, $3,\\ldots,2n$. Par nogriežņa svaru sauksim tā galapunktu numuru summu. Novilksim nogriežņus $A_1A_2$, $A_1A_3,\\ldots$, $A_1A_{2n}$, kā arī nogriezni $A_{2n}A_2$; to svari ir attiecīgi $3$, $4$, $5,\\ldots$, $2n+1$, $2n+2$. Starp šiem nogriežņiem nav paralēlu, un katrs nogrieznis, kas savieno divas $2n$-stūra virsotnes, paralēls vienam no šiem nogriežņiem. Vēl jāatzīmē, ka divi nogriežņi ir paralēli tad un tikai tad, kad to svari ir vienādi vai atšķiras par $2n$.
+
+Pieņemsim no pretējā, ka izdevies uzzīmēt tādu slēgtu lauztu līniju, kurai nav paralēlu posmu. Tā kā tās posmiem iespējami tikai $2n$ dažādi virzieni, tad tie visi realizējas; tāpēc šīs līnijas visu posmu svaru summai jābūt
+$$
+S=3+4+5+\\cdots+(2n+1)+(2n+2)+k\\cdot 2n=2n\\left(k+n+\\frac{5}{2}\\right).
+$$
+
+No otras puses, summā $S$ katras virsotnes numurs ieskaitīts tieši divas reizes; tāpēc
+
+$$
+S=2(1+2+3+\\cdots+2n)=2n(2n+1).
+$$
+
+No šejienes iegūstam
+$$
+2n\\left(k+n+\\frac{5}{2}\\right)=2n(2n+1)\\ \\Rightarrow\\ k+n+\\frac{5}{2}=2n+1\\Rightarrow n-k=\\frac{3}{2}.
+$$
+
+Tā ir pretruna, jo $n$ un $k$ ir veseli skaitļi."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Sanumurēsim regulāra $2n$-stūra virsotnes pēc kārtas ar numuriem $1$, $2$, $3,\\ldots,2n$. Par nogriežņa svaru sauksim tā galapunktu numuru summu. Novilksim nogriežņus $A_1A_2$, $A_1A_3,\\ldots$, $A_1A_{2n}$, kā arī nogriezni $A_{2n}A_2$; to svari ir attiecīgi $3$, $4$, $5,\\ldots$, $2n+1$, $2n+2$. Starp šiem nogriežņiem nav paralēlu, un katrs nogrieznis, kas savieno divas $2n$-stūra virsotnes, paralēls vienam no šiem nogriežņiem. Vēl jāatzīmē, ka divi nogriežņi ir paralēli tad un tikai tad, kad to svari ir vienādi vai atšķiras par $2n$.</p>
+<p>Pieņemsim no pretējā, ka izdevies uzzīmēt tādu slēgtu lauztu līniju, kurai nav paralēlu posmu. Tā kā tās posmiem iespējami tikai $2n$ dažādi virzieni, tad tie visi realizējas; tāpēc šīs līnijas visu posmu svaru summai jābūt
+$$
+S=3+4+5+\\cdots+(2n+1)+(2n+2)+k\\cdot 2n=2n\\left(k+n+\\frac{5}{2}\\right).
+$$
+
+No otras puses, summā $S$ katras virsotnes numurs ieskaitīts tieši divas reizes; tāpēc
+
+$$
+S=2(1+2+3+\\cdots+2n)=2n(2n+1).
+$$
+
+No šejienes iegūstam
+$$
+2n\\left(k+n+\\frac{5}{2}\\right)=2n(2n+1)\\ \\Rightarrow\\ k+n+\\frac{5}{2}=2n+1\\Rightarrow n-k=\\frac{3}{2}.
+$$
+
+Tā ir pretruna, jo $n$ un $k$ ir veseli skaitļi.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.11.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.11.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pierāda, ka šim trijstūrim izpildās īpašība $AC\\parallel A_1C_1$ (un četras analogiskas paralelitātes). Tālāk, veicot aprēķinus, iegūstam, ka meklētā piecstūra laukums ir $\\sqrt{5}$."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pierāda, ka šim trijstūrim izpildās īpašība $AC\\parallel A_1C_1$ (un četras analogiskas paralelitātes). Tālāk, veicot aprēķinus, iegūstam, ka meklētā piecstūra laukums ir $\\sqrt{5}$.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.8_9.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.8_9.1.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Pieņemsim, ka dota progresija $a_k=a\\cdot k+b$. Izvēlēsimies patvaļīgu pirmskaitli $p>a+b$. Tā kā $a$ un $p^2$ ir savstarpēji pirmskaitļi, tad eksistē tādi naturāli skaitļi $x$ un $y$, ka $a\\cdot x-p^2\\cdot y=1$.
+
+Apzīmēsim $n=(p-b)\\cdot x$. Tad $a_n=a\\cdot(p-b)\\cdot x+b=p\\cdot(p^2\\cdot y-p\\cdot b\\cdot y+1)$. Tātad $a_n$ dalās ar $p$, bet nedalās ar $p^2$, un tas nevar būt vesela skaitļa pakāpe ar kāpinātāju, kas lielāks par $1$. Ņemot skaitļus $n+p^2\\cdot l$, iegūsim bezgalīgi daudz prasītos skaitļus."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Pieņemsim, ka dota progresija $a_k=a\\cdot k+b$. Izvēlēsimies patvaļīgu pirmskaitli $p&gt;a+b$. Tā kā $a$ un $p^2$ ir savstarpēji pirmskaitļi, tad eksistē tādi naturāli skaitļi $x$ un $y$, ka $a\\cdot x-p^2\\cdot y=1$.</p>
+<p>Apzīmēsim $n=(p-b)\\cdot x$. Tad $a_n=a\\cdot(p-b)\\cdot x+b=p\\cdot(p^2\\cdot y-p\\cdot b\\cdot y+1)$. Tātad $a_n$ dalās ar $p$, bet nedalās ar $p^2$, un tas nevar būt vesela skaitļa pakāpe ar kāpinātāju, kas lielāks par $1$. Ņemot skaitļus $n+p^2\\cdot l$, iegūsim bezgalīgi daudz prasītos skaitļus.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.8_9.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.8_9.2.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Izdarām homotētiju ar centru punktā $B$ un koeficientu $2$. Tad $\\omega_1$ attēlojas par $\\omega$, tāpēc $A$ attēlojas par kaut kādu $\\omega$ punktu. No otras puses, $A$ attēlojas par punktu, kas simetrisks punktam $B$ attiecībā pret $A$, tātad – par riņķa līnijas $\\omega_2$ punktu (jo $\\omega_2$ un $\\omega_1$ ir simetriskas attiecībā pret $A$). Tātad $A$ attēlojas par $\\omega$ un $\\omega_2$ krustpunktu.
+
+Tas nozīmē, ka $A$, $B$ un viens no punktiem $P$ un $Q$ atrodas uz vienas taisnes."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Izdarām homotētiju ar centru punktā $B$ un koeficientu $2$. Tad $\\omega_1$ attēlojas par $\\omega$, tāpēc $A$ attēlojas par kaut kādu $\\omega$ punktu. No otras puses, $A$ attēlojas par punktu, kas simetrisks punktam $B$ attiecībā pret $A$, tātad – par riņķa līnijas $\\omega_2$ punktu (jo $\\omega_2$ un $\\omega_1$ ir simetriskas attiecībā pret $A$). Tātad $A$ attēlojas par $\\omega$ un $\\omega_2$ krustpunktu.</p>
+<p>Tas nozīmē, ka $A$, $B$ un viens no punktiem $P$ un $Q$ atrodas uz vienas taisnes.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.8_9.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.8_9.3.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+Četrus kvadrātus tā var novietot (parādiet kā!).
+
+Uzskatīsim, ka novietojamo kvadrātu malu garums ir $1$; tad novietojamo kvadrātu centriem jāatrodas attālumā, mazākā par $\\frac{\\sqrt{2}}{2}$ no abām koordinātu asīm (citādi tie nekrustotu koordinātu asis). Tātad šiem centriem jāatrodas kvadrātā ar malas garumu $\\sqrt{2}$, kuru koordinātu asis dala četros mazos kvadrātos $k_1,k_2,k_3,k_4$. Ja būtu novietoti $5$ kvadrāti, tad divu novietoto kvadrātu centri atrastos vienā no kvadrātiem $k_i$, bet tādā gadījumā šie kvadrāti šķeltos."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>Četrus kvadrātus tā var novietot (parādiet kā!).</p>
+<p>Uzskatīsim, ka novietojamo kvadrātu malu garums ir $1$; tad novietojamo kvadrātu centriem jāatrodas attālumā, mazākā par $\\frac{\\sqrt{2}}{2}$ no abām koordinātu asīm (citādi tie nekrustotu koordinātu asis). Tātad šiem centriem jāatrodas kvadrātā ar malas garumu $\\sqrt{2}$, kuru koordinātu asis dala četros mazos kvadrātos $k_1,k_2,k_3,k_4$. Ja būtu novietoti $5$ kvadrāti, tad divu novietoto kvadrātu centri atrastos vienā no kvadrātiem $k_i$, bet tādā gadījumā šie kvadrāti šķeltos.</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.8_9.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.8_9.4.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+**(A)** Nevar. Zirdziņa maršrutā krāsas mainās, tātad pēc $24$ gājieniem tas būs nonācis uz $12$ baltiem un $12$ melniem lauciņiem. Bet ar šiem gājieniem viņam bija jānonāk uz $13$ melniem un $11$ baltiem lauciņiem (lauciņa $A$ krāsa ir balta).
+
+**(B)** To var izdarīt (uzzīmējiet maršrutu!)."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p><strong>(A)</strong> Nevar. Zirdziņa maršrutā krāsas mainās, tātad pēc $24$ gājieniem tas būs nonācis uz $12$ baltiem un $12$ melniem lauciņiem. Bet ar šiem gājieniem viņam bija jānonāk uz $13$ melniem un $11$ baltiem lauciņiem (lauciņa $A$ krāsa ir balta).</p>
+<p><strong>(B)</strong> To var izdarīt (uzzīmējiet maršrutu!).</p>"""@lv .
+
+eliozo:SOLN.LV.TST.1984.8_9.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionID "SOLN.LV.TST.1984.8_9.5.SUB1" ;
+    eliozo:solutionNum 1 ;
+    eliozo:solutionText """## Atrisinājums-1
+
+To var izdarīt abos gadījumos."""@lv ;
+    eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
+<p>To var izdarīt abos gadījumos.</p>"""@lv .
+

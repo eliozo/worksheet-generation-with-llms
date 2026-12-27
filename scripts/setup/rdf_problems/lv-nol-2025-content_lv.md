@@ -18,7 +18,7 @@ ka iegūtā summa ir vismazākā iespējamā.
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: GCD, CoprimeIntegers, DivisibilityRelation, GraphConcept, OptimumProofStructure
+* solutionConcept:1:TRM_GCD,TRM_CoprimeIntegers,TRM_DivisibilityRelation,TRM_GraphConcept,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, ConfusingDivisorAndMultiple
@@ -48,7 +48,7 @@ Vai naturāla skaitḷa ciparu reizinājums var būt **(A)** $2520$; **(B)** $54
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DigitProduct, PrimeFactorization, PrimeNumbers, DigitRepresentation
+* solutionConcept:1:TRM_DigitProduct,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -86,7 +86,7 @@ kam visas rūtiṇas ir neiekrāsotas!
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Tiling, LatticeGrid, Coloring, ExistenceVsUniversal
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_Coloring,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -122,7 +122,7 @@ vienmēr var uzvarēt, neatkarīgi no Kates nosauktajiem skaitļiem!
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GamePosition, SymmetryStrategy, PositiveIntegers
+* solutionConcept:1:TRM_GamePosition,TRM_SymmetryStrategy,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, IncompleteCaseAnalysisInCombinatorialBranching, ConcreteToGeneralLeapInCombinatorialClaim
@@ -166,7 +166,7 @@ priekšmets ir smagāks, tad atbilstošais kauss nosveras uz leju.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases, ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -224,7 +224,7 @@ ka iegūtā summa ir mazākā iespējamā.
 
 * questionType:
 * domain: Comb,NT
-* _hasSolutionConcept: CoprimeIntegers, GCD, DivisibilityRelation, GraphConcept, OptimumProofStructure
+* solutionConcept:1:TRM_CoprimeIntegers,TRM_GCD,TRM_DivisibilityRelation,TRM_GraphConcept,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: 
@@ -254,7 +254,7 @@ summu tā, lai arī šo skaitḷu reizinājums būtu 299?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PrimeFactorization, NumberPartitions, PositiveIntegers
+* solutionConcept:1:TRM_PrimeFactorization,TRM_NumberPartitions,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption, PrimeOnePointConfusion, ExampleInsteadOfProof
@@ -295,7 +295,7 @@ kam visas rūtiņas ir neiekrāsotas!
 * questionType:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, Tiling, LatticeGrid, ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: PackingDisjointShapes
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -332,7 +332,7 @@ drīkst iet arī vairāk nekā vienu reizi.
 * questionType:A:
 * questionType:B:
 * domain: Comb,Geom
-* _hasSolutionConcept: EvenOddParity, Coloring, LatticeGrid, WalkPathCycle, Invariant
+* solutionConcept:1:TRM_EvenOddParity,TRM_Coloring,TRM_LatticeGrid,TRM_WalkPathCycle,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: ColoringArgumentForCoverageOrUnreachability, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, ImplicitParityOrModularAssumption
@@ -382,7 +382,7 @@ kauss nosveras uz leju.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: DecisionTree, CaseAnalysis, LinearInequality, ExhaustiveCheck
+* solutionConcept:1:TRM_DecisionTree,TRM_CaseAnalysis,TRM_LinearInequality,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: ConstructiveExampleForExistence, ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -432,7 +432,7 @@ redzamo figūru, kurai visas rūtiṇas ir neiekrāsotas?
 * questionType:B:
 * domain: Comb
 * subdomain:DOM_GridColoring
-* _hasSolutionConcept: Coloring, Tiling, LatticeGrid, ExhaustiveCheck
+* solutionConcept:1:TRM_Coloring,TRM_Tiling,TRM_LatticeGrid,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, UpperBoundWithoutExample
@@ -464,7 +464,7 @@ Atrodi visus iespējamos variantus un pamato, ka citu nav!
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: PrimeFactorization, PrimeNumbers, ExhaustiveCheck, PositiveIntegers
+* solutionConcept:1:TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_ExhaustiveCheck,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, CompleteEnumeration, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: UnstatedNumberSetAssumption, ExampleInsteadOfProof
@@ -514,7 +514,7 @@ Pierādīt, ka trijstūra $ABC$ divi leņk̦i ir vienādi!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: TriangleAngleSum, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -549,7 +549,7 @@ otrklasnieku. Cik varēja būt otrklasnieku?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSet, WalkPathCycle, HandshakeLemma, CountingSumRule
+* solutionConcept:1:TRM_FiniteSet,TRM_WalkPathCycle,TRM_HandshakeLemma,TRM_CountingSumRule
 * _readingDifficulty: medium
 * _hasReasoningMethod: DoubleCountingSameQuantityTwoWays, ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: DoubleCountingTheSameObject, IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -592,7 +592,7 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, PositiveIntegers, ArithmeticProgression, FiniteSet
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_ArithmeticProgression,TRM_FiniteSet
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: UnstatedNumberSetAssumption
@@ -626,7 +626,7 @@ ir divu skaitl!u, kas atrodas divos taisnstūros tieši zem tā, summa!
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: WholeIntegers, VariableExpression, LinearEquation, MagicConfiguration
+* solutionConcept:1:TRM_WholeIntegers,TRM_VariableExpression,TRM_LinearEquation,TRM_MagicConfiguration
 * _readingDifficulty: low
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -662,7 +662,7 @@ ka skaitlis $x(x+1)$ dalās ar $74$?
 
 * questionType:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, PrimeNumbers, EvenOddParity, MultiplesSet, CountingSumRule
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeNumbers,TRM_EvenOddParity,TRM_MultiplesSet,TRM_CountingSumRule
 * _readingDifficulty: low
 * _hasReasoningMethod: CoprimeFactorsDivisibility, PrimePropertiesAndUniqueness, DivisibilityByConsecutive
 * _hasReasoningMistake: WrongDivisibilityDirection, IncompleteResidueCases
@@ -704,7 +704,7 @@ Aprēḳināt $\sphericalangle ACB$, ja $AB=CM$!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum, TriangleCongruence
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum,TRM_TriangleCongruence
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, TriangleAngleSum, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -755,7 +755,7 @@ spēlētājas gājieniem?
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GamePosition, WinningLosingPositions, SymmetryStrategy, PositiveIntegers
+* solutionConcept:1:TRM_GamePosition,TRM_WinningLosingPositions,TRM_SymmetryStrategy,TRM_PositiveIntegers
 * _readingDifficulty: low
 * _hasReasoningMethod: ConstructiveExampleForExistence
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier, ConcreteToGeneralLeapInCombinatorialClaim
@@ -793,7 +793,7 @@ ka skaitlis $A$ ir **(A)** divciparu skaitlis; **(B)** viencipara skaitlis?
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DigitRepresentation, PositiveIntegers, ArithmeticProgression, ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitRepresentation,TRM_PositiveIntegers,TRM_ArithmeticProgression,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, UnstatedNumberSetAssumption
@@ -826,7 +826,7 @@ Aprēḳināt izteiksmes $\frac{20252024^{2}}{20252023^{2}+20252025^{2}-2}$ vēr
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: SquareOfSumIdentity, VariableExpression, RationalNumbers
+* solutionConcept:1:TRM_SquareOfSumIdentity,TRM_VariableExpression,TRM_RationalNumbers
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, SubstitutionForSimplification, UseStandardIdentities
 * _hasReasoningMistake: UnjustifiedCancellationOrCombination
@@ -859,7 +859,7 @@ Atrast vismazāko naturālo skaitli $N$, kam reizinājums $1 \cdot 2 \cdot 3 \cd
 * questionType:A:
 * questionType:B:
 * domain: NT
-* _hasSolutionConcept: DivisibilityRelation, PrimeFactorization, PrimeNumbers, OptimumProofStructure
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_PrimeNumbers,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: MissingBoundOrExample, NonCoprimeFactorDivisibility, ConfusingDivisorAndMultiple
@@ -907,7 +907,7 @@ Zināms, ka $BK=KL$. Pierādīt, ka trijstūris $ABC$ ir vienādsānu!
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, TriangleAngleSum
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_TriangleAngleSum
 * _readingDifficulty: low
 * _hasReasoningMethod: IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
@@ -952,7 +952,7 @@ ierakstīto skaitlu summa ir viena un tā pati!
 
 * questionType:
 * domain: Comb,Alg
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, Triangle, Rotation
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_Triangle,TRM_Rotation
 * _readingDifficulty: medium
 * _hasReasoningMethod: SymmetryStrategy
 * _hasReasoningMistake: ProofByExampleForUniversalClaim, FromSpecialToGeneral, RelyingOnDiagramAppearance
@@ -986,7 +986,7 @@ bumbiṇa krāsā $A$, kas atrodas pa kreisi no kādas bumbiṇas krāsā $B$
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: FiniteSequenceArrangement, Coloring, OptimumProofStructure, ExistenceVsUniversal, FiniteSet
+* solutionConcept:1:TRM_FiniteSequenceArrangement,TRM_Coloring,TRM_OptimumProofStructure,TRM_ExistenceVsUniversal,TRM_FiniteSet
 * _readingDifficulty: medium
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ContradictionForImpossibility
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching

@@ -916,9 +916,6 @@ eliozo:LV.AMO.2025.7.5 a eliozo:Problem ;
 eliozo:LV.AMO.2025.8.1 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "ArithmeticOperations",
-        "DigitRepresentation",
-        "PerfectSquares" ;
     eliozo:_questionType "QTY_ConstructExample",
         "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -946,10 +943,6 @@ eliozo:LV.AMO.2025.8.1 a eliozo:Problem ;
 eliozo:LV.AMO.2025.8.2 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "ParallelPerpendicular",
-        "Triangle",
-        "TriangleAngleSum",
-        "TriangleCongruence" ;
     eliozo:_questionType "QTY_FindValue" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -976,9 +969,6 @@ eliozo:LV.AMO.2025.8.2 a eliozo:Problem ;
 eliozo:LV.AMO.2025.8.3 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "NumberSequence",
-        "ParityInvariant" ;
     eliozo:_questionType "QTY_DecideExistence" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -1005,10 +995,6 @@ eliozo:LV.AMO.2025.8.3 a eliozo:Problem ;
 eliozo:LV.AMO.2025.8.4 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "CaseAnalysis",
-        "LinearInequality",
-        "OptimumProofStructure",
-        "PositiveIntegers" ;
     eliozo:_questionType "QTY_FindOptimal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
@@ -1035,9 +1021,6 @@ eliozo:LV.AMO.2025.8.4 a eliozo:Problem ;
 eliozo:LV.AMO.2025.8.5 a eliozo:Problem ;
     eliozo:_domainModel "gpt-6.1-terra" ;
     eliozo:_domainSource "domains/prompt-v1" ;
-    eliozo:_hasSolutionConcept "DigitRepresentation",
-        "DivisibilityRelation",
-        "DivisibilityRules" ;
     eliozo:_questionType "QTY_FindValue",
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
@@ -2100,6 +2083,9 @@ nebija lielāks par $1000000$, tad tas bija tieši $800000$. Tātad $3550$. gad�
 Saturna kosmiskās stacijas startēja tieši $21^3\\cdot 11^2=1120581$ starpplanētu lidojumi.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2025.8.1.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ArithmeticOperations,
+        eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_PerfectSquares ;
     eliozo:solutionID "SOLN.LV.AMO.2025.8.1.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2121,6 +2107,10 @@ $$
 $$</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2025.8.2.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_ParallelPerpendicular,
+        eliozo:TRM_Triangle,
+        eliozo:TRM_TriangleAngleSum,
+        eliozo:TRM_TriangleCongruence ;
     eliozo:solutionID "SOLN.LV.AMO.2025.8.2.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2150,6 +2140,10 @@ $$
 no kurienes iegūstam, ka $\\alpha=72^\\circ$. Tātad trijstūra $ABC$ leņķi ir $72^\\circ,72^\\circ,36^\\circ$.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2025.8.3.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_EvenOddParity,
+        eliozo:TRM_Invariant,
+        eliozo:TRM_NumberSequence ;
     eliozo:solutionID "SOLN.LV.AMO.2025.8.3.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2159,6 +2153,10 @@ Pierādīsim, ka tas (ne a) ne b) gadījumi) nav iespējams. Aplūkosim virknes 
 <p>Pierādīsim, ka tas (ne a) ne b) gadījumi) nav iespējams. Aplūkosim virknes locekļu desmitu ciparu (t.i. otro no labās puses). Katrā solī tas vai nu nemainās, vai arī palielinās par vienu (vai arī no $9$ mainās uz $0$), jo katrā solī virknei tiek pieskaitīts kāds skaitlis, kas ir mazāks par $10$. Tas nozīmē, ka kādā brīdī šis te desmitu cipars būs vienāds ar $9$. Tajā brīdī tas būs lielākais šī skaitļa cipars, un, tā kā $9$ ir nepāra skaitlis, tad, to pieskaitot, nākamajam skaitlim mainīsies paritāte. Tātad, neatkarīgi no $a_1$ vērtības, šajā virknē noteikti būs, gan pāra, gan nepāra skaitļi.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2025.8.4.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_CaseAnalysis,
+        eliozo:TRM_LinearInequality,
+        eliozo:TRM_OptimumProofStructure,
+        eliozo:TRM_PositiveIntegers ;
     eliozo:solutionID "SOLN.LV.AMO.2025.8.4.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1
@@ -2177,6 +2175,9 @@ Piezīme. 9.5. uzdevuma atrisinājumā ir parādīta metode, kas ļauj katrā re
 <p>Piezīme. 9.5. uzdevuma atrisinājumā ir parādīta metode, kas ļauj katrā reizē uznest vismaz $22{,}5$kg ķirbju.</p>"""@lv .
 
 eliozo:SOLN.LV.AMO.2025.8.5.SUB1 a eliozo:Solution ;
+    eliozo:solutionConcept eliozo:TRM_DigitRepresentation,
+        eliozo:TRM_DivisibilityRelation,
+        eliozo:TRM_DivisibilityRules ;
     eliozo:solutionID "SOLN.LV.AMO.2025.8.5.SUB1" ;
     eliozo:solutionNum 1 ;
     eliozo:solutionText """## Atrisinājums-1

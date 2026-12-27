@@ -1314,7 +1314,7 @@ Pierādīt, ka ap trijstūriem $DYO$ un $BXO$ apvilktās riņķa līnijas vēlre
 
 ## Atrisinājums-1
 
-![](LV.VOL.2026.12.3.png)
+![](LV.VOL.2026.12.3A.png)
 
 Tā kā $AE \parallel BD$, tad $ABDE$ ir vienādsānu trapece, tāpēc $AB = DE$. 
 Ievērosim, ka $\angle BAX = \angle BDC = \angle EDY = \alpha$ un 

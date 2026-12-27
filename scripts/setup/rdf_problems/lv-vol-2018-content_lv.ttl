@@ -73,7 +73,6 @@ eliozo:LV.VOL.2018.10.3 a eliozo:Problem ;
         "QTY_ProveUniversal" ;
     eliozo:_questionTypeModel "gpt-6.1-terra" ;
     eliozo:_questionTypeSource "questionTypes2-v2/prompt-v1" ;
-    eliozo:concepts eliozo:TRM-sum-of-digits ;
     eliozo:country "LV" ;
     eliozo:domain "NT" ;
     eliozo:event "LV.VOL.2018" ;
@@ -114,6 +113,7 @@ lielāks nekā $10$.</p>
     eliozo:questionType "QTY_ConstructExample",
         "QTY_Prove" ;
     eliozo:responseFormat "RSP_SolutionFull" ;
+    eliozo:statementConcept eliozo:TRM_DigitSum ;
     eliozo:subdomain eliozo:DOM_NumeralSystems ;
     eliozo:suffix "LV.VOL.2018.10" ;
     eliozo:suggestedGrade 10 ;

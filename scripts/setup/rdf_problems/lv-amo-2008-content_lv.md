@@ -9,7 +9,7 @@ virzienā, piemēram, no latviešu valodas uz lietuviešu valodu, bet ne otrādi
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: GraphConcept, DirectedGraph, WalkPathCycle, OptimumProofStructure
+* solutionConcept:1:TRM_GraphConcept,TRM_DirectedGraph,TRM_WalkPathCycle,TRM_OptimumProofStructure
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -49,7 +49,7 @@ skaitļi būtu ierakstīti tabulā tā, kā parādīts 2.zīm.
 
 * questionType:
 * domain:Alg
-* _hasSolutionConcept: Invariant, StateSpaceProcess, WholeIntegers
+* solutionConcept:1:TRM_Invariant,TRM_StateSpaceProcess,TRM_WholeIntegers
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, ConcreteToGeneralLeap
@@ -80,7 +80,7 @@ stūriem.
 
 * questionType:
 * domain:Geom
-* _hasSolutionConcept: LatticeGrid, PointLineSegmentRay
+* solutionConcept:1:TRM_LatticeGrid,TRM_PointLineSegmentRay
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, ProofByExampleForUniversalClaim
@@ -113,7 +113,7 @@ reizinājuma $k \times k$ ciparu summa ir $24$?
 
 * questionType:
 * domain:NT
-* _hasSolutionConcept: DigitSum, DigitRepresentation, DivisibilityRelation, DivisibilityRules, PerfectSquares, ExistenceVsUniversal
+* solutionConcept:1:TRM_DigitSum,TRM_DigitRepresentation,TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_PerfectSquares,TRM_ExistenceVsUniversal
 * _readingDifficulty: low
 * _hasReasoningMethod: DivisibilityRules, NumberConstruction
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -150,7 +150,7 @@ divus spēlētājus ar vienādiem iegūto punktu daudzumiem.
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: RationalNumbers, FiniteSet, PigeonholePrinciple, Invariant
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_PigeonholePrinciple,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: PigeonholePrincipleBasic, ContradictionForImpossibility, FixedInvariantNumeric
 * _hasReasoningMistake: MisusingPigeonholeWithWrongCounts, ConfusingNecessaryWithSufficientCondition
@@ -191,7 +191,7 @@ divos gadījumos:
 * questionType:A:
 * questionType:B:
 * domain:Alg
-* _hasSolutionConcept: EquationSystem, PositiveAndNegative, ArithmeticMean
+* solutionConcept:1:TRM_EquationSystem,TRM_PositiveAndNegative,TRM_ArithmeticMean
 * _readingDifficulty: medium
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, CountTheSameQuantityInTwoWays, CaseAnalysisBySignOrInterval
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete, ConcreteToGeneralLeap
@@ -228,7 +228,7 @@ rūtiņas? Griezumiem jāiet pa rūtiņu līnijām.
 * questionType:
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, DissectionIntoCongruent, LatticeGrid
+* solutionConcept:1:TRM_Tiling,TRM_DissectionIntoCongruent,TRM_LatticeGrid
 * _readingDifficulty: medium
 * _hasReasoningMethod:
 * _hasReasoningMistake: 
@@ -259,7 +259,7 @@ vai trīsciparu), kurā nav vienādu ciparu un kas dalās ar $3$.
 
 * questionType:
 * domain:NT
-* _hasSolutionConcept: DivisibilityRelation, DivisibilityRules, DigitRepresentation, DigitSum, ExhaustiveCheck
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_DigitSum,TRM_ExhaustiveCheck
 * _readingDifficulty: medium
 * _hasReasoningMethod: CompleteEnumeration, NumberConstruction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, IncompleteResidueCases, ExampleInsteadOfProof
@@ -292,7 +292,7 @@ no šiem reizinājumiem ar $A$. Kāda ir mazākā iespējamā $A$ vērtība?
 
 * questionType:QTY_FindOptimal
 * domain:Alg
-* _hasSolutionConcept: DigitProduct, FiniteSet, OptimumProofStructure, ProofByContradiction
+* solutionConcept:1:TRM_DigitProduct,TRM_FiniteSet,TRM_OptimumProofStructure,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: ProofByContradictionInAlgebra, NumericalEstimation
 * _hasReasoningMistake: ConcreteToGeneralLeap, WrongDirectionOfInequalityChain
@@ -335,7 +335,7 @@ ar $11,\ 12$ utt., uzrakstiet labāko no savām atrastajām.
 
 * questionType:
 * domain:Comb
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, DecisionTree
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DecisionTree
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, RuleOfSumDisjointCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingNecessaryWithSufficientCondition
@@ -372,10 +372,10 @@ pierakstu?
 <small>
 
 * seeAlso:LV.AMO.2007.7.1
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRules, DigitRepresentation, CaseAnalysis
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRules,TRM_DigitRepresentation,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: DivisibilityRules, LastDigitAnalysis, CompleteEnumeration
 * _hasReasoningMistake: PrimeOnePointConfusion, ExampleInsteadOfProof, MissingBoundOrExample
@@ -407,10 +407,10 @@ būt, ka ne $x$, ne $y$ nesatur savā pierakstā nevienu ciparu $0$?
 
 * topic:DivisibilityRulesLastDigits
 * topic:StandardIdentities
-* concepts:decimal-notation
+* statementConcept:TRM_DigitRepresentation
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, PrimeFactorization, DivisibilityRelation, LastDigit, DigitRepresentation
+* solutionConcept:1:TRM_PositiveIntegers,TRM_PrimeFactorization,TRM_DivisibilityRelation,TRM_LastDigit,TRM_DigitRepresentation
 * _readingDifficulty: low
 * _hasReasoningMethod: PrimeFactorization, LastDigitAnalysis, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof, WrongDivisibilityRule
@@ -447,7 +447,7 @@ $670 \leq n \leq 1339$.
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: Tree, FiniteSet, Invariant, ExistenceVsUniversal
+* solutionConcept:1:TRM_Tree,TRM_FiniteSet,TRM_Invariant,TRM_ExistenceVsUniversal
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExtremalElementArgument, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingNecessaryWithSufficientCondition, ConcreteToGeneralLeapInCombinatorialClaim
@@ -483,7 +483,7 @@ trijstūrī $ACE$ visas malas vienādas savā starpā.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleCongruence, Angle, Polygon
+* solutionConcept:1:TRM_Triangle,TRM_TriangleCongruence,TRM_Angle,TRM_Polygon
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AngleChasing, TriangleAngleSum
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, UnstatedDirectionAssumption, WrongAngleDecomposition
@@ -520,7 +520,7 @@ lai nevienam trijstūrim ar trim sarkanām virsotnēm visas malas nebūtu vienā
 
 * questionType:
 * domain: Geom,Comb
-* _hasSolutionConcept: Coloring, Triangle, FiniteSet, Invariant
+* solutionConcept:1:TRM_Coloring,TRM_Triangle,TRM_FiniteSet,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: ConstructiveExampleForExistence, PigeonholePrincipleGeneralized
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, DoubleCountingTheSameObject
@@ -558,7 +558,7 @@ Pierādīt, ka $x_{1}+x_{2}=x_{3}+x_{4}$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticEquation, VietasFormulas, ProofByContradiction
+* solutionConcept:1:TRM_QuadraticEquation,TRM_VietasFormulas,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities, VietasFormulas
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, CaseAnalysisIncomplete
@@ -587,7 +587,7 @@ Dots, ka $\frac{a}{b}=\frac{b}{c}=\frac{c}{a}$. Pierādīt, ka $a=b=c$.
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: RationalNumbers, EquationSystem
+* solutionConcept:1:TRM_RationalNumbers,TRM_EquationSystem
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: RootLossByDivisionByExpression, UnjustifiedCancellationOrCombination
@@ -622,10 +622,10 @@ $a_{1}+a_{2}+\ldots+a_{k}=n \cdot\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\ldots+\f
 * topic:DivisorNumberAndSum
 * topic:IntegerFactorization
 * topic:TelescopicSums
-* concepts:primes,series
+* statementConcept:TRM_PrimeNumbers,TRM_SumConcept
 * questionType:QTY_Prove
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, DivisibilityRelation, DivisorsSet
+* solutionConcept:1:TRM_PrimeNumbers,TRM_DivisibilityRelation,TRM_DivisorsSet
 * _readingDifficulty: low
 * _hasReasoningMethod: NumberConstruction
 * _hasReasoningMistake: ExampleInsteadOfProof, ConfusingDivisorAndMultiple
@@ -663,7 +663,7 @@ Pierādīt, ka $AD=BD$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: PointLineSegmentRay, Angle, TriangleCongruence, Triangle
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_TriangleCongruence,TRM_Triangle
 * _readingDifficulty: medium
 * _hasReasoningMethod: CongruentTriangles, AngleChasing, IsoscelesTriangleProperties, AuxiliaryLines
 * _hasReasoningMistake: WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition, RelyingOnDiagramAppearance
@@ -701,7 +701,7 @@ turnīra noslēgumā ir visvairāk punktu.)
 
 * questionType:
 * domain: Comb
-* _hasSolutionConcept: GraphConcept, OptimumProofStructure, RationalNumbers
+* solutionConcept:1:TRM_GraphConcept,TRM_OptimumProofStructure,TRM_RationalNumbers
 * _readingDifficulty: high
 * _hasReasoningMethod: BoundPlusMatchingConstructionForOptimum, ConstructiveExampleForExistence, AveragingArgumentForExistenceOfElement
 * _hasReasoningMistake: MissingConstructionPartInOptimalProblems, ConfusingNecessaryWithSufficientCondition
@@ -738,7 +738,7 @@ gadīties, ka tieši $23$ no šiem skaitļiem (ne vairāk un ne mazāk) dalās a
 
 * questionType:QTY_Decide
 * domain:Comb
-* _hasSolutionConcept: DigitRepresentation, DigitSum, DivisibilityRules, DivisibilityRelation, ProofByContradiction
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_DivisibilityRules,TRM_DivisibilityRelation,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ProofByContradiction, DivisibilityRules
 * _hasReasoningMistake: WrongDivisibilityRule, ExampleInsteadOfProof
@@ -776,7 +776,7 @@ grafiki?
 
 * questionType:
 * domain: Alg
-* _hasSolutionConcept: QuadraticFunction, FunctionConcept, FunctionComposition, CoordinatePlane
+* solutionConcept:1:TRM_QuadraticFunction,TRM_FunctionConcept,TRM_FunctionComposition,TRM_CoordinatePlane
 * _readingDifficulty: medium
 * _hasReasoningMethod: ParameterizedInvariantValue, UseFunctionGraphForRootsAndComparisons
 * _hasReasoningMistake: 
@@ -807,7 +807,7 @@ Pierādīt, ka $MX \perp NY$.
 
 * questionType:
 * domain: Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, ParallelPerpendicular, Angle
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_ParallelPerpendicular,TRM_Angle
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleAtCenterAndCircumference, TriangleAngleSum, AngleChasing
 * _hasReasoningMistake: WrongAngleDecomposition, RelyingOnDiagramAppearance, ConflatingPropertyAndCriterion
@@ -844,10 +844,10 @@ grupai. Kāds ir mazākais iespējamais grupu skaits?
 
 <small>
 
-* concepts:groups
+* statementConcept:TRM_SetPartition
 * questionType:QTY_FindOptimal
 * domain:NT,Comb
-* _hasSolutionConcept: PositiveIntegers, DivisibilityRelation, PrimeFactorization, SetPartition, PigeonholePrinciple, Invariant
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DivisibilityRelation,TRM_PrimeFactorization,TRM_SetPartition,TRM_PigeonholePrinciple,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: PigeonholeInNT, PrimeFactorization, BoundingArgument
 * _hasReasoningMistake: MissingBoundOrExample, WrongDivisibilityDirection, ExampleInsteadOfProof
@@ -896,7 +896,7 @@ mala pieder
 * questionType:A:
 * questionType:B:
 * domain: Comb
-* _hasSolutionConcept: LatticeGrid, ParityInvariant, ProofByContradiction, Invariant
+* solutionConcept:1:TRM_LatticeGrid,TRM_EvenOddParity,TRM_Invariant,TRM_ProofByContradiction
 * _readingDifficulty: high
 * _hasReasoningMethod: ContradictionForImpossibility, FixedInvariantNumeric, ConstructiveExampleForExistence
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition, IncompleteCaseAnalysisInCombinatorialBranching
@@ -932,7 +932,7 @@ ar $10\ 000\ 001$?
 <small>
 
 * seeAlso:LV.AMO.2007.10.1
-* concepts:divisibility
+* statementConcept:TRM_DivisibilityRelation
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideExistence
@@ -1140,7 +1140,7 @@ Atrast visas tādas funkcijas $f$ un pierādīt, ka citu bez Jūsu atrastajām n
 
 <small>
 
-* concepts:function,equation
+* statementConcept:TRM_FunctionConcept,TRM_FunctionalEquationConcept
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll
@@ -1194,7 +1194,7 @@ dalītāji, ja $n$ - pāra skaitlis?
 
 <small>
 
-* concepts:divisors
+* statementConcept:TRM_DivisorsSet
 * questionType:A: QTY_Decide
 * questionType:B: QTY_Decide
 * domain:NT
@@ -1372,7 +1372,7 @@ c. katras daļas visu skaitļu vidējais aritmētiskais arī piederētu šai da�
 
 <small>
 
-* concepts:arithmetic-mean
+* statementConcept:TRM_ArithmeticMean
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll
@@ -1451,7 +1451,7 @@ pārējiem skaitļiem?
 
 <small>
 
-* concepts:divisibility,square-Alg
+* statementConcept:TRM_DivisibilityRelation,TRM_PerfectSquares
 * questionType:QTY_Decide
 * domain:NT
 * _questionType: QTY_DecideExistence

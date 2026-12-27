@@ -16,7 +16,7 @@ dzeltenas, bet pārējās- zilas. Aprēķini:
 * questionType:B: QTY_FindAll
 * questionType:C: QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, FiniteSet, Coloring, DirectProportion
+* solutionConcept:1:TRM_RationalNumbers,TRM_FiniteSet,TRM_Coloring,TRM_DirectProportion
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem
@@ -54,7 +54,7 @@ gadīties, ka viens skaitlis ir tieši trīs reizes lielāks nekā otrs skaitlis
 * topic:IntegerCongruence
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, LastDigit
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_LastDigit
 * _readingDifficulty: low
 * _hasReasoningMethod: LastDigitAnalysis, CompleteEnumeration
 * _hasReasoningMistake: ExampleInsteadOfProof
@@ -92,8 +92,8 @@ nekā otra mala.
 * topic:Rectangles
 * questionType:QTY_FindAll
 * domain:Geom
-* concepts:rectangle,area,perimeter
-* _hasSolutionConcept: Rectangle, PositiveIntegers, LinearEquation, EquationSystem
+* statementConcept:TRM_Rectangle,TRM_AreaConcept,TRM_PerimeterConcept
+* solutionConcept:1:TRM_Rectangle,TRM_PositiveIntegers,TRM_LinearEquation,TRM_EquationSystem
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, CaseAnalysis
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition
@@ -144,7 +144,7 @@ būt pagrieztas jebkurā stāvoklī)?
 * questionType:QTY_FindOptimal
 * domain:Geom
 * subdomain:DOM_GridCut
-* _hasSolutionConcept: Tiling, LatticeGrid, OptimumProofStructure
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: AreaInvarianceAndDecomposition
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim
@@ -178,8 +178,8 @@ trīs, gan kā divu dažādu divciparu naturālu skaitļu reizinājumu?
 * questionType:A: QTY_FindOptimal
 * questionType:B: QTY_FindOptimal
 * domain:NT
-* concepts:product
-* _hasSolutionConcept: DivisibilityRelation, PositiveIntegers, ExhaustiveCheck, OptimumProofStructure
+* statementConcept:TRM_ProductConcept
+* solutionConcept:1:TRM_DivisibilityRelation,TRM_PositiveIntegers,TRM_ExhaustiveCheck,TRM_OptimumProofStructure
 * _readingDifficulty: low
 * _hasReasoningMethod: BoundingArgument, NumberConstruction
 * _hasReasoningMistake: MissingBoundOrExample, UnstatedNumberSetAssumption
@@ -222,7 +222,7 @@ pašai palika $1$ metrs makšķerauklas. Cik gara bija makšķeraukla pašā sā
 
 * questionType:QTY_FindAll
 * domain:Alg
-* _hasSolutionConcept: RationalNumbers, LinearEquation
+* solutionConcept:1:TRM_RationalNumbers,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues
@@ -256,7 +256,7 @@ reizinājumi abās grupās ir vienādi?
 
 * questionType:QTY_Decide
 * domain:NT
-* _hasSolutionConcept: PrimeNumbers, PrimeFactorization, SetPartition
+* solutionConcept:1:TRM_PrimeNumbers,TRM_PrimeFactorization,TRM_SetPartition
 * _readingDifficulty: medium
 * _hasReasoningMethod: PrimePropertiesAndUniqueness, PrimeFactorization, ProofByContradiction
 * _hasReasoningMistake: 
@@ -293,7 +293,7 @@ Atbildi pamatot!
 
 * questionType:QTY_Decide
 * domain:Alg
-* _hasSolutionConcept: VariableExpression, LinearEquation, LinearInequality
+* solutionConcept:1:TRM_VariableExpression,TRM_LinearEquation,TRM_LinearInequality
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, EquivalentTransformationsOfEquationsAndInequalities, NumericalEstimation
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, WrongDirectionOfInequalityChain
@@ -331,7 +331,7 @@ Aprēķināt iekšējā taisnstūra perimetru!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: PointLineSegmentRay, Polygon, QuadrilateralFamilies, Invariant
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Polygon,TRM_QuadrilateralFamilies,TRM_Invariant
 * _readingDifficulty: medium
 * _hasReasoningMethod: AuxiliaryLines
 * _hasReasoningMistake: RelyingOnDiagramAppearance, FromSpecialToGeneral
@@ -370,7 +370,7 @@ iespējamais!
 
 * questionType:QTY_FindOptimal
 * domain:Geom
-* _hasSolutionConcept: Tiling, LatticeGrid, OptimumProofStructure, CaseAnalysis
+* solutionConcept:1:TRM_Tiling,TRM_LatticeGrid,TRM_OptimumProofStructure,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -401,13 +401,13 @@ garums, ja $ED=4~\mathrm{cm}$ un $DC=5~\mathrm{cm}$ ?
 
 <small>
 
-* concepts:triangle,height,median
+* statementConcept:TRM_Triangle,TRM_TriangleSpecialLines
 * questionType:QTY_FindAll
 * domain:Geom
 * method:MTH_ExhaustiveAlgorithms
 * subdomain:DOM_Triangles
 * topic:TriangleSides
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, CaseAnalysis
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis, ProofByContradiction
 * _hasReasoningMistake: SkippingCaseAnalysis, UnstatedDirectionAssumption, RelyingOnDiagramAppearance
@@ -460,7 +460,8 @@ $$a \cdot(3a+5b) \cdot 7b=7654321$$?
 * domain:NT
 * subdomain:DOM_Divisibility
 * method:MTH_ContradictionForExistence
-* _hasSolutionConcept: WholeIntegers, EvenOddParity, ProofByContradiction
+* solutionConcept:1:TRM_WholeIntegers,TRM_EvenOddParity,TRM_ProofByContradiction
+* solutionConcept:2:TRM_EvenOddParity,TRM_ProofByContradiction
 * _readingDifficulty: low
 * _hasReasoningMethod: ParityArgument, ProofByContradiction
 * _hasReasoningMistake: 
@@ -515,7 +516,7 @@ Visām skrūvēm svars ir vienāds, visām naglām arī.
 * subdomain:DOM_Inequalities
 * topic:InequalitiesEquivalentTransformations
 * topic:InequalityProvingStronger
-* _hasSolutionConcept: TruthTellersAndLiars, CaseAnalysis, RationalNumbers
+* solutionConcept:1:TRM_TruthTellersAndLiars,TRM_CaseAnalysis,TRM_RationalNumbers
 * _readingDifficulty: medium
 * _hasReasoningMethod: NumericalEstimation, ProofByContradictionInAlgebra, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: WrongDirectionOfInequalityChain, CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem
@@ -578,7 +579,8 @@ Atrodiet visas iespējamās vērtības un pamatojiet, ka citu nav!
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:FormingEquations
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, VariableExpression
+* solutionConcept:1:TRM_MagicConfiguration,TRM_VariableExpression
+* solutionConcept:2:TRM_MagicConfiguration,TRM_VariableExpression
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete
@@ -626,7 +628,7 @@ līnijām.)
 * method:MTH_PigeonholePrincipleGeneralized
 * topic:CentralSymmetry
 * topic:SquareGridCutting
-* _hasSolutionConcept: LatticeGrid, Tiling, FiniteSet, OptimumProofStructure
+* solutionConcept:1:TRM_LatticeGrid,TRM_Tiling,TRM_FiniteSet,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: CaseAnalysis
 * _hasReasoningMistake: UpperBoundWithoutExample, ProofByExampleForUniversalClaim, FromSpecialToGeneral
@@ -664,9 +666,10 @@ Kurš skaitlis lielāks -- sākotnējais vai iegūtais?
 * topic:NumericAlgorithms
 * questionType:QTY_FindAll
 * domain:NT
-* concepts:decimal-fractions
+* statementConcept:TRM_RationalNumbers
 * subdomain:DOM_DigitManipulation
-* _hasSolutionConcept: RationalNumbers, DigitRepresentation, PeriodicSequence, DivisionWithRemainder
+* solutionConcept:1:TRM_RationalNumbers,TRM_DigitRepresentation,TRM_PeriodicSequence,TRM_DivisionWithRemainder
+* solutionConcept:2:TRM_RationalNumbers,TRM_DigitRepresentation,TRM_PeriodicSequence
 * _readingDifficulty: medium
 * _hasReasoningMethod: PeriodicSequence
 * _hasReasoningMistake: 
@@ -722,7 +725,8 @@ to pirmo ciparu, samazinās $15$ reizes!
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_SpecialNumbers
-* _hasSolutionConcept: PositiveIntegers, DigitRepresentation, DivisibilityRelation, PrimeNumbers
+* solutionConcept:1:TRM_PositiveIntegers,TRM_DigitRepresentation,TRM_DivisibilityRelation
+* solutionConcept:2:TRM_DigitRepresentation,TRM_DivisibilityRelation
 * _readingDifficulty: medium
 * _hasReasoningMethod: PositionalNotation, PrimeFactorization, PrimePropertiesAndUniqueness
 * _hasReasoningMistake: WrongDivisibilityDirection, WrongDivisibilityRule
@@ -772,7 +776,7 @@ ka, izvēloties jebkurus $5$ punktus, tie būs savienoti ar vismaz $3$ šķautn�
 * subdomain:DOM_Graphs
 * topic:Subgraphs
 * method:MTH_ExhaustiveAlgorithms
-* _hasSolutionConcept: GraphConcept, VertexDegree, CaseAnalysis
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_CaseAnalysis
 * _readingDifficulty: medium
 * _hasReasoningMethod: ExhaustiveEnumerationOfCases
 * _hasReasoningMistake: IncompleteCaseAnalysisInCombinatorialBranching, ConfusingExistenceVsUniversalityQuantifier
@@ -822,7 +826,7 @@ $\sphericalangle ABC$ un $\sphericalangle CDE$ ir lielāks?
 * topics:SimilarShapes
 * topics:RotationBy90
 * method:MTH_AugmentationWithNewElements
-* _hasSolutionConcept: PointLineSegmentRay, Angle, Triangle, TriangleCongruence, LatticeGrid
+* solutionConcept:1:TRM_PointLineSegmentRay,TRM_Angle,TRM_Triangle,TRM_TriangleCongruence,TRM_LatticeGrid
 * _readingDifficulty: low
 * _hasReasoningMethod: CongruentTriangles, IsoscelesTriangleProperties, AuxiliaryLines, AngleChasing
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongTriangleSimilarityOrCongruence, WrongAngleDecomposition
@@ -873,7 +877,8 @@ ierakstīts skaitlis **(A)** $7$, **(B)** $17$?
 * questionType:B:
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, EquationSystem, ProofByContradiction
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem,TRM_ProofByContradiction
+* solutionConcept:2:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_ProofByContradiction
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, ProofByContradictionInAlgebra
 * _hasReasoningMistake: IncorrectTranslationOfWordProblem, UncheckedConsistencyOfFoundValues, ConcreteToGeneralLeap
@@ -934,7 +939,7 @@ kvadrāts (skat. 10.zīm.). Aprēķināt iekrāsoto daļu laukumu summu!
 * topic:RotationByAnyAngle
 * topic:RegroupingAreas
 * topic:CircleArea
-* _hasSolutionConcept: Polygon, CircleAndDisk, PythagoreanTheorem
+* solutionConcept:1:TRM_Polygon,TRM_CircleAndDisk,TRM_PythagoreanTheorem
 * _readingDifficulty: low
 * _hasReasoningMethod: AreaInvarianceAndDecomposition, PythagoreanTheorem
 * _hasReasoningMistake: RelyingOnDiagramAppearance, AreaWithoutPosition
@@ -973,14 +978,14 @@ var izveidot no šiem cipariem, summa ir $1276$. Atrast dotos četrus ciparus!
 
 <small>
 
-* concepts:sum
+* statementConcept:TRM_SumConcept
 * questionType:QTY_FindAll
 * domain:NT
 * subdomain:DOM_NumericSets
 * topic:StandardCombinatorialNumbers
 * topic:NotationPolynomial
 * topic:FormingEquations
-* _hasSolutionConcept: DigitRepresentation, DigitSum, CountingProductRule, LinearEquation
+* solutionConcept:1:TRM_DigitRepresentation,TRM_DigitSum,TRM_CountingProductRule,TRM_LinearEquation
 * _readingDifficulty: low
 * _hasReasoningMethod: PositionalNotation, CompleteEnumeration
 * _hasReasoningMistake: 
@@ -1018,7 +1023,7 @@ Zināms, ka $AC \| PQ$. Aprēķināt $\sphericalangle BAC$ vērtību!
 
 * questionType:QTY_FindAll
 * domain:Geom
-* _hasSolutionConcept: Triangle, TriangleSpecialLines, Angle, CircleAndDisk, ParallelPerpendicular
+* solutionConcept:1:TRM_Triangle,TRM_TriangleSpecialLines,TRM_Angle,TRM_CircleAndDisk,TRM_ParallelPerpendicular
 * _readingDifficulty: medium
 * _hasReasoningMethod: AngleChasing, CyclicQuadrilateral, ParallelLinesAngleProperties, TriangleAngleSum, AngleAtCenterAndCircumference, IsoscelesTriangleProperties
 * _hasReasoningMistake: RelyingOnDiagramAppearance, WrongAngleDecomposition, UnstatedDirectionAssumption
@@ -1071,7 +1076,7 @@ mazākais skaitlis, kas var būt ierakstīts tabulas centrālajā rūtiņā?
 * domain:Alg
 * subdomain:DOM_MagicConfigurations
 * topic:FormingEquations
-* _hasSolutionConcept: MagicConfiguration, PositiveIntegers, EquationSystem, OptimumProofStructure
+* solutionConcept:1:TRM_MagicConfiguration,TRM_PositiveIntegers,TRM_EquationSystem,TRM_OptimumProofStructure
 * _readingDifficulty: medium
 * _hasReasoningMethod: IntroduceVariablesAndFormEquation, ExpressOneUnknownThroughAnother, EquivalentTransformationsOfEquationsAndInequalities, BruteForceCheckOverFiniteSet
 * _hasReasoningMistake: UncheckedConsistencyOfFoundValues, CaseAnalysisIncomplete, IncorrectTranslationOfWordProblem
@@ -1129,7 +1134,7 @@ marsiešiem var būt $2014$?
 * domain:Comb
 * subdomain:DOM_Graphs
 * topic:DoubleCounting
-* _hasSolutionConcept: GraphConcept, VertexDegree, DivisibilityRelation, Invariant
+* solutionConcept:1:TRM_GraphConcept,TRM_VertexDegree,TRM_DivisibilityRelation,TRM_Invariant
 * _readingDifficulty: high
 * _hasReasoningMethod: FixedInvariantNumeric, ContradictionForImpossibility
 * _hasReasoningMistake: ConfusingExistenceVsUniversalityQuantifier, ConfusingNecessaryWithSufficientCondition
@@ -1272,7 +1277,7 @@ aprēķināja to summu. Kāds lielākais skaits no šīm summām var būt pirmsk
 * topic:TreeTraversalBacktracking
 * questionType:QTY_FindOptimal
 * domain:NT
-* concepts:sum,primes
+* statementConcept:TRM_SumConcept,TRM_PrimeNumbers
 * _questionType: QTY_FindOptimal
 * _questionTypeSource: questionTypes2-v2/prompt-v1
 * _questionTypeModel: gpt-6.1-terra
@@ -1456,7 +1461,7 @@ $a_{1}=1000$.
 
 <small>
 
-* concepts:sequence
+* statementConcept:TRM_NumberSequence
 * questionType:QTY_FindAll
 * domain:Alg
 * method:MTH_InductionWithStepOne
@@ -1554,7 +1559,7 @@ skaitļa kvadrāts!
 
 <small>
 
-* concepts:product,square-Alg
+* statementConcept:TRM_ProductConcept,TRM_PerfectSquares
 * questionType:QTY_Prove
 * domain:NT
 * _questionType: QTY_ProveUniversal
@@ -1690,7 +1695,7 @@ Atrast visus pirmskaiţuus $p$, kuriem $p^{4}-6$ arī ir pirmskaitlis!
 <small>
 
 
-* concepts:primes
+* statementConcept:TRM_PrimeNumbers
 * questionType:QTY_FindAll
 * domain:NT
 * _questionType: QTY_FindAll

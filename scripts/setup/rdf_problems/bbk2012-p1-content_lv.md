@@ -2551,7 +2551,7 @@ tad abas iegūtās $N$ vērtības apmierina uzdevuma nosacījumus.
 
 
 
-# <lo-sample/>BBK2012.P1.72
+# <lo-sample/> BBK2012.P1.72
 
 Atrodiet visas tādas naturālu skaitļu virknes $(a_n)$, 
 kurām izpildās sekojošas īpašības:
@@ -2565,7 +2565,7 @@ b. visiem naturāliem $m$ un $n$ starpība $a_m - a_n$ dalās ar $m-n$.
 
 * questionType:QTY_FindAll
 * domain:NT
-* concepts:square-root
+* statementConcept:TRM_SquareRoot
 
 </small>
 
@@ -4805,7 +4805,7 @@ Pietiek uzrādīt vienu šādu $1328$ skaitļu komplektu.
 * questionType:QTY_ConstructExample
 * domain:NT
 * topic:SequencePeriodicity
-* concepts:mutual-primes,gcd
+* statementConcept:TRM_CoprimeIntegers,TRM_GCD
 
 </small>
 

@@ -720,7 +720,7 @@ Ievērojam, ka $KO=OM+MK=3MK=\\frac{a}{4}$, no kurienes $MK=\\frac{a}{12}$.
 
 Tātad $AM=AK+MK=\\frac{a}{4}+\\frac{a}{12}=\\frac{a}{3}$.
 
-![](LV.vol.2022.10.2A.png)"""@lv ;
+![](LV.VOL.2022.10.2A.png)"""@lv ;
     eliozo:solutionTextHtml """<h2>Atrisinājums-1</h2>
 <p>Nogriežņu $CD$ un $CE$ krustpunktus ar $AB$ apzīmējam attiecīgi ar $M$ un $N$ 
 (skat. 5.att.) un apzīmējam $AB=AC=CB=a$. No simetrijas izriet, ka $AM=NB$, 
@@ -740,7 +740,7 @@ leņķi un krustleņķi). Tā kā līdzīgos trijstūros atbilstošās malas ir
 proporcionālas un $\\frac{CO}{KD}=2$, tad arī $\\frac{OM}{MK}=2$ jeb $OM=2MK$.</p>
 <p>Ievērojam, ka $KO=OM+MK=3MK=\\frac{a}{4}$, no kurienes $MK=\\frac{a}{12}$.</p>
 <p>Tātad $AM=AK+MK=\\frac{a}{4}+\\frac{a}{12}=\\frac{a}{3}$.</p>
-<p><img alt="" src="LV.vol.2022.10.2A.png" /></p>"""@lv .
+<p><img alt="" src="LV.VOL.2022.10.2A.png" /></p>"""@lv .
 
 eliozo:SOLN.LV.VOL.2022.10.3.SUB1 a eliozo:Solution ;
     eliozo:solutionID "SOLN.LV.VOL.2022.10.3.SUB1" ;
