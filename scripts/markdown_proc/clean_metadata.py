@@ -17,7 +17,7 @@ questionType may be given per sub-part ("* questionType:A: QTY_FindAll",
 "* _questionType:A: QTY_FindAll"); then each sub-part is compared separately,
 and different sub-parts on the two sides are a mismatch. An LLM value that is a
 subtype of the human one (QTY_DecideExistence for QTY_Decide, per
-questionTypes2.csv) is consistent: not a mismatch, but kept, as it is more precise.
+skos-questionTypes.csv) is consistent: not a mismatch, but kept, as it is more precise.
 """
 
 import csv
@@ -32,12 +32,12 @@ PROPERTY_RE = re.compile(r'^\s*\*\s*(_?)([A-Za-z][\w-]*)\s*:(.*)$')
 RUBRIC_PROPERTIES = {'questionType'}
 RUBRIC_VALUE_RE = re.compile(r'^\s*([A-Za-z0-9]{1,2})\s*:(.*)$')
 QUESTION_TYPES_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'setup', 'resources',
-                                  'questionTypes2.csv')
+                                  'skos-questionTypes.csv')
 _question_type_parents = None
 
 
 def _parents():
-    """questionType label -> its group label (QTY_FindAll -> QTY_Find), from questionTypes2.csv."""
+    """questionType label -> its group label (QTY_FindAll -> QTY_Find), from skos-questionTypes.csv."""
     global _question_type_parents
     if _question_type_parents is None:
         _question_type_parents = {}

@@ -110,8 +110,8 @@ class MetadataUtils:
 
 
     def _load_question_types(self):
-        """The questionType values to choose from: the QTY_ leaves (L2 != 0) of questionTypes2.csv."""
-        csv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'setup', 'resources', 'questionTypes2.csv')
+        """The questionType values to choose from: the QTY_ leaves (L2 != 0) of skos-questionTypes.csv."""
+        csv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'setup', 'resources', 'skos-questionTypes.csv')
         import csv
         with open(csv_path, 'r', encoding='utf-8') as f:
             return [row for row in csv.DictReader(f)

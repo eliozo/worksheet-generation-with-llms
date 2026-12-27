@@ -7,6 +7,9 @@ import re
 import rdflib
 import requests
 import urllib3
+
+from scripts.rdfgen.csv_to_question_types import question_types_graph, read_rows
+
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 eliozo_ns = "http://www.dudajevagatve.lv/eliozo#"
@@ -22,12 +25,11 @@ def getGoogleSpreadsheet(url_spreadsheet, csv_file_name): # Funkcija, kas iegūs
         file.write(response.content)
 
 # The Google Sheets behind these exports have gained columns over time
-# (TitleEn, DescriptionEn, SeeAlso, ...) and "questions" gained a second level
-# column, so column positions cannot be hard-coded. Resolve them from the
+# (TitleEn, DescriptionEn, SeeAlso, ...), so column positions cannot be hard-coded. Resolve them from the
 # header row instead, falling back to the historic fixed layout.
 LEVEL_COLUMN = re.compile(r'^L\d+$')
 
-HISTORIC_LEVEL_COUNT = {'topics': 5, 'domains': 3, 'methods': 2, 'questions': 1, 'concepts': 2}
+HISTORIC_LEVEL_COUNT = {'topics': 5, 'domains': 3, 'methods': 2, 'concepts': 2}
 
 
 def resolveColumns(header, class_name):
@@ -186,13 +188,6 @@ def addToRdfGraph(g, class_name, numeric_id, topicID, topicDescription, prefLabe
             'name': 'domainName',
             'class': 'Domain'
         },
-        'questions': {
-            'number': 'questionNumber', 
-            'id': 'questionID', 
-            'description': 'questionDescription', 
-            'name': 'questionName', 
-            'class': 'Question'
-        },
         'concepts': {
             'number': 'conceptNumber',
             'id': 'conceptID',
@@ -242,6 +237,10 @@ def addToRdfGraph(g, class_name, numeric_id, topicID, topicDescription, prefLabe
 
 def produceCSVtoRDF(csv_file_name, out_file, class_name): # Pārveido CSV failu par RDF failu
     global SKOS
+    if class_name == 'questionTypes':
+        # This sheet has texts in two languages and more columns than the others
+        question_types_graph(read_rows(csv_file_name), class_name).serialize(destination=out_file)
+        return
     g = rdflib.Graph()
     g.bind("skos", SKOS)
     g.bind("eliozo", eliozo_ns)

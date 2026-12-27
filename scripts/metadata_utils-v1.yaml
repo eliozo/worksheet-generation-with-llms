@@ -8,7 +8,7 @@
 #   {solution_text}    the problem's solution(s)
 #   {title}            problem ID, e.g. LV.AMO.2024.7.5
 #   {domain}           the problem's first domain (Alg, Comb, Geom, NT; default Comb)
-#   {question_types}   question types: the QTY_ leaves of setup/resources/questionTypes2.csv
+#   {question_types}   question types: the QTY_ leaves of setup/resources/skos-questionTypes.csv
 #   {subdomains}       subdomains from setup/resources/skos-domains.csv
 #   {concepts}         setup/resources/concepts.csv
 #   {domain_methods}   setup/reasoning_methods/<domain>_reasoning_methods.md
@@ -30,7 +30,7 @@
 # do not use commas in it.
 
 questionType:
-  # questionTypes2.csv (question types v2) with this prompt, version 1
+  # skos-questionTypes.csv (question types v2) with this prompt, version 1
   judgement_source: questionTypes2-v2/prompt-v1
   system: |
     Atbildi tikai ar derīgu JSON objektu, piemēram:

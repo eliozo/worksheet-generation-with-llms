@@ -277,7 +277,7 @@ class EliozoClient:
 
     def metadata_to_turtle(self, url, property, output):
         print(f"called metadata_to_turtle({url, property, output})")
-        if property in ['topics', 'methods', 'domains', 'questions', 'concepts']:
+        if property in ['topics', 'methods', 'domains', 'questionTypes', 'concepts']:
             exporter = CsvToSkos(url, property)
             exporter.export_to_turtle(output)
         elif property in ['olympiads', 'sources']:
@@ -289,9 +289,8 @@ class EliozoClient:
         elif property in ['problemsru']:
             exporter = CsvToProblemsru(url)
             exporter.export_to_turtle(output)
-        elif property in ['questionTypes', 'responseTypes']:
-            # Question types (L1, L2 hierarchy) or response formats (flat, L1 only);
-            # a local CSV file or a published CSV URL
+        elif property in ['responseTypes']:
+            # Response formats (flat, L1 only); a local CSV file or a published CSV URL
             exporter = CsvToQuestionTypes(url, property)
             exporter.export_to_turtle(output)
         else:
@@ -606,7 +605,7 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY):
 
         'metadata-to-turtle': {
             'url': 'Link to a Google Docs file',
-            'property': 'topics, methods, domains, questions, questionTypes, responseTypes, concepts, olympiads, sources, videos, problemsru',
+            'property': 'topics, methods, domains, questionTypes, responseTypes, concepts, olympiads, sources, videos, problemsru',
             'turtle': 'Path to save RDF (Turtle format)',
             '--reference': HELP_REFERENCE 
         },

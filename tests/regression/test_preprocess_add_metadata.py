@@ -119,7 +119,7 @@ def test_default_model_comes_from_the_environment(monkeypatch):
 def test_question_type_prompt_and_answer_check():
     utils = MetadataUtils('test')
     labels = [row['Label'] for row in utils.question_types]
-    # The QTY_ leaves of questionTypes2.csv: no group types (L2 = 0), no response formats
+    # The QTY_ leaves of skos-questionTypes.csv: no group types (L2 = 0), no response formats
     assert labels == ['QTY_FindAll', 'QTY_FindValue', 'QTY_FindOptimal', 'QTY_ConstructExample',
                       'QTY_ConstructProcedure', 'QTY_ProveExistence', 'QTY_ProveUniversal',
                       'QTY_DecideExistence', 'QTY_DecideUniversal', 'QTY_DecideWinner']
