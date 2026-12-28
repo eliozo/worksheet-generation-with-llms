@@ -34,14 +34,14 @@ SOURCES = [
     (METADATA_WORKBOOK.format(gid=1895950034), "olympiads",  "resources/list-olympiads.ttl"),
     (METADATA_WORKBOOK.format(gid=1391589989), "sources",    "resources/list-sources.ttl"),
     (METADATA_WORKBOOK.format(gid=162444293), "concepts",   "resources/skos-concepts.ttl"),
-    (METADATA_WORKBOOK.format(gid=1619668403), "problemsru", "resources/list-problemsru.ttl"),
+    (METADATA_WORKBOOK.format(gid=1444212506), "problemsru", "resources/skos-problemsru.ttl"),
+    (METADATA_WORKBOOK.format(gid=1391678755), "models",     "resources/models.ttl"),
     (VIDEO_WORKBOOK.format(gid=0), "videos", "resources/list-videos.ttl"),
 ]
 
 # Published METADATA_WORKBOOK tabs that have no exporter yet, kept here so the
 # gids are not lost:
 #   hintTypes -> gid=964486517
-#   models    -> gid=1391678755
 #   concepts  -> gid=1549620638  (the previous list, replaced by gid=162444293)
 #   questions -> gid=1929564498  (the legacy question types, replaced by questionTypes, gid=870728913)
 

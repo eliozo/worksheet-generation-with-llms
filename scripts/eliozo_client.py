@@ -38,6 +38,7 @@ from scripts.rdfgen.csv_to_skos import CsvToSkos
 from scripts.rdfgen.csv_to_table import CsvToTable
 from scripts.rdfgen.csv_to_nested_table import CsvToNestedTable
 from scripts.rdfgen.csv_to_problemsru import CsvToProblemsru
+from scripts.rdfgen.csv_to_models import CsvToModels
 from scripts.problem_markdown_parser import ProblemMarkdownParser
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -287,6 +288,9 @@ class EliozoClient:
             exporter.export_to_turtle(output)
         elif property in ['problemsru']:
             exporter = CsvToProblemsru(url)
+            exporter.export_to_turtle(output)
+        elif property in ['models']:
+            exporter = CsvToModels(url)
             exporter.export_to_turtle(output)
         else:
             print(f"Unknown metadata property '{property}'", file=sys.stderr)
@@ -600,7 +604,7 @@ def main(WEAVIATE_URL, WEAVIATE_API_KEY, OPENAI_API_KEY):
 
         'metadata-to-turtle': {
             'url': 'Link to a Google Docs file',
-            'property': 'topics, methods, domains, questionTypes, responseTypes, concepts, olympiads, sources, videos, problemsru',
+            'property': 'topics, methods, domains, questionTypes, responseTypes, concepts, models, olympiads, sources, videos, problemsru',
             'turtle': 'Path to save RDF (Turtle format)',
             '--reference': HELP_REFERENCE 
         },
