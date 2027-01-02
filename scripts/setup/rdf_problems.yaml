@@ -43,7 +43,7 @@ collections:
 
   WW.IMO:
     pattern: "ww-imoshl-{year}"
-    years: 2022
+    years: 2006-2025
     master: en
 
   LV.AMO:
