@@ -39,6 +39,14 @@ eliozo:WW.IMOSHL,olympiadDescriptionLv,"Starptautiskā matemātikas olimpiāde (
 eliozo:WW.IMOSHL,olympiadNameEn,"International Mathematical Olympiad (IMO), Shortlist"
 eliozo:WW.IMOSHL,olympiadNameLt,"Tarptautinė matematikos olimpiada (IMO), trumpasis sąrašas"
 eliozo:WW.IMOSHL,olympiadNameLv,"Starptautiskā matemātikas olimpiāde (IMO), īsais saraksts"
+eliozo:WW.EGMO,olympiadCountry,WW
+eliozo:WW.EGMO,olympiadCode,EGMO
+eliozo:WW.EGMO,olympiadDescriptionEn,European Girls' Mathematical Olympiad (EGMO)
+eliozo:WW.EGMO,olympiadDescriptionLt,"Europos merginų matematikos olimpiada (European Girls' Mathematical Olympiad, EGMO)"
+eliozo:WW.EGMO,olympiadDescriptionLv,"Eiropas meiteņu matemātikas olimpiāde (European Girls' Mathematical Olympiad, EGMO)"
+eliozo:WW.EGMO,olympiadNameEn,European Girls' Mathematical Olympiad (EGMO)
+eliozo:WW.EGMO,olympiadNameLt,Europos merginų matematikos olimpiada (EGMO)
+eliozo:WW.EGMO,olympiadNameLv,Eiropas meiteņu matemātikas olimpiāde (EGMO)
 eliozo:LT.LDK,olympiadCountry,LT
 eliozo:LT.LDK,olympiadCode,LDK
 eliozo:LT.LDK,olympiadDescriptionEn,Mathematical Competition in the Honor of Grand Duchy of Lithuania (Matematinės varžybos Lietuvos Didžiosios Kunigaikštystės garbei)

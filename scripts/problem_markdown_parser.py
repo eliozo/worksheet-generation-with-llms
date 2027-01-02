@@ -170,7 +170,11 @@ class ProblemMarkdownParser:
 
     @staticmethod
     def extract_metadata(text: str) -> Dict[str, List[str]]:
-        """Parse the <small>…</small> block into a metadata dictionary."""
+        """Parse the <small>…</small> block into a metadata dictionary.
+
+        Values are comma-separated lists, except "answer": it is Markdown text (possibly
+        with commas in its formulas), so everything up to the end of the line is one value.
+        """
         metadata: Dict[str, List[str]] = {}
         lines = text.split('\n')
         meta_opened = False
@@ -189,7 +193,7 @@ class ProblemMarkdownParser:
                     if key.startswith('* '):
                         key = key[2:]
                     value_str = ":".join(key_val[1:])
-                    values = value_str.split(",")
+                    values = [value_str] if key == 'answer' else value_str.split(",")
                     if key in metadata:
                         metadata[key].extend([v.strip() for v in values])
                     else:

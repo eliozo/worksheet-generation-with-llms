@@ -46,6 +46,11 @@ collections:
     years: 2006-2025
     master: en
 
+  WW.EGMO:
+    years: 2012-2026
+    master: en
+    markdown: [lv, lt]
+
   LV.AMO:
     years: 1974-2026
     skip: [2020, 2021]

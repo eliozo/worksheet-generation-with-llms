@@ -251,6 +251,15 @@ class TestExtractMetadata:
         meta = ProblemMarkdownParser.extract_metadata(body)
         assert meta["questionType"] == ["ProveDisprove", "ProveDisprove"]
 
+    def test_answer_is_kept_whole(self):
+        """Commas and colons in an answer do not split it; other keys are still lists."""
+        body = ("<small>\n\n* topic:T1, T2\n* answer: $(0,1,1)$, $f:A\\to B$; **(B)** Yes, always. \n"
+                "* source:Name, Country\n\n</small>")
+        meta = ProblemMarkdownParser.extract_metadata(body)
+        assert meta["answer"] == ["$(0,1,1)$, $f:A\\to B$; **(B)** Yes, always."]
+        assert meta["topic"] == ["T1", "T2"]
+        assert meta["source"] == ["Name", "Country"]
+
     def test_no_metadata(self):
         meta = ProblemMarkdownParser.extract_metadata("Just plain text, no <small> block.")
         assert meta == {}
